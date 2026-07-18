@@ -7934,7 +7934,7 @@
 			(justify left bottom)
 		)
 		(uuid "3461dafe-a5db-4be4-8efa-a902a866f18a")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 147.1473 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7969,7 +7969,7 @@
 			(justify left bottom)
 		)
 		(uuid "3f33cb2d-fa30-4197-be65-ebbc45b700ed")
-		(property "Net Class" "D90Ω"
+		(property "Netclass" "D90Ω"
 			(at 70.9473 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8005,7 +8005,7 @@
 			(justify left bottom)
 		)
 		(uuid "b337be75-90d2-4fd0-a13b-7ae6efe65b5c")
-		(property "Net Class" "QSPI"
+		(property "Netclass" "QSPI"
 			(at 73.8327 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8041,7 +8041,7 @@
 			(justify right bottom)
 		)
 		(uuid "b76e931b-fd53-4c8e-9ac1-9b737d2495e1")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 242.3973 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8076,7 +8076,7 @@
 			(justify left bottom)
 		)
 		(uuid "baad5dfa-d935-43d5-9999-cd7634e7e20e")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 130.6373 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8111,7 +8111,7 @@
 			(justify left bottom)
 		)
 		(uuid "bb1e0441-d4cb-47bb-8429-a2f17e87299a")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 265.2573 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8146,7 +8146,7 @@
 			(justify left bottom)
 		)
 		(uuid "ca45fb5a-09ad-4ae1-b74b-added52c698e")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 242.3973 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8182,7 +8182,7 @@
 			(justify left bottom)
 		)
 		(uuid "d138569f-af46-4363-b067-5f189cb81d57")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 255.0973 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8217,7 +8217,7 @@
 			(justify left bottom)
 		)
 		(uuid "f708c023-9072-487d-8caa-26174433b92f")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 130.6373 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1964,7 +1964,7 @@
 			(justify left bottom)
 		)
 		(uuid "ab7c12b1-524a-4f77-8a9e-3692295de126")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 121.7473 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)

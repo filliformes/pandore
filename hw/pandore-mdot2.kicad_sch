@@ -7850,7 +7850,7 @@
 			(justify left bottom)
 		)
 		(uuid "540be4fe-c1a6-4b11-a999-d65c59c87291")
-		(property "Net Class" "D100Ω"
+		(property "Netclass" "D100Ω"
 			(at 97.6173 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7885,7 +7885,7 @@
 			(justify left bottom)
 		)
 		(uuid "9c86d1c9-0918-4835-a159-fe2aedb9bf0d")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 326.2173 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7920,7 +7920,7 @@
 			(justify left bottom)
 		)
 		(uuid "d298b2e8-9be8-4f58-82a7-724e25f918a5")
-		(property "Net Class" "D100Ω"
+		(property "Netclass" "D100Ω"
 			(at 100.1573 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)

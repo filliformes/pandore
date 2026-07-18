@@ -1647,7 +1647,7 @@
 			(justify left bottom)
 		)
 		(uuid "774b3b29-c82e-4c8f-81a4-bd6bf3d4e585")
-		(property "Net Class" "QSPI"
+		(property "Netclass" "QSPI"
 			(at 92.71 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -3769,7 +3769,11 @@
       }
     ],
     "used_designators": "",
-    "variants": []
+    "variants": [
+      {
+        "name": "dev"
+      }
+    ]
   },
   "sheets": [
     [

@@ -1911,7 +1911,7 @@
 			(justify left bottom)
 		)
 		(uuid "7cfbba19-f89e-43fb-bf38-052fd4136583")
-		(property "Net Class" "PWM"
+		(property "Netclass" "PWM"
 			(at 170.0073 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1946,7 +1946,7 @@
 			(justify left bottom)
 		)
 		(uuid "e0459b6b-063c-4ad3-a663-aded504cfb12")
-		(property "Net Class" "PWM"
+		(property "Netclass" "PWM"
 			(at 170.0073 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)

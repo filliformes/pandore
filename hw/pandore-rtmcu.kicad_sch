@@ -5677,7 +5677,7 @@
 			(justify right bottom)
 		)
 		(uuid "28de9103-b6d3-40db-b75b-733dad166c3d")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 238.5873 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5713,7 +5713,7 @@
 			(justify left bottom)
 		)
 		(uuid "78ea96ac-0d80-42bc-8a1d-c04ca004080f")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 68.4073 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5748,7 +5748,7 @@
 			(justify right bottom)
 		)
 		(uuid "cb735d4f-dec7-498f-a261-0c301f42ccd0")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 164.0736 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -4436,7 +4436,7 @@
 			(justify left bottom)
 		)
 		(uuid "10a39a86-5e1e-439d-89e7-6988068d1ff9")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 178.8973 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4471,7 +4471,7 @@
 			(justify left bottom)
 		)
 		(uuid "22808f4c-854c-4093-9a5a-b6c23b6e79aa")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 134.4473 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4506,7 +4506,7 @@
 			(justify left bottom)
 		)
 		(uuid "4328bb37-ca35-4b5c-b9ba-e8e807112789")
-		(property "Net Class" "I2S"
+		(property "Netclass" "I2S"
 			(at 139.5273 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4541,7 +4541,7 @@
 			(justify left bottom)
 		)
 		(uuid "5e0acb84-5683-42d5-a8d6-494f10aaa656")
-		(property "Net Class" "I2C"
+		(property "Netclass" "I2C"
 			(at 139.5273 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4576,7 +4576,7 @@
 			(justify left bottom)
 		)
 		(uuid "5ebdd752-c2ba-4f59-83ac-dfbcc26d0e6b")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 222.0773 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4611,7 +4611,7 @@
 			(justify left bottom)
 		)
 		(uuid "6d6a3f43-2dec-4acb-9d77-7040ab7f151b")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 222.0773 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4646,7 +4646,7 @@
 			(justify left bottom)
 		)
 		(uuid "73f278cf-77dc-4311-bf64-6ceee4be68f5")
-		(property "Net Class" "GND"
+		(property "Netclass" "GND"
 			(at 166.1973 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4681,7 +4681,7 @@
 			(justify left bottom)
 		)
 		(uuid "7c0e3d2d-5ed3-489c-b890-8b0f5e5ddff4")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 185.2473 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4716,7 +4716,7 @@
 			(justify left bottom)
 		)
 		(uuid "db34eec8-d297-4176-9abc-96e7a9d97bda")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 139.5273 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4751,7 +4751,7 @@
 			(justify left bottom)
 		)
 		(uuid "f5ee3bd0-50a5-404d-a43f-faa955e96fa8")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 177.6273 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4786,7 +4786,7 @@
 			(justify left bottom)
 		)
 		(uuid "f7c49582-f066-4d99-a8c9-e78e36d5ddbc")
-		(property "Net Class" "GND"
+		(property "Netclass" "GND"
 			(at 150.9573 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)

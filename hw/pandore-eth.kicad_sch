@@ -7502,7 +7502,7 @@
 			(justify left bottom)
 		)
 		(uuid "053952e2-d230-4d0b-9a36-3f97509e5c51")
-		(property "Net Class" "D100Ω"
+		(property "Netclass" "D100Ω"
 			(at 244.9373 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7537,7 +7537,7 @@
 			(justify right bottom)
 		)
 		(uuid "15f14204-23e2-4ef0-80fe-bd256fdc94d3")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 173.8173 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7573,7 +7573,7 @@
 			(justify left bottom)
 		)
 		(uuid "3741ba0b-cfd4-4cbb-9f2b-8abb5d101065")
-		(property "Net Class" "D100Ω"
+		(property "Netclass" "D100Ω"
 			(at 153.4973 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7608,7 +7608,7 @@
 			(justify left bottom)
 		)
 		(uuid "49ee0810-0cc3-49f7-b73a-5f2ef6c7061a")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 77.2973 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7643,7 +7643,7 @@
 			(justify left bottom)
 		)
 		(uuid "64771887-feea-4b71-bcdb-4202c1f2be97")
-		(property "Net Class" "GND"
+		(property "Netclass" "GND"
 			(at 279.2273 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7679,7 +7679,7 @@
 			(justify left bottom)
 		)
 		(uuid "8b15cfd8-e5d5-48b7-aef5-fa6111df4c08")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 152.2273 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7715,7 +7715,7 @@
 			(justify left bottom)
 		)
 		(uuid "8b55194e-c23e-4d58-b1fb-3af803227e8f")
-		(property "Net Class" "HVFNC"
+		(property "Netclass" "HVFNC"
 			(at 214.4573 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7751,7 +7751,7 @@
 			(justify left bottom)
 		)
 		(uuid "8fccf97e-1181-4aad-b0ce-3d1e795121ab")
-		(property "Net Class" "D100Ω"
+		(property "Netclass" "D100Ω"
 			(at 79.8373 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7786,7 +7786,7 @@
 			(justify left bottom)
 		)
 		(uuid "b767f3fa-0383-4373-baff-1a713df20934")
-		(property "Net Class" "HVFNC"
+		(property "Netclass" "HVFNC"
 			(at 214.4573 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7822,7 +7822,7 @@
 			(justify left bottom)
 		)
 		(uuid "bd511345-e83e-4bb4-af7e-9c1262506ad2")
-		(property "Net Class" "HVFNC"
+		(property "Netclass" "HVFNC"
 			(at 214.4573 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7858,7 +7858,7 @@
 			(justify left bottom)
 		)
 		(uuid "c0ce5063-8562-4268-b04f-415394660640")
-		(property "Net Class" "GND"
+		(property "Netclass" "GND"
 			(at 169.0827 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7894,7 +7894,7 @@
 			(justify left bottom)
 		)
 		(uuid "c364cb6c-a2a7-4e2c-84ac-ccf31ce04553")
-		(property "Net Class" "HVFNC"
+		(property "Netclass" "HVFNC"
 			(at 214.4573 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7930,7 +7930,7 @@
 			(justify right bottom)
 		)
 		(uuid "ec9f377b-0dd4-41c3-b80c-ad597993a34e")
-		(property "Net Class" "HVFNC"
+		(property "Netclass" "HVFNC"
 			(at 231.14 39.5427 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7966,7 +7966,7 @@
 			(justify left bottom)
 		)
 		(uuid "f23ee80d-02a8-4738-936d-c32d0f8f7458")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 72.2173 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8001,7 +8001,7 @@
 			(justify left bottom)
 		)
 		(uuid "f8e3aeda-7366-4fef-a0ea-731235e7cbf5")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 173.8173 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)

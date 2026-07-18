@@ -3492,7 +3492,7 @@
 			(justify left bottom)
 		)
 		(uuid "1867a8db-cacd-445f-a8a3-fd07d69bd9a9")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 223.3473 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)

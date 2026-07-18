@@ -1506,7 +1506,7 @@
 			(justify left bottom)
 		)
 		(uuid "64a99166-8d07-460f-ae97-1547004517e8")
-		(property "Net Class" "GND"
+		(property "Netclass" "GND"
 			(at 84.9173 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1541,7 +1541,7 @@
 			(justify left bottom)
 		)
 		(uuid "d4a10a4a-bec1-452e-b506-d0a356e3de24")
-		(property "Net Class" "GND"
+		(property "Netclass" "GND"
 			(at 263.9873 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)

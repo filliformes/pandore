@@ -5071,7 +5071,7 @@
 			(justify left bottom)
 		)
 		(uuid "347ecfa3-df10-4184-9329-77be8a845f2e")
-		(property "Net Class" "D100Ω"
+		(property "Netclass" "D100Ω"
 			(at 205.5673 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5106,7 +5106,7 @@
 			(justify left bottom)
 		)
 		(uuid "7fb17825-6d0f-4123-a8ef-5928190b7a19")
-		(property "Net Class" "I2C"
+		(property "Netclass" "I2C"
 			(at 203.0273 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5141,7 +5141,7 @@
 			(justify left bottom)
 		)
 		(uuid "d256977f-3885-4304-980c-f10ab75b64db")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 203.0273 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5176,7 +5176,7 @@
 			(justify left bottom)
 		)
 		(uuid "f757db88-226c-4700-b79d-73884eae75b9")
-		(property "Net Class" "I2C"
+		(property "Netclass" "I2C"
 			(at 202.9756 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -5520,7 +5520,7 @@
 			(justify left bottom)
 		)
 		(uuid "2593d082-081d-4585-a293-5c8a78475fdc")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 111.5873 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5555,7 +5555,7 @@
 			(justify left bottom)
 		)
 		(uuid "2c0d8d75-f1b1-4a7a-947b-edcf94f9a4c4")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 183.9773 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5590,7 +5590,7 @@
 			(justify right bottom)
 		)
 		(uuid "2d4d0f71-cc6d-497d-8231-698e5dc43155")
-		(property "Net Class" "D90Ω"
+		(property "Netclass" "D90Ω"
 			(at 242.3973 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5625,7 +5625,7 @@
 			(justify right bottom)
 		)
 		(uuid "35a8581e-c436-4287-92d7-3e16222370d0")
-		(property "Net Class" "D90Ω"
+		(property "Netclass" "D90Ω"
 			(at 242.3973 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5660,7 +5660,7 @@
 			(justify left bottom)
 		)
 		(uuid "455f8d86-b08e-46cf-8bb5-b408077902f5")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 111.5873 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5695,7 +5695,7 @@
 			(justify left bottom)
 		)
 		(uuid "bdd9a4ec-5001-4069-a76a-6827a0d23e62")
-		(property "Net Class" "PWR"
+		(property "Netclass" "PWR"
 			(at 183.9773 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)

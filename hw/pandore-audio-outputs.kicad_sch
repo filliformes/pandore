@@ -2333,7 +2333,7 @@
 			(justify left bottom)
 		)
 		(uuid "6bdeef8a-ba86-4475-b91d-127281f2eea5")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 191.5973 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2368,7 +2368,7 @@
 			(justify left bottom)
 		)
 		(uuid "abf09ca6-40f7-4370-9f79-63eb1ebc2caa")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 190.3273 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2403,7 +2403,7 @@
 			(justify left bottom)
 		)
 		(uuid "d67d636e-cf2b-4ad0-8622-abf3ca3105f6")
-		(property "Net Class" "ANA"
+		(property "Netclass" "ANA"
 			(at 191.5973 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
