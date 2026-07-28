@@ -5218,7 +5218,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "TODO: correct fb resistor network\nR153 should be 122k\nR154 should be 2.49k"
+	(text "TODO: correct fb resistor network\nR153 should be 124k\nR154 should be 2.49k"
 		(exclude_from_sim no)
 		(at 193.04 156.21 0)
 		(effects
