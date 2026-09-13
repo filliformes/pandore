@@ -1242,6 +1242,26 @@
 		)
 		(uuid "bb9240e2-dfb6-4947-9a75-8cc70ddc84a1")
 	)
+	(bus
+		(pts
+			(xy 152.4 97.79) (xy 184.15 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf78a977-fd92-4d22-8e2b-9d05f5678cd1")
+	)
+	(bus
+		(pts
+			(xy 152.4 100.33) (xy 184.15 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4243627-04d3-479f-be0d-b76f8a752afa")
+	)
 	(wire
 		(pts
 			(xy 209.55 143.51) (xy 213.36 143.51)
@@ -4011,6 +4031,26 @@
 					(size 1.016 1.016)
 				)
 				(justify left)
+			)
+		)
+		(pin "I2C1{I2C}" bidirectional
+			(at 152.4 100.33 0)
+			(uuid "eecf46ec-e498-4660-a385-9b037055db49")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C0{I2C}" bidirectional
+			(at 152.4 97.79 0)
+			(uuid "25d8466e-19db-4075-b833-35e2f26f8f74")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify right)
 			)
 		)
 		(instances

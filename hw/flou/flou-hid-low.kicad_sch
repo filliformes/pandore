@@ -732,6 +732,210 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "reekilib_pot:pot"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 3.81 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "pot"
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "reekilib_pot:pot_TH16mmRAPCB"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -19.685 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "Variable resistor"
+				(at 0 -15.875 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "MPN" ""
+				(at 0 -9.525 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "MFG" ""
+				(at 20.32 -9.525 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Link" ""
+				(at 38.1 -9.525 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "ki_keywords" "pot vres varres"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "reekilib_pot:pot_TH16mmRAPCB"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "pot_1_1"
+				(polyline
+					(pts
+						(xy 0 2.032) (xy -1.27 1.651) (xy 1.27 1.016) (xy -1.27 0.381) (xy 1.27 -0.254) (xy -1.27 -0.889)
+						(xy 1.27 -1.524) (xy 0 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0.635) (xy 2.54 -0.635) (xy 1.27 0) (xy 2.54 0.635)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.778)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.778)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "reekilib_pwr:VDD"
 			(power global)
 			(pin_numbers
@@ -2000,7 +2204,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 82.55) (xy 191.77 82.55)
+			(xy 153.67 82.55) (xy 157.48 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2120,6 +2324,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 85.09) (xy 107.95 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "573a277d-df48-46fa-9d5c-53c59fdf9fbb")
+	)
+	(wire
+		(pts
 			(xy 175.26 20.32) (xy 175.26 26.67)
 		)
 		(stroke
@@ -2140,7 +2354,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 118.11) (xy 41.91 118.11)
+			(xy 157.48 118.11) (xy 41.91 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2370,6 +2584,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 85.09) (xy 180.34 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "740e1262-23c4-4da4-9f57-8acf282c3e57")
+	)
+	(wire
+		(pts
 			(xy 88.9 129.54) (xy 96.52 129.54)
 		)
 		(stroke
@@ -2390,7 +2614,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 63.5) (xy 121.92 82.55)
+			(xy 127 66.04) (xy 127 82.55)
 		)
 		(stroke
 			(width 0)
@@ -2407,6 +2631,16 @@
 			(type default)
 		)
 		(uuid "795628b5-433d-49b8-b2a4-c8e5591331ec")
+	)
+	(wire
+		(pts
+			(xy 127 82.55) (xy 130.81 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "798faafc-393f-43f4-8a7d-c913ce97df82")
 	)
 	(wire
 		(pts
@@ -2560,7 +2794,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 26.67) (xy 238.76 63.5)
+			(xy 238.76 26.67) (xy 238.76 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2750,7 +2984,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 63.5) (xy 121.92 63.5)
+			(xy 238.76 66.04) (xy 127 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2880,13 +3114,13 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 82.55) (xy 130.81 82.55)
+			(xy 22.86 102.87) (xy 180.34 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b830e2f3-f8cb-4234-b486-dc5a04d033fd")
+		(uuid "b71fec2c-d601-472f-aad6-717390acfa03")
 	)
 	(wire
 		(pts
@@ -3040,6 +3274,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 99.06) (xy 107.95 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfcc7e13-3e0a-42b7-adfc-28551b24b575")
+	)
+	(wire
+		(pts
 			(xy 73.66 26.67) (xy 72.39 26.67)
 		)
 		(stroke
@@ -3067,6 +3311,16 @@
 			(type default)
 		)
 		(uuid "d3fe9d14-2c0b-40e5-b86f-cc2da84ef811")
+	)
+	(wire
+		(pts
+			(xy 176.53 85.09) (xy 180.34 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d79832c6-8a85-440b-8054-343a502fccb6")
 	)
 	(wire
 		(pts
@@ -3107,6 +3361,16 @@
 			(type default)
 		)
 		(uuid "e0eb5548-95cf-4540-b6fb-8cbb7e68cc7c")
+	)
+	(wire
+		(pts
+			(xy 102.87 85.09) (xy 107.95 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0f1f9e4-cd44-4682-a32d-d09026a9f617")
 	)
 	(wire
 		(pts
@@ -3260,7 +3524,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 82.55) (xy 191.77 118.11)
+			(xy 157.48 82.55) (xy 157.48 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3567,6 +3831,126 @@
 			(project "flou"
 				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/82e29517-f6f6-4abb-aa9d-1dcc011523e1"
 					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "reekilib_pot:pot")
+		(at 171.45 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0100816d-2a9b-4626-b3c3-faf7e0d873cd")
+		(property "Reference" "R28"
+			(at 173.99 81.28 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "POTR"
+			(at 173.99 82.55 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "reekilib_pot:pot_TH16mmRAPCB"
+			(at 171.45 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 104.775 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Variable resistor"
+			(at 171.45 100.965 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 171.45 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MFG" ""
+			(at 191.77 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 209.55 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "d7da33f9-bba0-4ce3-bbb5-12874e4795a1")
+		)
+		(pin "1"
+			(uuid "82175fa5-7664-43d8-bc54-c2e855bb03f0")
+		)
+		(pin "3"
+			(uuid "164148da-c66c-4a5c-92e2-c8525c679d7a")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/82e29517-f6f6-4abb-aa9d-1dcc011523e1"
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -4777,6 +5161,81 @@
 		)
 	)
 	(symbol
+		(lib_id "reekilib_pwr:VDD")
+		(at 97.79 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b3362cb-e1c8-4cd0-8111-7288875651d8")
+		(property "Reference" "#PWR072"
+			(at 97.79 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 97.79 78.994 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "418ee049-85b0-4984-bf2c-b8b9d93412bb")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/82e29517-f6f6-4abb-aa9d-1dcc011523e1"
+					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "reekilib_pwr:VSS")
 		(at 215.9 90.17 0)
 		(mirror y)
@@ -5389,6 +5848,81 @@
 			(project "flou"
 				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/82e29517-f6f6-4abb-aa9d-1dcc011523e1"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "reekilib_pwr:VSS")
+		(at 171.45 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32293c39-f073-4b73-94de-09a767250c17")
+		(property "Reference" "#PWR074"
+			(at 171.45 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VSS"
+			(at 171.45 92.456 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "31723ffd-b6cf-4697-8bd6-a19be997eeed")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/82e29517-f6f6-4abb-aa9d-1dcc011523e1"
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -9679,6 +10213,126 @@
 		)
 	)
 	(symbol
+		(lib_id "reekilib_pot:pot")
+		(at 97.79 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9c51aabc-81af-44b7-a6d3-137c7df36eb7")
+		(property "Reference" "R27"
+			(at 100.33 81.28 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "POTL"
+			(at 100.33 82.55 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "reekilib_pot:pot_TH16mmRAPCB"
+			(at 97.79 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 104.775 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Variable resistor"
+			(at 97.79 100.965 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" ""
+			(at 97.79 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MFG" ""
+			(at 118.11 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 135.89 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "2"
+			(uuid "437f889a-896f-4c19-9cb7-b0f081926f6f")
+		)
+		(pin "1"
+			(uuid "2086479c-419e-4aa4-9809-8a4e752f99e8")
+		)
+		(pin "3"
+			(uuid "d28875d3-8b7f-4f00-bb9b-37174223f8f2")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/82e29517-f6f6-4abb-aa9d-1dcc011523e1"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "reekilib_res:res")
 		(at 85.09 129.54 90)
 		(unit 1)
@@ -10169,6 +10823,81 @@
 			(project "flou"
 				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/82e29517-f6f6-4abb-aa9d-1dcc011523e1"
 					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "reekilib_pwr:VDD")
+		(at 171.45 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae391fb8-0016-47ba-96fe-24a6dada7397")
+		(property "Reference" "#PWR073"
+			(at 171.45 76.835 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 171.45 78.994 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f525806-d1db-49e9-8af7-6bfb10076f6f")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/82e29517-f6f6-4abb-aa9d-1dcc011523e1"
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -11823,6 +12552,81 @@
 			(project "flou"
 				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/82e29517-f6f6-4abb-aa9d-1dcc011523e1"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "reekilib_pwr:VSS")
+		(at 97.79 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e0d3db6b-49f5-4770-b799-5cdce5835620")
+		(property "Reference" "#PWR071"
+			(at 97.79 94.615 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VSS"
+			(at 97.79 92.456 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 97.79 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc525e84-c11c-4453-bfdf-5c3ed1f89547")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/82e29517-f6f6-4abb-aa9d-1dcc011523e1"
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
