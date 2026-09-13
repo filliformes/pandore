@@ -5,6 +5,7 @@
 # Kicad
 *.kicad_*.lck
 *.kicad_*-bak
+*_autosave*.kicad_*
 *.kicad_prl
 *#auto_saved_files#*
 *-backups/
