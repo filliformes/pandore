@@ -1,0 +1,2537 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b4779194-a9fe-4e97-8bc9-06fec07bde99")
+	(paper "A4")
+	(lib_symbols
+		(symbol "reekilib_pwr:VDD"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "VDD"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VDD_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VDD_1_1"
+				(pin power_in line
+					(at 0 -1.27 90)
+					(length 1.27)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "reekilib_pwr:VSS"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "VSS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VSS_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0) (xy 0 -1.27) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VSS_1_1"
+				(pin power_in line
+					(at 0 1.27 270)
+					(length 1.27)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "reekilib_som:teensy-4.1"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -16.51 59.69 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Teensy 4.1"
+				(at 15.875 59.69 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "reekilib_som:teensy_4.1"
+				(at 0 -66.04 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.pjrc.com/store/teensy41.html"
+				(at 0 -67.31 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "RT1060 based rapid dev platform"
+				(at 0 -64.135 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "MPN" "DEV-16771"
+				(at 0 -59.69 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "MFG" "PJRC"
+				(at 12.7 -59.69 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Link" "https://www.pjrc.com/store/teensy41.html"
+				(at 26.035 -59.69 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "ki_keywords" "mcu imxrt mcu"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "reekilib_som:teensy_4.1*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "teensy-4.1_1_1"
+				(rectangle
+					(start -17.78 58.42)
+					(end 17.78 -58.42)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at 21.59 -55.88 180)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -21.59 55.88 0)
+					(length 3.81)
+					(name "IO0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CAN2.RX" input line)
+					(alternate "GPIO1.3" bidirectional line)
+					(alternate "PWM1X1" output line)
+					(alternate "SPI1.~{CS}" bidirectional inverted)
+					(alternate "UART1.RX" input line)
+					(alternate "XBAR17" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 53.34 0)
+					(length 3.81)
+					(name "IO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CAN2.TX" output line)
+					(alternate "GPIO1.2" bidirectional line)
+					(alternate "PWM1X0" bidirectional line)
+					(alternate "SPI1.MISO" bidirectional line)
+					(alternate "UART1.TX" output line)
+					(alternate "XBAR16" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 50.8 0)
+					(length 3.81)
+					(name "IO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.O2" output line)
+					(alternate "FLEXIO1.4" bidirectional line)
+					(alternate "GPIO4.4" bidirectional line)
+					(alternate "PWM4A2" bidirectional line)
+					(alternate "XBAR6" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 48.26 0)
+					(length 3.81)
+					(name "IO3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.LR2" bidirectional line)
+					(alternate "FLEXIO1.5" bidirectional line)
+					(alternate "GPIO4.5" bidirectional line)
+					(alternate "PWM4B2" bidirectional line)
+					(alternate "XBAR7" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 45.72 0)
+					(length 3.81)
+					(name "IO4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.BCL2" bidirectional clock)
+					(alternate "FLEXIO1.6" bidirectional line)
+					(alternate "GPIO4.6" bidirectional line)
+					(alternate "PWM2A0" bidirectional line)
+					(alternate "XBAR8" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 43.18 0)
+					(length 3.81)
+					(name "IO5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.IN2" input line)
+					(alternate "FLEXIO1.8" bidirectional line)
+					(alternate "GPIO4.8" bidirectional line)
+					(alternate "PWM2A1" bidirectional line)
+					(alternate "XBAR17" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 40.64 0)
+					(length 3.81)
+					(name "IO6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.O1D" output line)
+					(alternate "FLEXIO2.10" bidirectional line)
+					(alternate "GPIO2.10" bidirectional line)
+					(alternate "PWM2A2" bidirectional line)
+					(alternate "PWMQ41" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 38.1 0)
+					(length 3.81)
+					(name "IO7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.O1A" output line)
+					(alternate "FLEXIO2.17" bidirectional line)
+					(alternate "FLEXIO3.17" bidirectional line)
+					(alternate "GPIO2.17" bidirectional line)
+					(alternate "PWM1B3" bidirectional line)
+					(alternate "UART2.RX" input line)
+					(alternate "XBAR15" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 35.56 0)
+					(length 3.81)
+					(name "IO8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.IN1" input line)
+					(alternate "FLEXIO2.16" bidirectional line)
+					(alternate "FLEXIO3.16" bidirectional line)
+					(alternate "GPIO2.16" bidirectional line)
+					(alternate "I2C0.SDA" open_collector line)
+					(alternate "PWM1A3" bidirectional line)
+					(alternate "UART2.TX" output line)
+					(alternate "XBAR14" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 33.02 0)
+					(length 3.81)
+					(name "IO9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.O1C" output line)
+					(alternate "FLEXIO2.11" bidirectional line)
+					(alternate "GPIO2.11" bidirectional line)
+					(alternate "PWM2B2" bidirectional line)
+					(alternate "PWMQ42" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 30.48 0)
+					(length 3.81)
+					(name "IO10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.MQR" bidirectional line)
+					(alternate "FLEXIO2.0" bidirectional line)
+					(alternate "GPIO2.0" bidirectional line)
+					(alternate "PWMQ10" bidirectional line)
+					(alternate "SPI0.~{CS}" bidirectional inverted)
+				)
+				(pin bidirectional line
+					(at -21.59 27.94 0)
+					(length 3.81)
+					(name "IO11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CAN1.TX" output line)
+					(alternate "FLEXIO2.2" bidirectional line)
+					(alternate "GPIO2.2" bidirectional line)
+					(alternate "PWMQ12" bidirectional line)
+					(alternate "SPI0.MOSI" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 25.4 0)
+					(length 3.81)
+					(name "IO12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.MQL" bidirectional line)
+					(alternate "FLEXIO2.1" bidirectional line)
+					(alternate "GPIO2.1" bidirectional line)
+					(alternate "PWMQ11" bidirectional line)
+					(alternate "SPI0.MISO" bidirectional line)
+				)
+				(pin power_out line
+					(at 21.59 38.1 180)
+					(length 3.81)
+					(name "3.3V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -21.59 -10.16 0)
+					(length 3.81)
+					(name "IO24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A10-1" input line)
+					(alternate "GPIO1.12" bidirectional line)
+					(alternate "I2C2.SCL" open_collector clock)
+					(alternate "PWM1X2" bidirectional line)
+					(alternate "UART6.TX" output line)
+				)
+				(pin bidirectional line
+					(at -21.59 -12.7 0)
+					(length 3.81)
+					(name "IO25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A11-1" input line)
+					(alternate "GPIO1.13" bidirectional line)
+					(alternate "I2C2.SDA" open_collector line)
+					(alternate "PWM1X3" bidirectional line)
+					(alternate "UART6.RX" input line)
+				)
+				(pin bidirectional line
+					(at -21.59 -15.24 0)
+					(length 3.81)
+					(name "IO26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A12-2" input line)
+					(alternate "CSI.D3" input line)
+					(alternate "FLEXIO3.14" bidirectional line)
+					(alternate "GPIO1.30" bidirectional line)
+					(alternate "SPI1.MOSI" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 -17.78 0)
+					(length 3.81)
+					(name "IO27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A13-2" input line)
+					(alternate "CSI.D2" input line)
+					(alternate "FLEXIO3.15" bidirectional line)
+					(alternate "GPIO1.31" bidirectional line)
+					(alternate "SPI1.SCK" bidirectional clock)
+				)
+				(pin bidirectional line
+					(at -21.59 -20.32 0)
+					(length 3.81)
+					(name "IO28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO4.31" bidirectional line)
+					(alternate "PWM3B1" bidirectional line)
+					(alternate "UART7.RX" input line)
+				)
+				(pin bidirectional line
+					(at -21.59 -22.86 0)
+					(length 3.81)
+					(name "IO29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "GPIO4.31" bidirectional line)
+					(alternate "PWM3A1" bidirectional line)
+					(alternate "UART7.TX" output line)
+				)
+				(pin bidirectional line
+					(at -21.59 -25.4 0)
+					(length 3.81)
+					(name "IO30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CAN3.RX" input line)
+					(alternate "GPIO3.23" bidirectional line)
+					(alternate "PWMG13" bidirectional line)
+					(alternate "XBAR23" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 -27.94 0)
+					(length 3.81)
+					(name "IO31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CAN3.TX" bidirectional line)
+					(alternate "GPIO3.22" bidirectional line)
+					(alternate "PWMG12" bidirectional line)
+					(alternate "XBAR22" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 -30.48 0)
+					(length 3.81)
+					(name "IO32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.O1B" output line)
+					(alternate "FLEXIO2.12" bidirectional line)
+					(alternate "GPIO2.12" bidirectional line)
+					(alternate "XBAR10" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 -35.56 0)
+					(length 3.81)
+					(name "IO33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "AUDIO.MCL2" bidirectional line)
+					(alternate "FLEXIO1.7" bidirectional line)
+					(alternate "GPIO4.7" bidirectional line)
+					(alternate "PWM2B0" bidirectional line)
+					(alternate "XBAR9" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 -38.1 0)
+					(length 3.81)
+					(name "IO34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CSI.VSYNC" input line)
+					(alternate "FLEXIO2.29" bidirectional line)
+					(alternate "FLEXIO3.29" bidirectional line)
+					(alternate "GPIO2.29" bidirectional line)
+					(alternate "UART8.RX" input line)
+				)
+				(pin bidirectional line
+					(at -21.59 -40.64 0)
+					(length 3.81)
+					(name "IO35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CSI.PIXCLK" bidirectional clock)
+					(alternate "FLEXIO2.28" bidirectional line)
+					(alternate "FLEXIO3.28" bidirectional line)
+					(alternate "GPIO2.28" bidirectional line)
+					(alternate "UART8.TX" output line)
+				)
+				(pin bidirectional line
+					(at -21.59 -43.18 0)
+					(length 3.81)
+					(name "IO36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "?SPI0.~{CS2}" bidirectional inverted)
+					(alternate "FLEXIO2.18" bidirectional line)
+					(alternate "FLEXIO3.18" bidirectional line)
+					(alternate "GPIO2.18" bidirectional line)
+					(alternate "PWM2A3" bidirectional line)
+					(alternate "XBAR16" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 -45.72 0)
+					(length 3.81)
+					(name "IO37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "?SPI0.~{CS1}" bidirectional inverted)
+					(alternate "FLEXIO2.19" bidirectional line)
+					(alternate "FLEXIO3.19" bidirectional line)
+					(alternate "GPIO2.19" bidirectional line)
+					(alternate "PWM2B3" bidirectional line)
+					(alternate "XBAR17" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 -48.26 0)
+					(length 3.81)
+					(name "IO38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A14-2" input line)
+					(alternate "CSI.D5" input line)
+					(alternate "FLEXIO3.12" bidirectional line)
+					(alternate "GPIO1.28" bidirectional line)
+					(alternate "SPI1.~{CS0}" bidirectional inverted)
+				)
+				(pin bidirectional line
+					(at -21.59 -50.8 0)
+					(length 3.81)
+					(name "IO39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A15-2" input line)
+					(alternate "CSI.D4" input line)
+					(alternate "FLEXIO3.13" bidirectional line)
+					(alternate "GPIO1.29" bidirectional line)
+					(alternate "SPI1.MISO" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 -53.34 0)
+					(length 3.81)
+					(name "IO40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A16" input line)
+					(alternate "CSI.PIXCLK" bidirectional clock)
+					(alternate "FLEXIO3.4" bidirectional line)
+					(alternate "GPIO1.20" bidirectional line)
+					(alternate "PWMGPT2.2" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 -55.88 0)
+					(length 3.81)
+					(name "IO41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A16" input line)
+					(alternate "CSI.MCLK" bidirectional clock)
+					(alternate "FLEXIO3.5" bidirectional line)
+					(alternate "GPIO1.21" bidirectional line)
+					(alternate "PWMGPT2.1" bidirectional line)
+				)
+				(pin passive line
+					(at 21.59 -55.88 180)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -21.59 20.32 0)
+					(length 3.81)
+					(name "IO13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "CAN1.RX" input line)
+					(alternate "FLEXIO2.3" bidirectional line)
+					(alternate "GPIO2.3" bidirectional line)
+					(alternate "LED" bidirectional line)
+					(alternate "PWMQ20" bidirectional line)
+					(alternate "SPI0.SCK" bidirectional clock)
+				)
+				(pin bidirectional line
+					(at -21.59 17.78 0)
+					(length 3.81)
+					(name "IO14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A0" input line)
+					(alternate "AUDIO.SPDO" output line)
+					(alternate "FLEXIO3.2" bidirectional line)
+					(alternate "GPIO1.18" bidirectional line)
+					(alternate "PWMQ32" bidirectional line)
+					(alternate "UART3.TX" output line)
+				)
+				(pin bidirectional line
+					(at -21.59 15.24 0)
+					(length 3.81)
+					(name "IO15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A1" input line)
+					(alternate "AUDIO.SPDI" input line)
+					(alternate "FLEXIO3.3" bidirectional line)
+					(alternate "GPIO1.19" bidirectional line)
+					(alternate "PWMQ33" bidirectional line)
+					(alternate "UART3.RX" input line)
+				)
+				(pin bidirectional line
+					(at -21.59 12.7 0)
+					(length 3.81)
+					(name "IO16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A2" input line)
+					(alternate "CSI.HSYNC" input line)
+					(alternate "FLEXIO3.7" bidirectional line)
+					(alternate "GPIO1.23" bidirectional line)
+					(alternate "I2C1.SCL" open_collector clock)
+					(alternate "UART4.RX" input line)
+				)
+				(pin bidirectional line
+					(at -21.59 10.16 0)
+					(length 3.81)
+					(name "IO17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A3" input line)
+					(alternate "CSI.VSYNC" input line)
+					(alternate "FLEXIO3.6" bidirectional line)
+					(alternate "GPIO1.22" bidirectional line)
+					(alternate "I2C1.SDA" open_collector line)
+					(alternate "UART4.TX" output line)
+				)
+				(pin bidirectional line
+					(at -21.59 7.62 0)
+					(length 3.81)
+					(name "IO18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A4" input line)
+					(alternate "FLEXIO3.1" bidirectional line)
+					(alternate "GPIO1.17" bidirectional line)
+					(alternate "I2C0.SDA" open_collector line)
+					(alternate "PWMQ31" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 5.08 0)
+					(length 3.81)
+					(name "IO19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A5" input line)
+					(alternate "FLEXIO3.0" bidirectional line)
+					(alternate "GPIO1.16" bidirectional line)
+					(alternate "I2C0.SCL" open_collector clock)
+					(alternate "PWMQ30" bidirectional line)
+					(alternate "UART3.CTS" output line)
+				)
+				(pin bidirectional line
+					(at -21.59 2.54 0)
+					(length 3.81)
+					(name "IO20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A6" input line)
+					(alternate "AUDIO.LRC1" bidirectional line)
+					(alternate "CSI.D7" input line)
+					(alternate "FLEXIO3.10" bidirectional line)
+					(alternate "GPIO1.26" bidirectional line)
+					(alternate "UART5.TX" output line)
+				)
+				(pin bidirectional line
+					(at -21.59 0 0)
+					(length 3.81)
+					(name "IO21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A7" input line)
+					(alternate "AUDIO.BCL1" bidirectional line)
+					(alternate "CSI.D6" input line)
+					(alternate "FLEXIO3.11" bidirectional line)
+					(alternate "GPIO1.27" bidirectional line)
+					(alternate "UART5.RX" input line)
+				)
+				(pin bidirectional line
+					(at -21.59 -2.54 0)
+					(length 3.81)
+					(name "IO22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A8" input line)
+					(alternate "CAN1.TX" output line)
+					(alternate "CSI.D9" input line)
+					(alternate "FLEXIO3.8" bidirectional line)
+					(alternate "GPIO1.24" bidirectional line)
+					(alternate "PWM4A0" bidirectional line)
+				)
+				(pin bidirectional line
+					(at -21.59 -5.08 0)
+					(length 3.81)
+					(name "IO23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(alternate "A9" input line)
+					(alternate "AUDIO.MCL1" bidirectional line)
+					(alternate "CAN1.RX" input line)
+					(alternate "CSI.D8" input line)
+					(alternate "FLEX3.9" bidirectional line)
+					(alternate "GPIO1.25" bidirectional line)
+					(alternate "PWM4A1" bidirectional line)
+				)
+				(pin passive line
+					(at 21.59 38.1 180)
+					(length 3.81)
+					(hide yes)
+					(name "3.3V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 -55.88 180)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 21.59 55.88 180)
+					(length 3.81)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 21.59 22.86 180)
+					(length 3.81)
+					(name "VBAT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 38.1 180)
+					(length 3.81)
+					(hide yes)
+					(name "3.3V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 -55.88 180)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at 21.59 6.35 180)
+					(length 3.81)
+					(name "~{PROGRAM}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 21.59 8.89 180)
+					(length 3.81)
+					(name "ON/OFF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 21.59 -27.94 180)
+					(length 3.81)
+					(name "USBH.VUSB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional inverted
+					(at 21.59 -30.48 180)
+					(length 3.81)
+					(name "USBH.D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 21.59 -33.02 180)
+					(length 3.81)
+					(name "USBH.D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "56"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 -55.88 180)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "57"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 -55.88 180)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "58"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 21.59 50.8 180)
+					(length 3.81)
+					(name "USBD.VUSB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "59"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 21.59 -5.08 180)
+					(length 3.81)
+					(name "ETH.RX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "60"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at 21.59 -2.54 180)
+					(length 3.81)
+					(name "ETH.RX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "61"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 21.59 -17.78 180)
+					(length 3.81)
+					(name "ETH.LED"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "62"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 21.59 -55.88 180)
+					(length 3.81)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "63"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output inverted
+					(at 21.59 -10.16 180)
+					(length 3.81)
+					(name "ETH.TX-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "64"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 21.59 -12.7 180)
+					(length 3.81)
+					(name "ETH.TX+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "65"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(bus_entry
+		(at 238.76 93.98)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d51c420-73d5-48d0-aa4f-2486be3d252f")
+	)
+	(bus_entry
+		(at 238.76 109.22)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dfb9c4a-fbe0-4c85-bf6c-c4a2e790c9bf")
+	)
+	(bus_entry
+		(at 238.76 48.26)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "368abb3c-0628-4cf7-8193-04a6df088361")
+	)
+	(bus_entry
+		(at 238.76 101.6)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64221a06-47b0-45f5-b756-bf831825169e")
+	)
+	(bus_entry
+		(at 238.76 104.14)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afa6869e-78f1-44b0-a8be-6d661d92a02b")
+	)
+	(bus_entry
+		(at 238.76 45.72)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3af56a9-b4f4-415f-b8a8-638f97564280")
+	)
+	(bus_entry
+		(at 238.76 40.64)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c36c9a14-44b6-45bd-98f5-7157d589fd1d")
+	)
+	(bus_entry
+		(at 238.76 96.52)
+		(size -2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca7f1233-bb63-45ef-b122-21a67a819da4")
+	)
+	(wire
+		(pts
+			(xy 173.99 55.88) (xy 175.26 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d77df20-4e11-49c6-879c-330c6b051d17")
+	)
+	(wire
+		(pts
+			(xy 173.99 99.06) (xy 236.22 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32aaa267-1026-4246-8165-90eb7e58c898")
+	)
+	(wire
+		(pts
+			(xy 173.99 111.76) (xy 236.22 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ecfe9e7-7f9b-4911-b2d1-18783f934d4e")
+	)
+	(wire
+		(pts
+			(xy 173.99 104.14) (xy 236.22 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50edb15f-ed96-44db-a18e-8fc351329e58")
+	)
+	(bus
+		(pts
+			(xy 241.3 93.98) (xy 238.76 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57f480cd-628c-4cdb-adca-5b07964cb222")
+	)
+	(bus
+		(pts
+			(xy 241.3 33.02) (xy 238.76 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69190d76-8136-487a-962b-4786d1a04513")
+	)
+	(wire
+		(pts
+			(xy 173.99 106.68) (xy 236.22 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79bf06b1-a72a-4af8-9b70-a0a08c6490db")
+	)
+	(wire
+		(pts
+			(xy 173.99 96.52) (xy 236.22 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f63b18b-5a6a-494a-a5b5-8f45cc3baaf2")
+	)
+	(wire
+		(pts
+			(xy 175.26 55.88) (xy 175.26 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a493e921-e85f-4370-8d7d-fdd253d536de")
+	)
+	(bus
+		(pts
+			(xy 238.76 93.98) (xy 238.76 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a95bd000-8d18-4371-aada-6e1bc1bb4a74")
+	)
+	(wire
+		(pts
+			(xy 173.99 43.18) (xy 236.22 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac66dc79-233d-429b-b5d1-791e1faa5037")
+	)
+	(wire
+		(pts
+			(xy 222.25 50.8) (xy 236.22 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b97ff2d1-6a6c-4535-bb1e-fb7ee36a5292")
+	)
+	(bus
+		(pts
+			(xy 238.76 33.02) (xy 238.76 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d18132a1-d66c-4391-8aa6-d9d2a0c55532")
+	)
+	(wire
+		(pts
+			(xy 222.25 48.26) (xy 236.22 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcb40f34-27c6-4662-8533-f01ae0c49e5f")
+	)
+	(wire
+		(pts
+			(xy 175.26 151.13) (xy 175.26 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef95b1a8-5be6-4d45-a96e-f0e1f650f954")
+	)
+	(wire
+		(pts
+			(xy 175.26 149.86) (xy 173.99 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5fa3c20-b3e7-4110-8496-86cedc9e1c8c")
+	)
+	(label "HOST.D-"
+		(at 234.95 48.26 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "019b9315-0392-4128-9afa-2632b22666da")
+	)
+	(label "HOST.D+"
+		(at 234.95 50.8 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "0d78b6f3-5260-4858-8db7-d56ae4100042")
+	)
+	(label "HOST.RX-"
+		(at 227.33 96.52 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "21d84a8d-0662-4493-8f07-be485eb1f004")
+	)
+	(label "HOST.TX+"
+		(at 227.33 106.68 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a834d78-0ffe-4f84-84c7-e09abe0b9bcd")
+	)
+	(label "HOST.TX-"
+		(at 227.33 104.14 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c019124-a9db-48b4-9c4a-5d2d48b9b006")
+	)
+	(label "HOST.LED"
+		(at 227.33 111.76 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "64d38262-aef5-48e7-ad56-eed14088e59b")
+	)
+	(label "HOST.VBUS"
+		(at 234.95 43.18 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right bottom)
+		)
+		(uuid "b78574bb-4c7f-423f-8e88-2522277dda1a")
+	)
+	(label "HOST.RX+"
+		(at 227.33 99.06 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "d47fdc99-ef56-486a-87d6-adf196405c9b")
+	)
+	(hierarchical_label "HOST{ETH LED}"
+		(shape bidirectional)
+		(at 241.3 93.98 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "17b58b95-48f2-4849-aa62-9292b5d06292")
+	)
+	(hierarchical_label "HOST{USB2}"
+		(shape bidirectional)
+		(at 241.3 33.02 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "42593977-eb3b-473f-9a5c-4c89786aa352")
+	)
+	(symbol
+		(lib_id "reekilib_som:teensy-4.1")
+		(at 152.4 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93d97c66-4aac-4654-a44d-35b6c266e8a5")
+		(property "Reference" "U1"
+			(at 135.89 34.29 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Teensy 4.1"
+			(at 168.275 34.29 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "reekilib_som:teensy_4.1"
+			(at 152.4 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.pjrc.com/store/teensy41.html"
+			(at 152.4 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "RT1060 based rapid dev platform"
+			(at 152.4 158.115 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MPN" "DEV-16771"
+			(at 152.4 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MFG" "PJRC"
+			(at 165.1 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" "https://www.pjrc.com/store/teensy41.html"
+			(at 178.435 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "11"
+			(uuid "e70ab13a-4c05-4dfc-8c81-1f74056157e9")
+		)
+		(pin "54"
+			(uuid "3f5d923c-d8bd-4be5-b6a0-877947c6c468")
+		)
+		(pin "21"
+			(uuid "73253aeb-88b6-4024-b375-6d3eb99b463e")
+		)
+		(pin "30"
+			(uuid "73112d7c-94b6-4cf3-bb10-7774e2b3cf8e")
+		)
+		(pin "58"
+			(uuid "4c243fa7-4830-42d4-99c9-d8204158e3b9")
+		)
+		(pin "49"
+			(uuid "cf29308b-eb3c-4dd4-9ed6-a2f74e28a37f")
+		)
+		(pin "56"
+			(uuid "7ed1b839-b0eb-4a8d-a024-9f26109fae3e")
+		)
+		(pin "6"
+			(uuid "020ee619-7d81-417f-9b77-9e4f8ba796c1")
+		)
+		(pin "34"
+			(uuid "6b696254-3589-4643-865b-4baf99cd58c8")
+		)
+		(pin "51"
+			(uuid "25c7b4ba-9136-4df4-8709-5260234cba64")
+		)
+		(pin "24"
+			(uuid "f9b278b7-43cd-4e71-ba3d-00508ef86069")
+		)
+		(pin "41"
+			(uuid "eea25913-43b2-4caa-97db-4c43d6b400b2")
+		)
+		(pin "38"
+			(uuid "1f664fd7-2516-42d0-8f70-95b59f2431bf")
+		)
+		(pin "23"
+			(uuid "f07b8b55-6df6-4e5b-8019-9d1af29d8bb8")
+		)
+		(pin "4"
+			(uuid "d877c45f-f6df-4d2b-8c26-e371d792132e")
+		)
+		(pin "10"
+			(uuid "e7faf12d-b5f1-4d0e-8f95-0b30e1e3a15c")
+		)
+		(pin "16"
+			(uuid "5e2301cf-3fc5-4ef3-b4af-9c60b51335cd")
+		)
+		(pin "31"
+			(uuid "300e18fa-d795-4c19-9694-ec127bee15f0")
+		)
+		(pin "55"
+			(uuid "e9e4d6d5-550d-40e4-99e0-5372aa97f5a1")
+		)
+		(pin "20"
+			(uuid "184331f6-b30b-4762-9fce-19532ac97e96")
+		)
+		(pin "40"
+			(uuid "ade5a1f3-aa2a-426e-a41a-5a0032fd67bf")
+		)
+		(pin "44"
+			(uuid "da8d95df-cbf4-4d00-a622-575087115318")
+		)
+		(pin "33"
+			(uuid "fb98905d-d9c3-4aeb-922c-b2c4b92b8d32")
+		)
+		(pin "1"
+			(uuid "b20ee069-5f44-40a5-8262-01d604c1d235")
+		)
+		(pin "25"
+			(uuid "cab7777b-bd64-4e95-9149-be98aa7cbe4c")
+		)
+		(pin "22"
+			(uuid "b0dafaee-d118-47d2-a3f1-9a66e356482f")
+		)
+		(pin "5"
+			(uuid "53e25761-e20e-4810-832f-c151eb0abb55")
+		)
+		(pin "29"
+			(uuid "886419c2-f4d9-48d1-b121-b54ef439bb60")
+		)
+		(pin "43"
+			(uuid "2e6f763c-bbb8-45b6-839f-aa1420581693")
+		)
+		(pin "63"
+			(uuid "2fde63ce-1788-42fc-a6a5-f123ef9480d3")
+		)
+		(pin "2"
+			(uuid "0c8b65e3-01f7-4b77-8e1a-2cfe2dd1593d")
+		)
+		(pin "59"
+			(uuid "a076e1ba-5257-453d-9c30-4ed4325fc1e7")
+		)
+		(pin "7"
+			(uuid "bdf8253d-4afd-43bf-9be3-789239faa757")
+		)
+		(pin "50"
+			(uuid "c9959e3b-e2fc-49d3-b0a4-f089839540a7")
+		)
+		(pin "64"
+			(uuid "aff26027-99db-4232-88fa-fc2e1c591b86")
+		)
+		(pin "15"
+			(uuid "0d13e9f3-fe6f-4db8-aefe-eb448c9c4602")
+		)
+		(pin "65"
+			(uuid "4001b760-6012-4537-8628-b18679926315")
+		)
+		(pin "9"
+			(uuid "4c1993bc-4023-4fd8-b8f4-59e04fc3bfba")
+		)
+		(pin "39"
+			(uuid "7e7308df-1828-4386-92c3-c27ddcb1c82f")
+		)
+		(pin "28"
+			(uuid "308bd21a-bc50-49b7-aabc-245cb4399389")
+		)
+		(pin "48"
+			(uuid "5661ca9a-7ec4-4615-bb95-0db217b6ff46")
+		)
+		(pin "32"
+			(uuid "2fca3124-b83c-422d-b009-945636c60f0a")
+		)
+		(pin "8"
+			(uuid "867f0e5f-28c6-4233-a51b-802b53e5099c")
+		)
+		(pin "47"
+			(uuid "97e9412a-136a-4476-b743-1d5afa977350")
+		)
+		(pin "18"
+			(uuid "7d330a0c-1337-45bf-ab83-aac75f9851df")
+		)
+		(pin "26"
+			(uuid "09b74e98-8223-4d3f-8086-d5cabbba8116")
+		)
+		(pin "37"
+			(uuid "6147a970-de1c-4516-a691-2deef40c165f")
+		)
+		(pin "57"
+			(uuid "6ef10a03-e455-489f-9d84-3e69fcd2638e")
+		)
+		(pin "52"
+			(uuid "068add6e-3629-4370-99aa-8cae55ab0d60")
+		)
+		(pin "19"
+			(uuid "b0c71557-494a-4a65-bc6a-90b8138247b0")
+		)
+		(pin "62"
+			(uuid "cbbe8a7e-0a55-4de4-ae31-7ee3c02f3955")
+		)
+		(pin "61"
+			(uuid "07c7024b-8db2-412b-9fef-0f7e8eeb0128")
+		)
+		(pin "60"
+			(uuid "86fe8f6f-3353-42e4-8d7d-904be3c79a22")
+		)
+		(pin "3"
+			(uuid "41c7abcf-de2c-4814-9587-b18dbfbf1343")
+		)
+		(pin "42"
+			(uuid "adb26eaf-a425-41ed-834c-a2bd6cae1545")
+		)
+		(pin "17"
+			(uuid "f04f4f8e-83b8-478f-8130-16278cd37e4f")
+		)
+		(pin "13"
+			(uuid "db9824b7-07b4-4d50-b633-6fad4cd93b5d")
+		)
+		(pin "14"
+			(uuid "99c4aaa7-617d-482c-ab8c-60e4015fda4a")
+		)
+		(pin "12"
+			(uuid "55b5a482-6174-4f8f-b9f2-404a325dce50")
+		)
+		(pin "36"
+			(uuid "7edfa8a4-2d68-4eca-ad00-d8726bd7dc42")
+		)
+		(pin "53"
+			(uuid "e0e7e302-bcb2-46c1-a556-fe732b46cf07")
+		)
+		(pin "35"
+			(uuid "1e03cb1e-97ca-4c2a-8e84-d587bc47c302")
+		)
+		(pin "46"
+			(uuid "25ac80f0-f63d-49a3-96ef-54354aaae4b4")
+		)
+		(pin "45"
+			(uuid "3942b565-ae79-4599-aab3-8c7aba67f64f")
+		)
+		(pin "27"
+			(uuid "7fb1dee5-915b-42f0-98af-a8a0fe70d6fe")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/88bddcf3-091d-4999-8622-d323c703fd74"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "reekilib_pwr:VSS")
+		(at 175.26 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ab632dde-aad5-41b7-b1ea-620bc3630ecc")
+		(property "Reference" "#PWR06"
+			(at 175.26 156.845 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VSS"
+			(at 175.26 154.686 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14c7ac59-ddf5-4b16-98e9-ac878e984153")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/88bddcf3-091d-4999-8622-d323c703fd74"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "reekilib_pwr:VDD")
+		(at 175.26 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3b6e7e7-33c1-4863-80a3-8ffcfff8e856")
+		(property "Reference" "#PWR05"
+			(at 175.26 50.165 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 175.26 52.324 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 175.26 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4f1cbd7-3ce3-4ffc-b96a-2af658a109d1")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/88bddcf3-091d-4999-8622-d323c703fd74"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
