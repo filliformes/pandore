@@ -209,6 +209,287 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "reekilib_res:res"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 2.286 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "${Resistance}, ${Tolerance}, ${Power}"
+				(at 2.032 0.762 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "reekilib_res:RESC1005"
+				(at 0.254 -11.176 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.bourns.com/data/global/pdfs/CR.pdf"
+				(at 0 -14.224 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" "Resistor single 2 pad"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Resistance" "10kΩ"
+				(at 2.032 0.762 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Tolerance" "1%"
+				(at 2.032 -0.762 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Power" "63mW"
+				(at 2.032 -2.286 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "MPN" "CR0402-FX-1002GLF"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "MFG" "Bourns Inc"
+				(at 13.97 -17.526 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Link" "https://www.bourns.com/search?indexCatalogue=psindex&searchQuery=CR0402-FX-1002GLF*"
+				(at 43.815 -17.78 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "MPN2" "WR04X1002FTL"
+				(at -0.508 -19.558 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "MFG2" "Walsin Technology Corporation"
+				(at 14.224 -19.558 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Link2" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 0.9906 0.9906)
+					)
+				)
+			)
+			(property "MPN3" "RC0402FR-0710KL"
+				(at 0 -21.336 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "MFG3" "Yageo"
+				(at 14.224 -21.336 0)
+				(show_name no)
+				(do_not_autoplace yes)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(justify left)
+				)
+			)
+			(property "Link3" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 0.9906 0.9906)
+					)
+				)
+			)
+			(property "ki_keywords" "resistor single"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "reekilib_res:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "res_0_1"
+				(polyline
+					(pts
+						(xy 0 2.032) (xy -1.27 1.651) (xy 1.27 1.016) (xy -1.27 0.381) (xy 1.27 -0.254) (xy -1.27 -0.889)
+						(xy 1.27 -1.524) (xy 0 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "res_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.778)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.778)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "reekilib_som:teensy-4.1"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1744,6 +2025,48 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 96.52 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a32cd8d-313f-461b-aeb6-5ccb115a5ae1")
+	)
+	(junction
+		(at 105.41 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6111b284-87df-4677-8c5f-d854141d9897")
+	)
+	(junction
+		(at 87.63 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ccd4ee0-ed03-42cf-99a8-f7688fec08ba")
+	)
+	(junction
+		(at 78.74 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b6f0edd-85ac-4607-8462-3ccc246bfc7f")
+	)
+	(junction
+		(at 78.74 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97c9feba-ba40-4df5-b7ed-c59b0bbc9169")
+	)
+	(junction
+		(at 96.52 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cd310212-0e4c-4399-aa43-539bbf7b7df6")
+	)
+	(junction
+		(at 87.63 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e19744ad-19db-45b3-aafc-a92a849ff784")
+	)
 	(bus_entry
 		(at 238.76 93.98)
 		(size -2.54 2.54)
@@ -1781,6 +2104,15 @@
 		(uuid "64221a06-47b0-45f5-b756-bf831825169e")
 	)
 	(bus_entry
+		(at 74.93 83.82)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9648d7c6-b4a5-4401-9583-78c8a2ada275")
+	)
+	(bus_entry
 		(at 238.76 104.14)
 		(size -2.54 2.54)
 		(stroke
@@ -1816,6 +2148,53 @@
 		)
 		(uuid "ca7f1233-bb63-45ef-b122-21a67a819da4")
 	)
+	(bus_entry
+		(at 74.93 86.36)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caad3da8-a2d0-4ba4-abf0-cc71d7ec783a")
+	)
+	(bus_entry
+		(at 74.93 78.74)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b744ac-6437-4c44-ad20-105e355035e5")
+	)
+	(bus_entry
+		(at 74.93 81.28)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f706dcbb-0aa3-4846-ab3b-c713bffc7bad")
+	)
+	(wire
+		(pts
+			(xy 77.47 81.28) (xy 78.74 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a0649e1-5ece-43dd-9a7b-ddd3c6be8ca1")
+	)
+	(wire
+		(pts
+			(xy 105.41 78.74) (xy 105.41 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23641015-b99f-40f3-8a55-29aceb31c23b")
+	)
 	(wire
 		(pts
 			(xy 173.99 55.88) (xy 175.26 55.88)
@@ -1838,6 +2217,26 @@
 	)
 	(wire
 		(pts
+			(xy 96.52 86.36) (xy 130.81 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34620ab9-6ad8-4984-bdd0-6d34fe36e32e")
+	)
+	(wire
+		(pts
+			(xy 105.41 71.12) (xy 105.41 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39e3dee0-2bef-4ec2-90a4-c4b94575b93f")
+	)
+	(wire
+		(pts
 			(xy 173.99 111.76) (xy 236.22 111.76)
 		)
 		(stroke
@@ -1845,6 +2244,26 @@
 			(type default)
 		)
 		(uuid "3ecfe9e7-7f9b-4911-b2d1-18783f934d4e")
+	)
+	(wire
+		(pts
+			(xy 77.47 83.82) (xy 87.63 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "431c2509-b51b-444b-b1c9-49051001c2e1")
+	)
+	(wire
+		(pts
+			(xy 77.47 86.36) (xy 96.52 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c292fa5-4fc9-45a1-b401-70b46ff94f8b")
 	)
 	(wire
 		(pts
@@ -1866,6 +2285,46 @@
 		)
 		(uuid "57f480cd-628c-4cdb-adca-5b07964cb222")
 	)
+	(wire
+		(pts
+			(xy 105.41 88.9) (xy 130.81 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aa446e5-76a4-4b6b-8439-7ceb46c7706f")
+	)
+	(bus
+		(pts
+			(xy 72.39 83.82) (xy 74.93 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5acafb40-8136-4dd6-b60f-a1df8e27e8c3")
+	)
+	(wire
+		(pts
+			(xy 96.52 69.85) (xy 96.52 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b7f54c3-ab72-4b21-87fc-df0e1a91b8e3")
+	)
+	(wire
+		(pts
+			(xy 78.74 81.28) (xy 130.81 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6395d746-22ae-4791-a1fe-aba6cd80c4bf")
+	)
 	(bus
 		(pts
 			(xy 241.3 33.02) (xy 238.76 33.02)
@@ -1878,6 +2337,46 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 69.85) (xy 78.74 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b5092ee-83e9-4765-b5b9-e9ae3772187c")
+	)
+	(wire
+		(pts
+			(xy 87.63 83.82) (xy 130.81 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c32cb18-ce9d-4e23-b657-5ef90c8fb2ff")
+	)
+	(wire
+		(pts
+			(xy 78.74 78.74) (xy 78.74 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d1f82a4-282a-4461-9662-b7ed916492d3")
+	)
+	(bus
+		(pts
+			(xy 74.93 78.74) (xy 74.93 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "733dd448-5b2c-4f2f-8f74-4e9471892616")
+	)
+	(wire
+		(pts
 			(xy 173.99 106.68) (xy 236.22 106.68)
 		)
 		(stroke
@@ -1885,6 +2384,46 @@
 			(type default)
 		)
 		(uuid "79bf06b1-a72a-4af8-9b70-a0a08c6490db")
+	)
+	(wire
+		(pts
+			(xy 87.63 78.74) (xy 87.63 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fff338f-b3ce-47b9-b28b-dc823238e1d8")
+	)
+	(wire
+		(pts
+			(xy 77.47 88.9) (xy 105.41 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8400dbec-a94b-45fc-a53c-b2e3f5239ca0")
+	)
+	(wire
+		(pts
+			(xy 96.52 78.74) (xy 96.52 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87e8b67b-2b07-4074-ae85-28b800079d17")
+	)
+	(wire
+		(pts
+			(xy 96.52 69.85) (xy 87.63 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94ab6333-9f81-4dee-8825-c6350aac09c2")
 	)
 	(wire
 		(pts
@@ -1936,6 +2475,36 @@
 		)
 		(uuid "b97ff2d1-6a6c-4535-bb1e-fb7ee36a5292")
 	)
+	(wire
+		(pts
+			(xy 78.74 69.85) (xy 78.74 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3040ffd-3dbd-4f34-b4b2-7faa12b9e9cf")
+	)
+	(wire
+		(pts
+			(xy 105.41 69.85) (xy 96.52 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c572fa7d-6283-4d40-845c-daabf9140f4c")
+	)
+	(bus
+		(pts
+			(xy 72.39 78.74) (xy 74.93 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8c802c9-ba19-4940-ab6d-c164ef6015de")
+	)
 	(bus
 		(pts
 			(xy 238.76 33.02) (xy 238.76 48.26)
@@ -1948,6 +2517,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 69.85) (xy 87.63 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9b4da5f-3224-4a43-98da-c719396aaabf")
+	)
+	(wire
+		(pts
 			(xy 222.25 48.26) (xy 236.22 48.26)
 		)
 		(stroke
@@ -1955,6 +2534,16 @@
 			(type default)
 		)
 		(uuid "dcb40f34-27c6-4662-8533-f01ae0c49e5f")
+	)
+	(bus
+		(pts
+			(xy 74.93 83.82) (xy 74.93 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e56ec5ed-24bb-4a41-b1b5-06570919d5fd")
 	)
 	(wire
 		(pts
@@ -1996,6 +2585,16 @@
 		)
 		(uuid "0d78b6f3-5260-4858-8db7-d56ae4100042")
 	)
+	(label "I2C1.SCL"
+		(at 80.01 81.28 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e8ec0d7-5433-4fc3-ae16-d19c455abda8")
+	)
 	(label "HOST.RX-"
 		(at 227.33 96.52 0)
 		(effects
@@ -2005,6 +2604,16 @@
 			(justify left bottom)
 		)
 		(uuid "21d84a8d-0662-4493-8f07-be485eb1f004")
+	)
+	(label "I2C1.SDA"
+		(at 80.01 83.82 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "262a77f6-cbe5-48f3-8b38-88f8b07105c4")
 	)
 	(label "HOST.TX+"
 		(at 227.33 106.68 0)
@@ -2036,6 +2645,16 @@
 		)
 		(uuid "64d38262-aef5-48e7-ad56-eed14088e59b")
 	)
+	(label "I2C0.SDA"
+		(at 80.01 86.36 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "a895b7cf-8fee-4ed4-8d52-a8dd23b7d0c2")
+	)
 	(label "HOST.VBUS"
 		(at 234.95 43.18 180)
 		(effects
@@ -2055,6 +2674,16 @@
 			(justify left bottom)
 		)
 		(uuid "d47fdc99-ef56-486a-87d6-adf196405c9b")
+	)
+	(label "I2C0.SCL"
+		(at 80.01 88.9 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "d555b542-1866-4ee0-baef-631ed2e6383e")
 	)
 	(hierarchical_label "HOST{ETH LED}"
 		(shape bidirectional)
@@ -2077,6 +2706,179 @@
 			(justify left)
 		)
 		(uuid "42593977-eb3b-473f-9a5c-4c89786aa352")
+	)
+	(hierarchical_label "I2C0{I2C}"
+		(shape bidirectional)
+		(at 72.39 83.82 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "96b7525f-6bc1-4d7c-9c09-d4bafefcbb39")
+	)
+	(hierarchical_label "I2C1{I2C}"
+		(shape bidirectional)
+		(at 72.39 78.74 180)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify right)
+		)
+		(uuid "d6f74cb2-50a6-4cda-b7e0-a6b73b143bd0")
+	)
+	(symbol
+		(lib_id "reekilib_res:res")
+		(at 78.74 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e3bd083-0fd1-44b1-9253-821782731c77")
+		(property "Reference" "R23"
+			(at 80.772 72.644 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "${Resistance}, ${Tolerance}, ${Power}"
+			(at 80.772 74.168 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "reekilib_res:RESC2012"
+			(at 78.994 86.106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 89.154 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Resistor single 2 pad"
+			(at 78.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Resistance" "4.7kΩ"
+			(at 80.772 74.168 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 80.772 75.692 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Power" "63mW"
+			(at 80.772 77.216 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" ""
+			(at 78.74 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MFG" ""
+			(at 92.71 92.456 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 122.555 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "afeb3fc1-1b59-4c70-b655-a5f69748d568")
+		)
+		(pin "2"
+			(uuid "f917f848-2ccf-4438-b69c-76fd8da40b9e")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/88bddcf3-091d-4999-8622-d323c703fd74"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "reekilib_som:teensy-4.1")
@@ -2215,9 +3017,11 @@
 		)
 		(pin "41"
 			(uuid "eea25913-43b2-4caa-97db-4c43d6b400b2")
+			(alternate "I2C0.SCL")
 		)
 		(pin "38"
 			(uuid "1f664fd7-2516-42d0-8f70-95b59f2431bf")
+			(alternate "I2C1.SCL")
 		)
 		(pin "23"
 			(uuid "f07b8b55-6df6-4e5b-8019-9d1af29d8bb8")
@@ -2242,6 +3046,7 @@
 		)
 		(pin "40"
 			(uuid "ade5a1f3-aa2a-426e-a41a-5a0032fd67bf")
+			(alternate "I2C0.SDA")
 		)
 		(pin "44"
 			(uuid "da8d95df-cbf4-4d00-a622-575087115318")
@@ -2296,6 +3101,7 @@
 		)
 		(pin "39"
 			(uuid "7e7308df-1828-4386-92c3-c27ddcb1c82f")
+			(alternate "I2C1.SDA")
 		)
 		(pin "28"
 			(uuid "308bd21a-bc50-49b7-aabc-245cb4399389")
@@ -2461,6 +3267,383 @@
 	)
 	(symbol
 		(lib_id "reekilib_pwr:VDD")
+		(at 78.74 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6ca6e51-9214-4962-b85b-90ca8ac87d62")
+		(property "Reference" "#PWR09"
+			(at 78.74 65.405 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 78.74 67.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 78.74 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0e282e6-cedd-4ac4-8782-54081ee8ab81")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/88bddcf3-091d-4999-8622-d323c703fd74"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "reekilib_res:res")
+		(at 96.52 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c6b74c4f-ad8d-4f11-acf8-9b13e0e475bb")
+		(property "Reference" "R25"
+			(at 98.552 72.644 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "${Resistance}, ${Tolerance}, ${Power}"
+			(at 98.552 74.168 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "reekilib_res:RESC2012"
+			(at 96.774 86.106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 89.154 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Resistor single 2 pad"
+			(at 96.52 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Resistance" "4.7kΩ"
+			(at 98.552 74.168 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 98.552 75.692 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Power" "63mW"
+			(at 98.552 77.216 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" ""
+			(at 96.52 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MFG" ""
+			(at 110.49 92.456 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 140.335 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "22c6495b-8c41-4f6e-bc70-7e35c2db6d9c")
+		)
+		(pin "2"
+			(uuid "f66d60f4-a4de-48c2-885b-4a9c5aeec66f")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/88bddcf3-091d-4999-8622-d323c703fd74"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "reekilib_res:res")
+		(at 87.63 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ccc7a45f-178e-4aea-9d35-5e876ce1cd0d")
+		(property "Reference" "R24"
+			(at 89.662 72.644 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "${Resistance}, ${Tolerance}, ${Power}"
+			(at 89.662 74.168 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "reekilib_res:RESC2012"
+			(at 87.884 86.106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 89.154 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Resistor single 2 pad"
+			(at 87.63 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Resistance" "4.7kΩ"
+			(at 89.662 74.168 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 89.662 75.692 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Power" "63mW"
+			(at 89.662 77.216 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" ""
+			(at 87.63 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MFG" ""
+			(at 101.6 92.456 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 131.445 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "055c4dd8-13e4-431d-abb1-c5fb052bc490")
+		)
+		(pin "2"
+			(uuid "4f85cb6f-b547-4068-b6eb-39a5a4d8153a")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/88bddcf3-091d-4999-8622-d323c703fd74"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "reekilib_pwr:VDD")
 		(at 175.26 53.34 0)
 		(unit 1)
 		(body_style 1)
@@ -2529,6 +3712,157 @@
 			(project "flou"
 				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/88bddcf3-091d-4999-8622-d323c703fd74"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "reekilib_res:res")
+		(at 105.41 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2978e9d-3ec3-4704-ab38-e77fd1fcedf7")
+		(property "Reference" "R26"
+			(at 107.442 72.644 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "${Resistance}, ${Tolerance}, ${Power}"
+			(at 107.442 74.168 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "reekilib_res:RESC2012"
+			(at 105.664 86.106 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 89.154 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Resistor single 2 pad"
+			(at 105.41 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Resistance" "4.7kΩ"
+			(at 107.442 74.168 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 107.442 75.692 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Power" "63mW"
+			(at 107.442 77.216 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" ""
+			(at 105.41 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "MFG" ""
+			(at 119.38 92.456 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Link" ""
+			(at 149.225 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "9938bd35-0540-424b-90db-aa3977707719")
+		)
+		(pin "2"
+			(uuid "89e1ff07-0414-4882-b3db-4fc7abeeda27")
+		)
+		(instances
+			(project "flou"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/88bddcf3-091d-4999-8622-d323c703fd74"
+					(reference "R26")
 					(unit 1)
 				)
 			)

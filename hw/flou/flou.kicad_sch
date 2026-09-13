@@ -3775,6 +3775,66 @@
 				)
 			)
 		)
+		(pin "LED.DIN" input
+			(at 184.15 49.53 180)
+			(uuid "0098c305-e935-4292-87f7-32181f40a476")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED.DOUT" output
+			(at 184.15 52.07 180)
+			(uuid "f57b25eb-3170-4ec9-9cab-c42177d678b8")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLICEC.POT" output
+			(at 184.15 59.69 180)
+			(uuid "a81c7e5a-8d1b-48fe-b6f3-800083aadfb1")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLICED.POT" output
+			(at 184.15 62.23 180)
+			(uuid "2325ff8e-276b-4662-8db3-4c317857c617")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLICEA.POT" output
+			(at 184.15 54.61 180)
+			(uuid "63c5702d-04ac-4b55-aa5f-60336c87185b")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "SLICEB.POT" output
+			(at 184.15 57.15 180)
+			(uuid "e6036cca-7c36-44ab-8202-4dcae5353555")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "flou"
 				(path "/e55f2700-f75a-4062-8a27-fe258faa8966"
@@ -3834,6 +3894,46 @@
 				)
 			)
 		)
+		(pin "LED.DIN" input
+			(at 184.15 88.9 180)
+			(uuid "e4560933-d5f9-456f-b917-566de8943d28")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED.DOUT" output
+			(at 184.15 91.44 180)
+			(uuid "3dc50d20-5863-4e42-8c43-180aba9f36e3")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "TPL{I2C}" bidirectional
+			(at 184.15 97.79 180)
+			(uuid "bf3553e1-9f63-4f75-a1b6-b20ba2b4a593")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "TPR{I2C}" bidirectional
+			(at 184.15 100.33 180)
+			(uuid "bda1a7b6-c278-458a-804e-6864faf2f81f")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
 		(instances
 			(project "flou"
 				(path "/e55f2700-f75a-4062-8a27-fe258faa8966"
@@ -3891,6 +3991,26 @@
 					(size 1.27 1.27)
 					(thickness 0.1588)
 				)
+			)
+		)
+		(pin "HOST{ETH LED}" bidirectional
+			(at 114.3 38.1 180)
+			(uuid "420b421e-a10c-4f93-87e7-f188c7b5e815")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(pin "HOST{USB2}" bidirectional
+			(at 114.3 41.91 180)
+			(uuid "98548c24-6253-4045-bf31-a415bf8fc951")
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
 			)
 		)
 		(instances

@@ -1424,7 +1424,7 @@
         "uuid": "e55f2700-f75a-4062-8a27-fe258faa8966"
       }
     ],
-    "used_designators": "J1,D1-4,C2-7,P1-5,R2-9,#PWR5-38,U1-5",
+    "used_designators": "J1-3,D1-17,C2-10,P1-5,R2-26,#PWR5-70,U1-5",
     "variants": []
   },
   "sheets": [
@@ -1457,9 +1457,9 @@
     "address": "1207 st-andre, montreal, Ca",
     "author": "Laurence DV",
     "corp": "RealEE inc",
-    "name": "(template)",
+    "name": "flou",
     "reviewer": "",
-    "revision": "A0",
+    "revision": "a0",
     "weburl": "https://gitlab.com/real-ee/lib/reekicad"
   },
   "tuning_profiles": {
