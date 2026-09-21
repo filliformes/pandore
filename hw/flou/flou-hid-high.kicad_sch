@@ -1221,16 +1221,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 120.65) (xy 200.66 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21721d1e-d9cc-48d8-a682-d0ce7d5d6b22")
-	)
-	(wire
-		(pts
 			(xy 110.49 69.85) (xy 110.49 68.58)
 		)
 		(stroke
@@ -1431,6 +1421,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 120.65) (xy 200.66 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42c0acd2-8092-4f9a-8996-4a1c16e13dac")
+	)
+	(wire
+		(pts
 			(xy 115.57 46.99) (xy 116.84 46.99)
 		)
 		(stroke
@@ -1438,16 +1438,6 @@
 			(type default)
 		)
 		(uuid "45db9ba2-3650-428f-8df8-ffc77c029bf5")
-	)
-	(wire
-		(pts
-			(xy 53.34 50.8) (xy 53.34 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4862f109-84fa-4ba4-a5d2-8e32daaba3cc")
 	)
 	(wire
 		(pts
@@ -1711,6 +1701,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 87.63) (xy 53.34 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ab4d503-e72d-492a-9615-7bfb41d29bae")
+	)
+	(wire
+		(pts
 			(xy 180.34 109.22) (xy 46.99 109.22)
 		)
 		(stroke
@@ -1738,6 +1738,16 @@
 			(type default)
 		)
 		(uuid "a661403e-6a5d-4d6b-8b4e-ba3c39d76b0e")
+	)
+	(wire
+		(pts
+			(xy 46.99 87.63) (xy 53.34 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a911164a-516d-453c-bbb9-6395c61f3ab1")
 	)
 	(wire
 		(pts
@@ -1881,16 +1891,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 91.44) (xy 53.34 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e61a0493-cb82-4e62-84bf-260704ef26aa")
-	)
-	(wire
-		(pts
 			(xy 110.49 50.8) (xy 106.68 50.8)
 		)
 		(stroke
@@ -1962,7 +1962,7 @@
 	)
 	(hierarchical_label "LED.DOUT"
 		(shape output)
-		(at 46.99 120.65 180)
+		(at 46.99 87.63 180)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -1973,7 +1973,7 @@
 	)
 	(hierarchical_label "LED.DIN"
 		(shape input)
-		(at 46.99 91.44 180)
+		(at 46.99 120.65 180)
 		(effects
 			(font
 				(size 1.016 1.016)

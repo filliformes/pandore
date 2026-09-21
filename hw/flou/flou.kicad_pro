@@ -821,6 +821,21 @@
       "/High section/SLICED.POT": [
         "ANA"
       ],
+      "/Host/HOST.RX+": [
+        "D100Ω"
+      ],
+      "/Host/HOST.RX-": [
+        "D100Ω"
+      ],
+      "/Host/HOST.TX+": [
+        "D100Ω"
+      ],
+      "/Host/HOST.TX-": [
+        "D100Ω"
+      ],
+      "/Low section/LED.DIN": [
+        "WS2812B"
+      ],
       "/Low section/LED.DOUT": [
         "WS2812B"
       ],
@@ -1536,7 +1551,7 @@
         "uuid": "e55f2700-f75a-4062-8a27-fe258faa8966"
       }
     ],
-    "used_designators": "B1-3,J1-3,D1-17,C2-10,P1-5,R2-34,#PWR5-78,U1-5",
+    "used_designators": "B1-3,J1-3,J20,D1-17,C2-11,P1-5,R2-36,#PWR5-84,U1-5,U25",
     "variants": []
   },
   "sheets": [
