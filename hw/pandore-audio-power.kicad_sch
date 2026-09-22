@@ -5218,26 +5218,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "TODO: correct fb resistor network\nR153 should be 124k\nR154 should be 2.49k"
-		(exclude_from_sim no)
-		(at 193.04 156.21 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-		)
-		(uuid "99d9ede6-5978-4cd8-be76-2067d276b9ad")
-	)
-	(text "Frt = 1MHz"
-		(exclude_from_sim no)
-		(at 68.58 170.18 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-		)
-		(uuid "b05b6216-7222-4597-a55c-1ba9e4eabb71")
-	)
 	(text "VOUT = [47.35 - 49.23]V"
 		(exclude_from_sim no)
 		(at 246.38 147.955 0)
@@ -5247,16 +5227,6 @@
 			)
 		)
 		(uuid "ca27d153-f42c-43fc-a09b-a065c3391b26")
-	)
-	(text "Tss = 12n/10µ = 1.2ms"
-		(exclude_from_sim no)
-		(at 73.66 167.64 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-		)
-		(uuid "dde98cc6-8618-480c-bff4-4aaffb03bfeb")
 	)
 	(junction
 		(at 113.03 44.45)
