@@ -160328,6 +160328,17 @@
 				(xyz -0 -0 -0)
 			)
 		)
+		(model "${KIPRJMOD}/fixi2s/fixi2s.step"
+			(offset
+				(xyz 17.5 12 3)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -0 -0 -180)
+			)
+		)
 	)
 	(footprint "reekilib_sot:SOT95P280X100-3"
 		(layer "B.Cu")
