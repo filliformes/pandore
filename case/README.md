@@ -50,14 +50,18 @@ Defaults are set for a **QIDI Q2** (270 × 270 mm bed). The case is 266.2 × 118
 
 ## Hardware
 
-| Item | Qty |
-|---|---|
-| M3 × 16 socket or button head screws | 7 |
-| M3 heat-set inserts, Ø4 × 5.5 (or set `screw_mode = selftap`) | 7 |
-| M3 nut, for MNT6 | 1 |
-| M3 × 16 screw, for MNT6 | 1 |
-| Self-adhesive rubber feet, Ø10 | 4 |
-| M3 screws for the combo-jack ears (optional, `combo_screws`) | 4 |
+Every screw goes up from under the base, through a standoff and the PCB's own mounting hole.
+
+| Item | Qty | Where |
+|---|---|---|
+| M3 × 16 screw | 5 | MNT2, MNT3, MNT4, MNT5, MNT8, into heat-set inserts in the cover columns |
+| M3 heat-set insert, Ø4 hole × 5.5 long | 5 | Pressed into those five columns from below, cover upside down |
+| M3 × 20 screw | 2 | MNT1 and MNT7, self-tapping into a 2.6 mm pilot |
+| M3 × 15 screw + M3 nut | 1 | MNT6, nut on top of the PCB. Not longer: the volume-pot shaft is 3.5 mm above it. Optional |
+| M3 × 6 screw | 4 | Combo-jack ears on the back panel (optional, `combo_screws`) |
+| Self-adhesive rubber feet, Ø10 | 4 | Recesses under the base |
+
+MNT1 and MNT7 squeeze between connectors, so their columns are only 6 and 5.5 mm wide. That is too thin around an insert, so the model gives them a self-tap pilot automatically (`insert_min_wall`). With `screw_mode = selftap`, every column gets a pilot: use M3 × 20 everywhere except MNT6. The console lists the exact length for each hole.
 
 ## Where the numbers come from
 

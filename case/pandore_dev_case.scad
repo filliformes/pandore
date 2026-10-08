@@ -158,6 +158,8 @@ screw_mode = "insert"; // [insert, selftap]
 insert_d = 4.0; // [3.2:0.1:5]
 insert_len = 5.5; // [3:0.5:8]
 selftap_d = 2.6; // [2.2:0.1:3]
+// Thinnest wall allowed around a heat-set insert; thinner columns get a self-tap pilot instead
+insert_min_wall = 1.4; // [0.8:0.1:3]
 m3_clear = 3.4; // [3.1:0.1:3.8]
 head_d = 6.2; // [5.5:0.1:7]
 head_h = 3.2; // [2:0.1:5]
@@ -226,6 +228,10 @@ function top_in(x, y) = in_dimple(x, y, wall) ? dimple_height
 function ceil_at(x) = x >= STEP_X ? min(deck_height, main_top(YI) - top_t) : main_top(YI) - top_t;
 function open_top(r) = r[7] == "circle" ? r[10] + (r[8] + open_clr) / 2
                      : r[10] + (r[9] + open_clr) / 2;
+// heat-set insert only where the column wall around it stays thick enough
+function uses_insert(m) = screw_mode == "insert" && (m[2] - insert_d) / 2 >= insert_min_wall;
+// screw length from the counterbore floor up to the wanted tip height above the PCB top
+function screw_len(tip) = floor_t - head_h + standoff_h + PCB_T + tip;
 function side_gap(s) = s == "back" ? gb : s == "front" ? gf : s == "right" ? gr : gl;
 TILT = atan((TOPB - TOPF) / ((Y1 - corner_r) - (Y0 + corner_r)));
 
@@ -275,8 +281,14 @@ module report() {
                      r[2] >= STEP_X ? "deck_height" : "main_height"));
         if (OUT_W > bed_x) echo(str("  back panel is ", OUT_W, " mm long: print it diagonally"));
     }
-    screw = floor_t - head_h + standoff_h + PCB_T + (screw_mode == "insert" ? insert_len : 8) - 0.5;
-    echo(str("  M3 screws from below: ~", screw, " mm  (MNT6 uses a nut on top, pot shaft above it)"));
+    // M3 screws from below, per mounting hole (MOUNTS order = MNT1..MNT8)
+    for (i = [0 : len(MOUNTS) - 1]) {
+        m = MOUNTS[i];
+        echo(str("  MNT", i + 1, ": ",
+            m[2] <= 0       ? str("M3 x ~", screw_len(2.6), " + nut on the PCB (tip must stay under the pot shaft, 3.5 mm up)")
+          : uses_insert(m)  ? str("M3 x ~", screw_len(insert_len - 0.5), " into a heat-set insert")
+          :                   str("M3 x ~", screw_len(8), " self-tapping into a ", selftap_d, " mm pilot")));
+    }
 }
 report();
 
@@ -509,7 +521,7 @@ module columns() {
 
 module column_holes() {
     for (m = MOUNTS) if (m[2] > 0) translate([m[0], m[1], -EPS]) {
-        if (screw_mode == "insert") {
+        if (uses_insert(m)) {
             cylinder(d = insert_d, h = insert_len + 0.5);
             cylinder(d1 = insert_d + 0.8, d2 = insert_d, h = 0.4);
         } else
