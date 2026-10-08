@@ -53,7 +53,7 @@ The analog front-end (OPA1656 at -131 dB THD, THS4521 at -112 dB) significantly 
 | Line Out (×1) | Neutrik NSJ12HF-1 | 6.35mm TRS |
 | Monitor | Same Sky SJ3-35083B-TR | 3.5mm TRS |
 | MIDI In/Out | Same Sky SDS-50J (×2) | 5-pin DIN |
-| Teensy USB | Same Sky CPG-23-SMT-TR (×2) | USB-C |
+| Teensy USB | Teensy 4.1 onboard jack | micro-USB (B) |
 
 ## Performance Class
 

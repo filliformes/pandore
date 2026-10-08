@@ -484,7 +484,7 @@ be read in software.
 | Line Out (×1) | Neutrik NSJ12HF-1 | 6.35mm TRS |
 | Monitor | Same Sky SJ3-35083B-TR | 3.5mm TRS |
 | MIDI In/Out | Same Sky SDS-50J (×2) | 5-pin DIN |
-| Teensy USB-D± tap (J28, J29) | Same Sky CPG-23-SMT-TR (×2) | **Pogo pin** (spring contact, NOT USB-C). Contacts Teensy's bottom-side USB-D+/D- pads. Teensy's own USB-C jack is what's exposed at Pandore's panel. |
+| Teensy USB-D± tap (J28, J29) | Same Sky CPG-23-SMT-TR (×2) | **Pogo pin** (spring contact, NOT a USB receptacle). Contacts Teensy's bottom-side USB-D+/D- pads. The Teensy's own **micro-USB** jack (left edge of the board, ~14 mm inside the outline) is the user-facing Teensy port. |
 
 ### Audio Performance
 
@@ -553,7 +553,7 @@ Pandore taps the Teensy's bottom-side USB-D+/D- exposed pads via **2× spring-lo
 | J28 | `AUDIO.D-` | Same Sky CPG-23-SMT-TR (Ø1.80 mm pad / Ø1.35 mm hole) |
 | J29 | `AUDIO.D+` | Same Sky CPG-23-SMT-TR (Ø1.80 mm pad / Ø1.35 mm hole) |
 
-When the Teensy is socketed onto its TSW header stack, the pogo pins make spring contact with the Teensy's underside pads — wiring USB-D± from the Teensy into Pandore's audio USB lane (`AUDIO.USB{USB2}` → LattePanda Mu) without any wires. The Teensy's own USB-C jack remains accessible at Pandore's back panel for direct user connection.
+When the Teensy is socketed onto its TSW header stack, the pogo pins make spring contact with the Teensy's underside pads — wiring USB-D± from the Teensy into Pandore's audio USB lane (`AUDIO.USB{USB2}` → LattePanda Mu) without any wires. The Teensy's own micro-USB jack remains reachable from Pandore's left side for direct user connection.
 
 **Soldering order matters when stacking:**
 1. Hand-solder the **CPG-23 pogo pins** to J28, J29 first (Pandore PCB, fine SMT work)
@@ -584,7 +584,7 @@ pogo pins and series jumpers **`JMP6`/`JMP7`**.
 > `USBD.VUSB` (pad 59) ← **`U33`** (ET20162 load switch) ← `V5`, whose **enable is
 > `AUDIO.EN` = Mu `GPP_F12`**. If the host never drives `GPP_F12` high, `U33`
 > stays off, the Teensy is unpowered, and it will not enumerate **on any BIOS**.
-> With a USB-C cable it is powered by that port's VBUS instead — which is why
+> With a micro-USB cable it is powered by that port's VBUS instead — which is why
 > cabling "works" and the pogo path appears dead.
 >
 > Any pogo-path test must: (1) fit `JMP6`/`JMP7`, (2) drive `GPP_F12` high,
@@ -598,7 +598,7 @@ Also: stock Mu BIOS declares `USB2_P6` "dedicated for USB Type-C ... cannot be
 used as a standard USB port". LattePanda's own design guide confirms this is
 **firmware policy, not silicon**. Bench-confirmed 2026-09-13: with `JMP6`/`JMP7`
 fitted and 5 V present, the Teensy does **not** enumerate over the pogo path on
-stock BIOS, but **does** when cabled from its own USB-C to a Pandore USB-A port.
+stock BIOS, but **does** when cabled from its own micro-USB to a Pandore USB-A port.
 Device and firmware are fine; the port is the difference.
 
 Leave the Teensy's underside `VUSB`↔`VIN` pads **intact** — the common "cut for
@@ -834,7 +834,7 @@ For firmware development before Pandore PCB arrives:
 
 **USB (8 lanes from LattePanda Mu — NOT 8 user-facing ports):**
 
-> **Important distinction.** The LattePanda Mu exposes **8 USB lanes** (logical) to the carrier. Pandore breaks them out into **only 4 user-facing USB-A receptacles**: J2 (USB2-A_2stacked, Same Sky 61400826021) = 2× USB 2.0 ports stacked, and J3 (USB3-A_2stacked, Amphenol 1003-004-01010) = 2× USB 3.0 ports stacked. The remaining lanes are routed internally (Teensy audio bridge, Intel AX210 WiFi/BT M.2 module, etc.). The only panel USB-C is the **Teensy 4.1's own onboard USB-C jack**, exposed at the back panel; J28/J29 are **not** USB-C receptacles — they are CPG-23 pogo pins that tap the Teensy's underside USB-D± pads (see Physical Audio I/O). **When writing for non-technical audiences (sub, paper, presentation): say "4 USB-A ports + 1 USB-C (Teensy)", not "8 USB".**
+> **Important distinction.** The LattePanda Mu exposes **8 USB lanes** (logical) to the carrier. Pandore breaks them out into **only 4 user-facing USB-A receptacles**: J2 (USB2-A_2stacked, Same Sky 61400826021) = 2× USB 2.0 ports stacked, and J3 (USB3-A_2stacked, Amphenol 1003-004-01010) = 2× USB 3.0 ports stacked. The remaining lanes are routed internally (Teensy audio bridge, Intel AX210 WiFi/BT M.2 module, etc.). There is **no USB-C** on Pandore. The only other user USB port is the **Teensy 4.1's own onboard micro-USB jack**, reachable from the left side (~14 mm inside the board outline); J28/J29 are **not** USB receptacles — they are CPG-23 pogo pins that tap the Teensy's underside USB-D± pads (see Physical Audio I/O). **When writing for non-technical audiences (sub, paper, presentation): say "4 USB-A ports + 1 micro-USB (Teensy)", not "8 USB".**
 
 | Lane | Type | Description |
 |------|------|-------------|
@@ -846,7 +846,7 @@ For firmware development before Pandore PCB arrives:
 | `USBP6{USB2}` | USB 2.0 | Internal |
 | `USBP7{USB2}` | USB 2.0 | Internal |
 | `USBP8{USB2}` | USB 2.0 | Internal |
-| `AUDIO.USB{USB2}` | USB 2.0 | Teensy audio bridge — **routed via 2× pogo pins (J28/J29 = Same Sky CPG-23-SMT-TR) that contact the Teensy's bottom-side USB-D+/D- pads**. The Teensy's own front-edge USB-C jack is what's exposed at Pandore's back panel. |
+| `AUDIO.USB{USB2}` | USB 2.0 | Teensy audio bridge — **routed via 2× pogo pins (J28/J29 = Same Sky CPG-23-SMT-TR) that contact the Teensy's bottom-side USB-D+/D- pads**. The Teensy's own micro-USB jack (left side of the board) is the user-facing Teensy port. |
 
 **PCIe:**
 | Lane | Type | Description |
@@ -1047,7 +1047,7 @@ Connectors and footprints are on the PCB; the parts themselves must be hand-sold
 | 10 | — | 1 | **Teensy 4.1** (U9) | — | PJRC Teensy 4.1 (SparkFun DEV-20359 = headerless) | Mouser / PJRC / DigiKey | Footprint `reekilib_som:teensy_4.1`, 2.54 mm pitch THT, 24+24+5 pins |
 | 10a | — | 2 | **Teensy long-row headers** | — | Samtec **TSW-124-07-T-S** | Mouser 200-TSW12407TS | 24-pin, 2.54 mm pitch, **2.54 mm insulator** (sets Teensy↔Pandore gap), direct-solder stack |
 | 10b | — | 1 | **Teensy USB-host header** | — | Samtec **TSW-105-07-T-S** | Mouser 200-TSW10507TS | 5-pin, same family |
-| 10c | — | 2 | **USB-D± pogo pins** (J28, J29) | — | Same Sky **CPG-23-SMT-TR** | Mouser 490-CPG-23-SMT-TR | **Spring contacts that tap Teensy's bottom-side USB-D+/D- pads** — NOT USB-C receptacles. Working height 2.50–2.90 mm (normal 2.70 mm), Ø1.80 pad / Ø1.35 hole, hand-soldered |
+| 10c | — | 2 | **USB-D± pogo pins** (J28, J29) | — | Same Sky **CPG-23-SMT-TR** | Mouser 490-CPG-23-SMT-TR | **Spring contacts that tap Teensy's bottom-side USB-D+/D- pads** — NOT USB receptacles. Working height 2.50–2.90 mm (normal 2.70 mm), Ø1.80 pad / Ø1.35 hole, hand-soldered |
 | 11 | — | 1 | **M.2 NVMe SSD** (J13) | — | User choice | — | Storage for host OS / samples |
 | 12 | — | 1 | **M.2 WiFi/BT** (J19) | — | **Intel AX210** (WiFi 6E + BT 5.3) | Amazon.ca | |
 

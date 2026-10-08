@@ -104,7 +104,7 @@ Pandore is a custom-designed PCB built around the [LattePanda Mu](https://www.la
 ### Connectivity
 
 - **Ethernet** — 2× Gigabit Ethernet via Realtek RTL8111H-CG PCIe controllers (U7, U8), 2× shielded RJ45 with isolation transformers (Würth 749020111A)
-- **USB** — 4× USB-A ports (2× USB 3.0 via J3 + 2× USB 2.0 via J2) broken out from the LattePanda Mu's 8 USB lanes (remaining lanes are internal — Teensy audio bridge, AX210 WiFi/BT); plus the Teensy 4.1's own USB-C jack exposed at the back panel
+- **USB** — 4× USB-A ports (2× USB 3.0 via J3 + 2× USB 2.0 via J2) broken out from the LattePanda Mu's 8 USB lanes (remaining lanes are internal — Teensy audio bridge, AX210 WiFi/BT); plus the Teensy 4.1's own micro-USB jack, reachable from the left side of the board
 - **MIDI** — 5-pin DIN IN/OUT with H11L1 optoisolation
 - **Display** — 24-pin 0.5mm FPC ZIF connector (GCT FFC2A32-24-T) for OLED status display (SSD1309, 128×64 px, 1.54") — see [Components Requiring Separate Assembly](#components-requiring-separate-assembly)
 - **M.2 Key-M** — PCIe x4 (NVMe SSD)
@@ -190,8 +190,8 @@ The PCBWay PCBA order covers all SMD components. The following through-hole and 
 | 56 | 2 | J17, J18 | Grove connectors | TE **440055-4** | HPI 2.0mm R/A THT (replaces BOM 2041145-4, same family) |
 | 105 | 1 | R273 | Headphone volume pot | Bourns **PTR902-2020K-A103** | Audio taper, 20mm shaft (replaces BOM 2015K-B103, linear, 15mm) |
 | — | 1 | J25 | OLED display panel | **Microtips REX012864AYAP3N00000** (primary) or Midas MCOT128064B1V-WM (alt) | SSD1309, 128×64, 24-pin 0.5mm FPC; J25 ZIF socket is PCBWay-assembled |
-| — | 1 | U9 | Audio/MIDI bridge module | **PJRC Teensy 4.1** (SparkFun DEV-20359, headerless) | Mounted on Samtec TSW headers; its own USB-C jack is exposed at the panel |
-| — | 2 | J28, J29 | Teensy USB-D± pogo pins | Same Sky **CPG-23-SMT-TR** | Spring contacts tapping the Teensy's underside USB-D+/D− pads — **not** USB-C receptacles; hand-soldered |
+| — | 1 | U9 | Audio/MIDI bridge module | **PJRC Teensy 4.1** (SparkFun DEV-20359, headerless) | Mounted on Samtec TSW headers; its own micro-USB jack is reachable from the left side of the board |
+| — | 2 | J28, J29 | Teensy USB-D± pogo pins | Same Sky **CPG-23-SMT-TR** | Spring contacts tapping the Teensy's underside USB-D+/D− pads — **not** USB receptacles; hand-soldered |
 | — | 1 | J13 | NVMe SSD | User choice | M.2 2280 Key-M, PCIe x4 |
 | — | 1 | J19 | WiFi/BT module | **Intel AX210** (WiFi 6E + BT 5.3) | M.2 2230 Key-E |
 
