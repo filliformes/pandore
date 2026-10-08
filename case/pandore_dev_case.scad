@@ -132,13 +132,39 @@ oled_aa_dy = 1.5; // [-4:0.1:4]
 /* [Labels] */
 labels = true;
 label_size = 2.8; // [2:0.1:5]
-engrave_depth = 0.6; // [0.2:0.1:1.5]
+// raised = letters stand proud of the top; engraved = grooves; inset = raised letters
+// sitting in a shallow pocket, flush with the top (prints flat with the cover upside down)
+label_style = "raised"; // [raised, engraved, inset]
+// Letter height (raised / inset) or groove depth (engraved)
+label_depth = 0.6; // [0.2:0.1:1.5]
 logo = true;
 logo_text = "PANDORE";
 logo_size = 12; // [6:0.5:24]
-logo_x = 55; // [10:1:180]
+// Logo centre x; 0 = centred on the main (raised) top
+logo_x = 0; // [0:1:180]
 logo_y = 76; // [45:1:100]
 sub_text = "dev case  ·  rev A0";
+
+/* [Mounting] */
+// Job of each PCB mounting hole.
+//  board = PCB screwed down to the base: heat-set insert in the standoff, short screw from the top.
+//  cover = screw from under the base, through standoff + PCB, into a cover column.
+// MNT1 back-right (beside the 12 V jack)
+mnt1 = "board"; // [board, cover]
+// MNT2 front-right
+mnt2 = "cover"; // [board, cover]
+// MNT3 front, right of the Mu module
+mnt3 = "cover"; // [board, cover]
+// MNT4 front, left of the PWR button
+mnt4 = "board"; // [board, cover]
+// MNT5 front-left
+mnt5 = "cover"; // [board, cover]
+// MNT6 back-left, under the volume-pot shaft (no room for a cover column)
+mnt6 = "board"; // [board, cover]
+// MNT7 back, between IN 1 and MIDI OUT
+mnt7 = "board"; // [board, cover]
+// MNT8 back, between MIDI IN and ETH 1
+mnt8 = "cover"; // [board, cover]
 
 /* [Fit and hardware] */
 // Gaps between PCB edge and inner wall face (back is set by the combo-jack shoulders)
@@ -228,6 +254,9 @@ function top_in(x, y) = in_dimple(x, y, wall) ? dimple_height
 function ceil_at(x) = x >= STEP_X ? min(deck_height, main_top(YI) - top_t) : main_top(YI) - top_t;
 function open_top(r) = r[7] == "circle" ? r[10] + (r[8] + open_clr) / 2
                      : r[10] + (r[9] + open_clr) / 2;
+ROLES = [mnt1, mnt2, mnt3, mnt4, mnt5, mnt6, mnt7, mnt8];
+function is_cover(i) = ROLES[i] == "cover" && MOUNTS[i][2] > 0;   // MNT6 can't carry a column
+LOGO_X = logo_x > 0 ? logo_x : (X0 + (deck_enable ? deck_x - wall : X1)) / 2;
 // heat-set insert only where the column wall around it stays thick enough
 function uses_insert(m) = screw_mode == "insert" && (m[2] - insert_d) / 2 >= insert_min_wall;
 // screw length from the counterbore floor up to the wanted tip height above the PCB top
@@ -281,14 +310,17 @@ module report() {
                      r[2] >= STEP_X ? "deck_height" : "main_height"));
         if (OUT_W > bed_x) echo(str("  back panel is ", OUT_W, " mm long: print it diagonally"));
     }
-    // M3 screws from below, per mounting hole (MOUNTS order = MNT1..MNT8)
+    // screw per mounting hole (MOUNTS order = MNT1..MNT8)
     for (i = [0 : len(MOUNTS) - 1]) {
         m = MOUNTS[i];
         echo(str("  MNT", i + 1, ": ",
-            m[2] <= 0       ? str("M3 x ~", screw_len(2.6), " + nut on the PCB (tip must stay under the pot shaft, 3.5 mm up)")
-          : uses_insert(m)  ? str("M3 x ~", screw_len(insert_len - 0.5), " into a heat-set insert")
-          :                   str("M3 x ~", screw_len(8), " self-tapping into a ", selftap_d, " mm pilot")));
+            !is_cover(i)    ? str("board  M3 x 6 button head from the top, into a heat-set insert in the base standoff",
+                                  ROLES[i] == "cover" ? "   <- WARNING: no room for a cover column here" : "")
+          : uses_insert(m)  ? str("cover  M3 x ~", screw_len(insert_len - 0.5), " from below, into a heat-set insert in the cover column")
+          :                   str("cover  M3 x ~", screw_len(8), " from below, self-tapping into a ", selftap_d, " mm pilot")));
     }
+    if ((standoff_d - insert_d) / 2 < insert_min_wall)
+        echo("WARNING: standoff_d too thin for the base heat-set inserts");
 }
 report();
 
@@ -471,56 +503,79 @@ module top_cuts() {
     }
     // RGBA cable hole
     if (rgba_hole) top_prism(241.2, 12.1) translate([241.2, 12.1]) circle(d = 10);
-    // engraving
-    if (labels) labels3d();
-    if (logo) {
-        engrave(logo_x, logo_y, logo_text, logo_size, 0, 1.6);
-        engrave(logo_x, logo_y - logo_size * 0.95, sub_text, logo_size * 0.3, 0, 0);
-    }
+    // grooves for engraved labels, pockets for inset labels
+    labels_cut();
 }
 
-module engrave(x, y, txt, size, rot = 0, spacing = 1) {
-    translate([x, y, top_out(x, y) - engrave_depth])
-        linear_extrude(engrave_depth + 10) rotate(rot)
-            text(txt, size = size, font = FONT, halign = "center", valign = "center",
-                 spacing = spacing > 0 ? spacing : 1);
-}
+// keep a horizontal label entirely on one side of the deck step (approximate text width)
+function nudge(e) = let(hw = len(e[2]) * e[3] * 0.36 * e[5], x = e[0])
+    (!deck_enable || e[4] != 0) ? e :
+    (x < deck_x && x + hw > deck_x - 1.5) ? [deck_x - 1.5 - hw, e[1], e[2], e[3], e[4], e[5]] :
+    (x >= deck_x && x - hw < deck_x + 1.5) ? [deck_x + 1.5 + hw, e[1], e[2], e[3], e[4], e[5]] : e;
 
-// every engraved label: [x, y, text, size, rotation]
-function label_list() = let(inset = top_chamfer + label_size * 0.9 + 1.2) concat(
+// every label on the top: [x, y, text, size, rotation, letter spacing]
+function label_list() = [for (e = raw_labels()) nudge(e)];
+function raw_labels() = let(inset = top_chamfer + label_size * 0.9 + 1.2) concat(
+  !labels ? [] : concat(
     [for (r = ALL_OPENINGS) if (r[12] != "")
-        r[1] == "back"  ? [r[2], Y1 - inset, r[12], label_size, 0] :
-        r[1] == "front" ? [r[2], Y0 + inset, r[12], label_size, 0] :
-        r[1] == "right" ? [X1 - inset, r[2], r[12], label_size, 90] :
-                          [X0 + inset, r[2], r[12], label_size, 90]],
+        r[1] == "back"  ? [r[2], Y1 - inset, r[12], label_size, 0, 1] :
+        r[1] == "front" ? [r[2], Y0 + inset, r[12], label_size, 0, 1] :
+        r[1] == "right" ? [X1 - inset, r[2], r[12], label_size, 90, 1] :
+                          [X0 + inset, r[2], r[12], label_size, 90, 1]],
     // group labels, one column further in
-    [[X1 - inset - label_size * 1.7, 33.25, "RTIO",  label_size, 90],    // DIO + AIO headers
-     [X1 - inset - label_size * 1.7, 70.4,  "GROVE", label_size, 90]],   // J18 (B) + J17 (A)
-    button_plungers ? [for (b = BUTTONS) [b[0] + (b[1] < 10 ? 5.6 : -6), b[1], b[2], label_size * 0.75, 0]] : []
+    [[X1 - inset - label_size * 1.7, 33.25, "RTIO",  label_size, 90, 1],    // DIO + AIO headers
+     [X1 - inset - label_size * 1.7, 70.4,  "GROVE", label_size, 90, 1]],   // J18 (B) + J17 (A)
+    button_plungers ? [for (b = BUTTONS) [b[0] + (b[1] < 10 ? 5.6 : -6), b[1], b[2], label_size * 0.75, 0, 1]] : []),
+  !logo ? [] : [[LOGO_X, logo_y, logo_text, logo_size, 0, 1.6],
+                [LOGO_X, logo_y - logo_size * 0.95, sub_text, logo_size * 0.3, 0, 1]]
 );
 function in_list(x, l) = len([for (a = l) if (abs(a - x) < 0.01) 1]) > 0;
 function uniq(v, acc = [], i = 0) = i == len(v) ? acc : uniq(v, in_list(v[i], acc) ? acc : concat(acc, [v[i]]), i + 1);
 
-// one extrusion per surface height keeps the F5 preview light
-module labels3d() {
+// 2D letters of every label sitting on the surface at height z
+module glyphs_at(z, grow = 0) {
     L = label_list();
-    for (z = uniq([for (e = L) top_out(e[0], e[1])]))
-        translate([0, 0, z - engrave_depth]) linear_extrude(engrave_depth + 10, convexity = CVX)
-            for (e = L) if (abs(top_out(e[0], e[1]) - z) < 0.01)
-                translate([e[0], e[1]]) rotate(e[4])
-                    text(e[2], size = e[3], font = FONT, halign = "center", valign = "center");
+    intersection() {
+        for (e = L) if (abs(top_out(e[0], e[1]) - z) < 0.01)
+            translate([e[0], e[1]]) rotate(e[4]) offset(delta = grow)
+                text(e[2], size = e[3], font = FONT, halign = "center", valign = "center", spacing = e[5]);
+        // never let letters hang over a different surface level
+        if (deck_enable && abs(z - top_out(deck_x + 5, Y1 - 10)) < 0.01)
+            translate([deck_x + 0.5, -500]) square([1000, 1000]);
+        else if (deck_enable) translate([-500, -500]) square([500 + deck_x - 0.5, 1000]);
+        else translate([-500, -500]) square([1000, 1000]);
+    }
+}
+function label_levels() = uniq([for (e = label_list()) top_out(e[0], e[1])]);
+
+// one extrusion per surface height keeps the F5 preview light
+module labels_cut() {
+    for (z = label_levels()) {
+        if (label_style == "engraved")
+            translate([0, 0, z - label_depth]) linear_extrude(label_depth + 10, convexity = CVX) glyphs_at(z);
+        if (label_style == "inset")      // pocket around each word
+            translate([0, 0, z - label_depth]) linear_extrude(label_depth + 10, convexity = CVX) glyphs_at(z, 1.0);
+    }
+}
+module labels_add() {
+    for (z = label_levels()) {
+        if (label_style == "raised")     // rooted 0.5 mm into the plate (clear of the OLED pocket under the deck)
+            translate([0, 0, z - 0.5]) linear_extrude(0.5 + label_depth, convexity = CVX) glyphs_at(z);
+        if (label_style == "inset")      // letters back up to the surface
+            translate([0, 0, z - label_depth - 0.01]) linear_extrude(label_depth + 0.01, convexity = CVX) glyphs_at(z);
+    }
 }
 
 // =====================================================================
 //  Cover
 // =====================================================================
 module columns() {
-    for (m = MOUNTS) if (m[2] > 0)
+    for (i = [0 : len(MOUNTS) - 1]) if (is_cover(i)) let(m = MOUNTS[i])
         translate([m[0], m[1], 0]) cylinder(d = m[2], h = top_in(m[0], m[1]) + 0.3);
 }
 
 module column_holes() {
-    for (m = MOUNTS) if (m[2] > 0) translate([m[0], m[1], -EPS]) {
+    for (i = [0 : len(MOUNTS) - 1]) if (is_cover(i)) let(m = MOUNTS[i]) translate([m[0], m[1], -EPS]) {
         if (uses_insert(m)) {
             cylinder(d = insert_d, h = insert_len + 0.5);
             cylinder(d1 = insert_d + 0.8, d2 = insert_d, h = 0.4);
@@ -536,6 +591,7 @@ module plunger_guides() {
 }
 
 module cover() {
+    union() {
     difference() {
         union() {
             intersection() {
@@ -554,6 +610,8 @@ module cover() {
         if (back_panel) panel_solid(panel_clr);
         top_cuts();
         column_holes();
+    }
+    labels_add();
     }
 }
 
@@ -582,9 +640,16 @@ module base() {
         }
         wall_openings("base");
         if (back_panel) panel_solid(panel_clr);
-        for (m = MOUNTS) translate([m[0], m[1], ZB - 1]) {
-            cylinder(d = m3_clear, h = 100);
-            cylinder(d = head_d, h = head_h + 1);
+        for (i = [0 : len(MOUNTS) - 1]) let(m = MOUNTS[i]) {
+            if (is_cover(i)) translate([m[0], m[1], ZB - 1]) {
+                // through hole + recessed head for the screw into the cover column
+                cylinder(d = m3_clear, h = 100);
+                cylinder(d = head_d, h = head_h + 1);
+            } else translate([m[0], m[1], -PCB_T + EPS]) {
+                // heat-set insert at the top of the standoff, pressed in from above
+                translate([0, 0, -(insert_len + 0.5)]) cylinder(d = insert_d, h = insert_len + 0.5 + 1);
+                translate([0, 0, -0.4]) cylinder(d1 = insert_d, d2 = insert_d + 0.8, h = 0.4 + 1);
+            }
         }
         if (feet) for (x = [X0 + 14, X1 - 14], y = [Y0 + 14, Y1 - 14])
             translate([x, y, ZB - 1]) cylinder(d = feet_d, h = 1 + 1.2);
@@ -635,9 +700,13 @@ module hatch() {
     difference() {
         cube([w, d, HATCH_T - 0.15]);
         translate([w / 2, d - 6, -1]) hull() { translate([-7, 0, 0]) cylinder(d = 7, h = 5); translate([7, 0, 0]) cylinder(d = 7, h = 5); }
-        translate([w / 2, d / 2 - 3, HATCH_T - 0.15 - 0.4]) linear_extrude(1)
-            text("GPIO · TEENSY", size = 5, font = FONT, halign = "center", valign = "center");
+        if (label_style != "raised")
+            translate([w / 2, d / 2 - 3, HATCH_T - 0.15 - 0.4]) linear_extrude(1)
+                text("GPIO · TEENSY", size = 5, font = FONT, halign = "center", valign = "center");
     }
+    if (label_style == "raised")
+        translate([w / 2, d / 2 - 3, HATCH_T - 0.15 - EPS]) linear_extrude(label_depth + EPS)
+            text("GPIO · TEENSY", size = 5, font = FONT, halign = "center", valign = "center");
 }
 
 module knob(d, h, bore_depth, label = "") {
@@ -671,7 +740,9 @@ module maybe_split(side) {
 }
 
 module flip_cover() {
-    if (print_orient) translate([0, 0, TOPB]) rotate([180, 0, 0]) children();
+    // raised letters are the highest point of the cover: keep them above the bed
+    lift = (label_style == "raised" && len(label_list()) > 0) ? label_depth : 0;
+    if (print_orient) translate([0, 0, TOPB + lift]) rotate([180, 0, 0]) children();
     else children();
 }
 module flat_base() {
