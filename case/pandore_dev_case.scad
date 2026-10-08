@@ -256,7 +256,13 @@ function open_top(r) = r[7] == "circle" ? r[10] + (r[8] + open_clr) / 2
                      : r[10] + (r[9] + open_clr) / 2;
 ROLES = [mnt1, mnt2, mnt3, mnt4, mnt5, mnt6, mnt7, mnt8];
 function is_cover(i) = ROLES[i] == "cover" && MOUNTS[i][2] > 0;   // MNT6 can't carry a column
-LOGO_X = logo_x > 0 ? logo_x : (X0 + (deck_enable ? deck_x - wall : X1)) / 2;
+// half the logo width (Liberation Sans Bold, letter spacing 1.6: measured 120 mm for PANDORE @ 12)
+LOGO_HW = len(logo_text) * logo_size * 0.45 * 1.6;
+LOGO_MIN = X0 + 8 + LOGO_HW;                                   // keep the whole word on the
+LOGO_MAX = (deck_enable ? deck_x - wall : X1) - 8 - LOGO_HW;   // raised top, clear of edge and step
+LOGO_X = LOGO_MIN > LOGO_MAX ? (LOGO_MIN + LOGO_MAX) / 2
+       : logo_x > 0 ? min(max(logo_x, LOGO_MIN), LOGO_MAX)
+       : (LOGO_MIN + LOGO_MAX) / 2;
 // heat-set insert only where the column wall around it stays thick enough
 function uses_insert(m) = screw_mode == "insert" && (m[2] - insert_d) / 2 >= insert_min_wall;
 // screw length from the counterbore floor up to the wanted tip height above the PCB top
@@ -299,6 +305,10 @@ module report() {
         echo("WARNING: deck starts over the Mu cooler");
     if (FLOOR_TOP > SSD_BOTTOM - 1.5)
         echo("WARNING: standoff_h too short for the NVMe SSD underneath");
+    if (logo && logo_x > 0 && abs(LOGO_X - logo_x) > 0.01)
+        echo(str("  logo_x ", logo_x, " would push the logo off the top: using ", LOGO_X));
+    if (logo && LOGO_MIN > LOGO_MAX)
+        echo("WARNING: logo_size too big for the raised top");
     enc_proud = ENC_TOP - (DIMPLE_ON ? DIMPLE_TOP : deck_enable ? DECK_TOP : TOPB);
     echo(str("  encoder shaft above its surface: ", enc_proud, " mm",
              enc_proud < 6 ? "   <- WARNING: short for a knob" : ""));
@@ -508,7 +518,7 @@ module top_cuts() {
 }
 
 // keep a horizontal label entirely on one side of the deck step (approximate text width)
-function nudge(e) = let(hw = len(e[2]) * e[3] * 0.36 * e[5], x = e[0])
+function nudge(e) = let(hw = len(e[2]) * e[3] * 0.45 * e[5], x = e[0])
     (!deck_enable || e[4] != 0) ? e :
     (x < deck_x && x + hw > deck_x - 1.5) ? [deck_x - 1.5 - hw, e[1], e[2], e[3], e[4], e[5]] :
     (x >= deck_x && x - hw < deck_x + 1.5) ? [deck_x + 1.5 + hw, e[1], e[2], e[3], e[4], e[5]] : e;
