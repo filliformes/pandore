@@ -4770,7 +4770,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "ISO7762"
+		(property "Value" "ISO7761"
 			(at 102.87 90.17 0)
 			(show_name no)
 			(do_not_autoplace yes)
