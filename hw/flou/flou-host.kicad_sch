@@ -1786,8 +1786,7 @@
 	)
 	(symbol
 		(lib_id "reekilib_con:hdr-1x2")
-		(at 87.63 137.16 0)
-		(mirror y)
+		(at 87.63 137.16 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim yes)
@@ -1797,16 +1796,6 @@
 		(dnp no)
 		(uuid "5fa5d7f3-fb44-4bae-9a44-260f472cf835")
 		(property "Reference" "J20"
-			(at 87.63 132.08 0)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "V5"
 			(at 87.63 142.24 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1816,8 +1805,18 @@
 				)
 			)
 		)
+		(property "Value" "V5"
+			(at 87.63 132.08 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
 		(property "Footprint" "reekilib_con:Wurth_691137710002"
-			(at 87.63 145.288 0)
+			(at 87.63 129.032 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1828,7 +1827,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/691137710002.pdf"
-			(at 87.63 149.606 0)
+			(at 87.63 124.714 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1839,7 +1838,7 @@
 			)
 		)
 		(property "Description" "header 1row 2pin"
-			(at 87.63 146.812 0)
+			(at 87.63 127.508 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1850,7 +1849,7 @@
 			)
 		)
 		(property "MPN" "691137710002"
-			(at 87.63 143.764 0)
+			(at 87.63 130.556 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1861,7 +1860,7 @@
 			)
 		)
 		(property "MFG" "Wurth"
-			(at 81.026 143.764 0)
+			(at 81.026 130.556 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1873,7 +1872,7 @@
 			)
 		)
 		(property "Link" "https://www.we-online.com/en/components/products/TBL_5_00_1377_HORIZONTAL_ENTRY_W_PRESSURE_CLAMP_GLOW_WIRE_6911377100XX"
-			(at 87.63 148.336 0)
+			(at 87.63 125.984 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)

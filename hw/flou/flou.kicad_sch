@@ -4548,7 +4548,7 @@
 			)
 		)
 		(pin "IO9" bidirectional
-			(at 152.4 123.19 0)
+			(at 152.4 113.03 0)
 			(uuid "d6408fec-65c3-4712-aa95-ddd2a240ba90")
 			(effects
 				(font
@@ -4568,7 +4568,7 @@
 			)
 		)
 		(pin "IO10" bidirectional
-			(at 152.4 113.03 0)
+			(at 152.4 123.19 0)
 			(uuid "0cdb0b03-5507-4981-9e08-db6a42b0214f")
 			(effects
 				(font

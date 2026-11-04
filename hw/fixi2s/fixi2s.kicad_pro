@@ -741,6 +741,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -983,7 +984,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
       "/CODEC.MCLK": [
         "I2S"
@@ -1006,14 +1007,8 @@
       "/CODEC.TXFS": [
         "I2S"
       ],
-      "/CODEC.~{RST}": [
-        "I2S"
-      ],
       "AV3P3": [
         "PWR"
-      ],
-      "EARTH": [
-        "GND"
       ],
       "Net-(U23-INA)": [
         "I2S"
@@ -1039,44 +1034,11 @@
       "V3P3AUD": [
         "PWR"
       ],
-      "VDD": [
-        "PWR"
-      ],
       "VSS": [
         "GND"
       ],
       "VSSISO": [
         "GND"
-      ],
-      "unconnected-(U23-INA-Pad2)": [
-        "I2S"
-      ],
-      "unconnected-(U23-INB-Pad3)": [
-        "I2S"
-      ],
-      "unconnected-(U23-INC-Pad4)": [
-        "I2S"
-      ],
-      "unconnected-(U23-IND-Pad5)": [
-        "I2S"
-      ],
-      "unconnected-(U23-INE-Pad11)": [
-        "I2S"
-      ],
-      "unconnected-(U23-OUTA-Pad15)": [
-        "I2S"
-      ],
-      "unconnected-(U23-OUTB-Pad14)": [
-        "I2S"
-      ],
-      "unconnected-(U23-OUTC-Pad13)": [
-        "I2S"
-      ],
-      "unconnected-(U23-OUTD-Pad12)": [
-        "I2S"
-      ],
-      "unconnected-(U23-OUTE-Pad6)": [
-        "I2S"
       ]
     },
     "netclass_patterns": []
@@ -1697,7 +1659,7 @@
         "uuid": "e55f2700-f75a-4062-8a27-fe258faa8966"
       }
     ],
-    "used_designators": "DBG1,J1-10,U23-24,C220-223,EXP8-10,#PWR240-247,#PWR329-330",
+    "used_designators": "#PWR240-247,#PWR329-330,C220-223,DBG1,EXP8-10,J1-10,U23-24",
     "variants": []
   },
   "sheets": [
