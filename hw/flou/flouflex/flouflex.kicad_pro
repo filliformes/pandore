@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": true,
         "pads": {
-          "drill": 3.7,
-          "height": 6.0,
-          "width": 6.0
+          "drill": 1.0,
+          "height": 1.7,
+          "width": 1.7
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -813,7 +813,7 @@
       "Net-(D1-DOUT)": [
         "WS2812B"
       ],
-      "Net-(P1-Pad3)": [
+      "Net-(P1-Pad5)": [
         "ANA"
       ],
       "V5": [
@@ -836,7 +836,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "flouflex.step",
       "svg": "",
       "vmrl": "",
       "vrml": ""
@@ -1444,7 +1444,7 @@
         "uuid": "e55f2700-f75a-4062-8a27-fe258faa8966"
       }
     ],
-    "used_designators": "#PWR17-20,#PWR44,#PWR49,#PWR67,#PWR71-72,C3,C8,D9,P2,R14,R27",
+    "used_designators": "#PWR17-20,#PWR44,#PWR49,#PWR67,#PWR71-73,C3,C8,D9,P2,R14,R27",
     "variants": []
   },
   "sheets": [

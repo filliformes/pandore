@@ -915,13 +915,13 @@
       "Net-(D7-DOUT)": [
         "WS2812B"
       ],
-      "Net-(P1-Pad4)": [
+      "Net-(P1-Pad1)": [
         "WS2812B"
       ],
-      "Net-(P2-Pad4)": [
+      "Net-(P2-Pad1)": [
         "WS2812B"
       ],
-      "Net-(P3-Pad4)": [
+      "Net-(P3-Pad1)": [
         "WS2812B"
       ],
       "V5": [
@@ -1552,7 +1552,7 @@
         "uuid": "e55f2700-f75a-4062-8a27-fe258faa8966"
       }
     ],
-    "used_designators": "#PWR5-85,B1-3,C2-11,D1-17,J1-4,J20,P1-5,R2-36,U1-5,U25",
+    "used_designators": "#PWR5-88,B1-3,C2-11,D1-17,J1-5,J20,P1-5,R2-36,U1-5,U25",
     "variants": []
   },
   "sheets": [

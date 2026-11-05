@@ -1167,45 +1167,19 @@
 		(color 0 0 0 0)
 		(uuid "ea2082c2-73ca-4981-b340-4a22904650e1")
 	)
-	(junction
-		(at 137.16 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe491680-3630-461e-8eb8-7f92368f51d2")
-	)
 	(wire
 		(pts
-			(xy 156.21 120.65) (xy 156.21 121.92)
+			(xy 142.24 130.81) (xy 142.24 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "05779174-e9fb-412c-8ab7-f7f09f48c6a8")
+		(uuid "0ec3d44e-5a03-476b-abaf-299ff08a9e1a")
 	)
 	(wire
 		(pts
-			(xy 156.21 121.92) (xy 142.24 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b1b849a-0198-431d-a72b-f12680c3ce8a")
-	)
-	(wire
-		(pts
-			(xy 129.54 132.08) (xy 137.16 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c986497-81ce-4f47-9a1a-8183b6d36a15")
-	)
-	(wire
-		(pts
-			(xy 119.38 113.03) (xy 137.16 113.03)
+			(xy 119.38 110.49) (xy 137.16 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1215,23 +1189,33 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 134.62) (xy 142.24 130.81)
+			(xy 124.46 113.03) (xy 154.94 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "289472a4-e99f-45f5-9186-dd863675e599")
+		(uuid "2a01678f-b6c6-400d-aa2c-7d5673cc1cb4")
 	)
 	(wire
 		(pts
-			(xy 137.16 132.08) (xy 137.16 130.81)
+			(xy 139.7 121.92) (xy 139.7 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2ace9ca6-f355-4eaa-93e0-4e9fa6d2eae4")
+	)
+	(wire
+		(pts
+			(xy 124.46 113.03) (xy 124.46 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41702e3c-399f-46f1-ac98-76c4385467f4")
 	)
 	(wire
 		(pts
@@ -1245,17 +1229,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 130.81) (xy 139.7 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4949b757-9168-46b3-a1c0-64b6b98faf09")
-	)
-	(wire
-		(pts
-			(xy 152.4 134.62) (xy 152.4 133.35)
+			(xy 148.59 121.92) (xy 148.59 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1265,23 +1239,13 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 144.78) (xy 139.7 144.78)
+			(xy 128.27 144.78) (xy 142.24 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4f162c2e-e84f-4c20-9ee5-950c8df8e520")
-	)
-	(wire
-		(pts
-			(xy 139.7 123.19) (xy 139.7 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f6af304-ad7f-45ac-b11a-491786d98362")
 	)
 	(wire
 		(pts
@@ -1305,7 +1269,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 113.03) (xy 119.38 86.36)
+			(xy 119.38 110.49) (xy 119.38 86.36)
 		)
 		(stroke
 			(width 0)
@@ -1315,17 +1279,37 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 113.03) (xy 154.94 113.03)
+			(xy 142.24 121.92) (xy 148.59 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7881e9ad-a99b-48bc-bfe4-3146bed693c1")
+		(uuid "78e7c862-5bd1-4d78-99c7-9d99a0f70d6c")
 	)
 	(wire
 		(pts
-			(xy 152.4 134.62) (xy 142.24 134.62)
+			(xy 137.16 132.08) (xy 137.16 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a583237-7e4b-4dbe-9e2d-5aee18f31fe9")
+	)
+	(wire
+		(pts
+			(xy 139.7 130.81) (xy 139.7 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f04bc66-72ac-4773-a5f5-ab9e0712cb1b")
+	)
+	(wire
+		(pts
+			(xy 139.7 135.89) (xy 129.54 135.89)
 		)
 		(stroke
 			(width 0)
@@ -1365,7 +1349,17 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 123.19) (xy 137.16 113.03)
+			(xy 124.46 132.08) (xy 137.16 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c529cfee-8ceb-4f21-8260-05a51fd08b01")
+	)
+	(wire
+		(pts
+			(xy 137.16 123.19) (xy 137.16 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1386,7 +1380,7 @@
 	(netclass_flag ""
 		(length 1.27)
 		(shape diamond)
-		(at 144.78 134.62 0)
+		(at 132.08 135.89 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1396,7 +1390,7 @@
 		)
 		(uuid "02ce3e5b-d122-40df-bc8e-de69a909209d")
 		(property "Netclass" "PWR"
-			(at 145.8773 133.35 0)
+			(at 133.1773 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1407,7 +1401,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -26.67 35.56 0)
+			(at -39.37 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1421,7 +1415,7 @@
 	(netclass_flag ""
 		(length 1.27)
 		(shape diamond)
-		(at 121.92 113.03 0)
+		(at 121.92 110.49 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1431,7 +1425,7 @@
 		)
 		(uuid "431e675b-f8bb-497c-80d2-7a46e1da4623")
 		(property "Netclass" "WS2812B"
-			(at 123.0173 111.76 0)
+			(at 123.0173 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1442,7 +1436,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -49.53 13.97 0)
+			(at -49.53 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1526,7 +1520,7 @@
 	(netclass_flag ""
 		(length 1.27)
 		(shape diamond)
-		(at 129.54 132.08 0)
+		(at 147.32 127 0)
 		(effects
 			(font
 				(size 1.016 1.016)
@@ -1535,7 +1529,7 @@
 		)
 		(uuid "c22fe79d-616b-4fe4-8fc4-ebe414953c36")
 		(property "Netclass" "GND"
-			(at 130.6373 130.81 0)
+			(at 148.4173 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1546,7 +1540,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at 228.6 -39.37 90)
+			(at 246.38 -44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1560,7 +1554,7 @@
 	(netclass_flag ""
 		(length 1.27)
 		(shape diamond)
-		(at 148.59 121.92 0)
+		(at 142.24 121.92 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1570,7 +1564,7 @@
 		)
 		(uuid "e31dbfa8-c222-40fb-abfa-30b7f47ba3f8")
 		(property "Netclass" "PWR"
-			(at 149.6873 120.65 0)
+			(at 143.3373 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1581,7 +1575,7 @@
 			)
 		)
 		(property "Component Class" ""
-			(at -22.86 22.86 0)
+			(at -29.21 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1594,7 +1588,7 @@
 	)
 	(symbol
 		(lib_id "reekilib_pwr:VDD")
-		(at 156.21 119.38 0)
+		(at 129.54 134.62 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1604,7 +1598,7 @@
 		(dnp no)
 		(uuid "4f96e29e-549f-4af1-9745-cfec9f177abf")
 		(property "Reference" "#PWR019"
-			(at 156.21 116.205 0)
+			(at 129.54 131.445 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1615,7 +1609,7 @@
 			)
 		)
 		(property "Value" "V5"
-			(at 156.21 118.364 0)
+			(at 129.54 133.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1625,7 +1619,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 119.38 0)
+			(at 129.54 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1635,7 +1629,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 119.38 0)
+			(at 129.54 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1645,7 +1639,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 156.21 119.38 0)
+			(at 129.54 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1669,7 +1663,7 @@
 	)
 	(symbol
 		(lib_id "reekilib_pwr:VSS")
-		(at 137.16 133.35 0)
+		(at 139.7 120.65 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1679,7 +1673,7 @@
 		(dnp no)
 		(uuid "50d0d7d3-7098-4b98-a7cd-b79584b2f101")
 		(property "Reference" "#PWR017"
-			(at 137.16 137.795 0)
+			(at 139.7 116.205 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1690,7 +1684,7 @@
 			)
 		)
 		(property "Value" "VSS"
-			(at 137.16 135.636 0)
+			(at 139.7 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1700,7 +1694,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 133.35 0)
+			(at 139.7 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1710,7 +1704,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 130.81 0)
+			(at 139.7 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1720,7 +1714,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 137.16 133.35 0)
+			(at 139.7 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1938,8 +1932,83 @@
 		)
 	)
 	(symbol
+		(lib_id "reekilib_pwr:VSS")
+		(at 147.32 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1dbc00f-f470-4be8-8fb7-29436f16cc4f")
+		(property "Reference" "#PWR073"
+			(at 147.32 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "VSS"
+			(at 147.32 130.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "627738ed-694f-4a05-8327-f9f05887c057")
+		)
+		(instances
+			(project "flouflex"
+				(path "/e55f2700-f75a-4062-8a27-fe258faa8966"
+					(reference "#PWR073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "reekilib_pwr:VDD")
-		(at 152.4 132.08 0)
+		(at 148.59 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1949,7 +2018,7 @@
 		(dnp no)
 		(uuid "bf3de379-a95f-4c07-8076-78d3e1a98117")
 		(property "Reference" "#PWR018"
-			(at 152.4 128.905 0)
+			(at 148.59 116.205 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -1960,7 +2029,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 152.4 131.064 0)
+			(at 148.59 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1970,7 +2039,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 132.08 0)
+			(at 148.59 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1980,7 +2049,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 132.08 0)
+			(at 148.59 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1990,7 +2059,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 152.4 132.08 0)
+			(at 148.59 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
