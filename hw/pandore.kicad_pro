@@ -1046,7 +1046,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
       "/Audio/AUDMST.SCL": [
         "I2C"
