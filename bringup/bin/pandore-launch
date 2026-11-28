@@ -1,0 +1,95 @@
+#!/usr/bin/env bash
+# pandore-launch — what the desktop icons run (installed by bringup/install.sh).
+#
+#   pandore-launch phasma|essaim|res   start that instrument on the Pandore and open its panel.
+#                                      One instrument at a time: the daemon sees every instrument
+#                                      on the box as the same client (encoder, IMU and screen), so
+#                                      starting one stops the others.
+#   pandore-launch banc                Spatif's audio test bench (tools/banc), panel on :7791.
+#                                      It opens no audio device until you pick one in its panel.
+#   pandore-launch spatif              Spatif (spatif_web), panel on :7790: started if it is not running.
+#                                      It runs BESIDE the instruments (it stops none of them) and takes
+#                                      what they play; its own launcher is spatif/tools/spatif-launch.sh.
+#   pandore-launch daemon              the Pandore daemon's diagnostic page (:8080), starting the
+#                                      service first if it is down.
+#
+# Instruments run from the newest ~/instruments/builds/<name>-linux-* folder, so a new build
+# there is picked up without editing anything; logs go next to the binary.
+set -u
+
+INSTR="${PANDORE_INSTRUMENTS:-$HOME/instruments}"
+BUILDS="$INSTR/builds"
+
+say()  { notify-send -a Pandore -i "$INSTR/icons/$1.png" "$2" "${3:-}" 2>/dev/null || true; echo "$2 ${3:-}"; }
+fail() { notify-send -a Pandore -u critical "$1" "${2:-}" 2>/dev/null || true; echo "ERROR: $1 ${2:-}" >&2; exit 1; }
+listening() { ss -ltn 2>/dev/null | grep -q ":$1 "; }
+wait_port() { for _ in $(seq 1 40); do listening "$1" && return 0; sleep 0.25; done; return 1; }
+open_url() { xdg-open "$1" >/dev/null 2>&1 & }
+
+# The Pandore card's PipeWire nodes. Their names carry the board's USB serial, so look them up.
+pandore_node() {   # sinks|sources  alsa_output|alsa_input
+    pactl list short "$1" 2>/dev/null | awk -v p="^$2\\\\.usb-Hephaestus_Labs_Pandore" '$2 ~ p && $2 !~ /\.monitor$/ {print $2; exit}'
+}
+
+# stop an instrument cleanly, or force it after 5 s (one can hang on a lost audio stream)
+stop_proc() {
+    pgrep -x "$1" >/dev/null || return 0
+    pkill -x "$1"
+    for _ in $(seq 1 25); do pgrep -x "$1" >/dev/null || return 0; sleep 0.2; done
+    pkill -9 -x "$1"; sleep 0.3
+}
+
+start_instrument() {   # name binary port
+    local name=$1 bin=$2 port=$3 dir sink source
+    dir=$(ls -td "$BUILDS/$name"-linux-*/ 2>/dev/null | head -n 1)
+    [ -n "$dir" ] && [ -x "$dir/$bin" ] || fail "${name^}: no build found" "expected $BUILDS/$name-linux-*/$bin (run bringup/install.sh)"
+
+    if pgrep -x "$bin" >/dev/null && listening "$port"; then
+        open_url "http://localhost:$port/"; say "$name" "${name^} is already running"; return 0
+    fi
+    for other in phasma essaim res_web; do stop_proc "$other"; done
+
+    sink=$(pandore_node sinks alsa_output); source=$(pandore_node sources alsa_input)
+    [ -n "$sink" ] || say "$name" "Pandore audio card not found" "${name^} uses the system default output"
+
+    cd "$dir" || fail "${name^}: cannot enter $dir"
+    local args=()
+    [ "$bin" != res_web ] && args=(--port "$port")
+    PULSE_SINK=${sink:-} PULSE_SOURCE=${source:-} \
+        setsid nohup "./$bin" "${args[@]}" </dev/null >"$name.log" 2>&1 &
+    wait_port "$port" || fail "${name^} did not start" "see $dir$name.log"
+    open_url "http://localhost:$port/"
+    say "$name" "${name^} started" "panel http://localhost:$port"
+}
+
+case "${1:-}" in
+    phasma) start_instrument phasma phasma  7070 ;;
+    essaim) start_instrument essaim essaim  7075 ;;
+    res)    start_instrument res    res_web 7777 ;;
+    banc)
+        dir="$INSTR/spatif/build-pandore"
+        [ -x "$dir/rel/banc" ] || fail "Banc: not built" "expected $dir/rel/banc (run bringup/install.sh)"
+        if ! listening 7791; then
+            mkdir -p "$dir/banc-rapports"
+            cd "$dir" || fail "Banc: cannot enter $dir"
+            setsid nohup ./rel/banc --reports banc-rapports </dev/null >banc-desktop.log 2>&1 &
+            wait_port 7791 || fail "Banc did not start" "see $dir/banc-desktop.log"
+        fi
+        open_url "http://localhost:7791/"
+        say banc "Banc d'essai" "http://localhost:7791 · reports in spatif/build-pandore/banc-rapports"
+        ;;
+    spatif)
+        launch="$INSTR/spatif/tools/spatif-launch.sh"
+        [ -x "$launch" ] || fail "Spatif: not installed" "expected $launch (run bringup/install.sh --only banc)"
+        exec "$launch"
+        ;;
+    daemon)
+        if ! systemctl is-active -q pandore-daemon.service; then
+            sudo -n systemctl start pandore.target 2>/dev/null || pkexec systemctl start pandore.target
+            wait_port 8080 || fail "Pandore daemon did not start" "journalctl -u pandore-daemon"
+        fi
+        open_url "http://localhost:8080/"
+        say pandore-daemon "Pandore daemon" "http://localhost:8080"
+        ;;
+    *) echo "usage: pandore-launch phasma|essaim|res|banc|spatif|daemon" >&2; exit 2 ;;
+esac

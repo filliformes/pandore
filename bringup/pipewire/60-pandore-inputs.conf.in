@@ -1,0 +1,49 @@
+# Pandore Input 1 / Input 2 as separate mono sources.
+#
+# The Pandore card shows up as one stereo source ("Pandore Analog Stereo"):
+# Input 1 is its left channel, Input 2 its right. Each loopback below takes one
+# channel and offers it as its own mono source, so apps that pick an input
+# device (Phasma, Essaim, Res...) can choose a single input instead of the
+# stereo pair (which a mono app averages).
+#
+# Remove this file and restart PipeWire to undo:
+#   systemctl --user restart pipewire pipewire-pulse wireplumber
+
+context.modules = [
+    {   name = libpipewire-module-loopback
+        args = {
+            node.description = "Pandore Input 1"
+            capture.props = {
+                node.name        = "capture.pandore_input_1"
+                audio.position   = [ FL ]
+                stream.dont-remix = true
+                target.object    = "@PANDORE_SOURCE@"
+                node.passive     = true
+            }
+            playback.props = {
+                node.name        = "pandore_input_1"
+                node.description = "Pandore Input 1"
+                media.class      = "Audio/Source"
+                audio.position   = [ MONO ]
+            }
+        }
+    }
+    {   name = libpipewire-module-loopback
+        args = {
+            node.description = "Pandore Input 2"
+            capture.props = {
+                node.name        = "capture.pandore_input_2"
+                audio.position   = [ FR ]
+                stream.dont-remix = true
+                target.object    = "@PANDORE_SOURCE@"
+                node.passive     = true
+            }
+            playback.props = {
+                node.name        = "pandore_input_2"
+                node.description = "Pandore Input 2"
+                media.class      = "Audio/Source"
+                audio.position   = [ MONO ]
+            }
+        }
+    }
+]
