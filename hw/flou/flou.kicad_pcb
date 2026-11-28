@@ -26425,7 +26425,7 @@
 		(descr "Terminal block, 2pin, horz, TH")
 		(tags "horz")
 		(property "Reference" "J20"
-			(at 0 4.3 90)
+			(at 0 6.025 90)
 			(layer "B.SilkS")
 			(uuid "c7a0fd1e-b1a0-4c70-84e9-3bb1611f6a85")
 			(effects
