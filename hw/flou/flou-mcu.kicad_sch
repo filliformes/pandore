@@ -3373,6 +3373,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 129.54) (xy 60.96 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6d20406-978f-49d6-b024-41f6a3e7368a")
+	)
+	(wire
+		(pts
 			(xy 87.63 69.85) (xy 87.63 71.12)
 		)
 		(stroke
@@ -3450,6 +3460,16 @@
 			(type default)
 		)
 		(uuid "fca4db00-dd20-4493-843f-8ce614da5ff5")
+	)
+	(wire
+		(pts
+			(xy 130.81 129.54) (xy 60.96 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffc8820b-3f7c-48f8-a768-449f227a0740")
 	)
 	(label "HOST.D-"
 		(at 234.95 48.26 180)
@@ -3897,6 +3917,41 @@
 		)
 		(property "Component Class" ""
 			(at -68.58 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 1.27)
+		(shape diamond)
+		(at 119.38 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left bottom)
+		)
+		(uuid "c6485303-b7e4-4458-aff1-d298494058ae")
+		(property "Netclass" "WS2812B"
+			(at 120.4773 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at -74.93 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
