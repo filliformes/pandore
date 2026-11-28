@@ -1128,16 +1128,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 109.22) (xy 152.4 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58755386-1d4e-44ea-912c-30cac21e95cd")
-	)
-	(wire
-		(pts
 			(xy 96.52 138.43) (xy 95.25 138.43)
 		)
 		(stroke
@@ -1195,16 +1185,6 @@
 			(type default)
 		)
 		(uuid "94ac0df3-6172-4563-bf5e-855a9bb0e2d0")
-	)
-	(wire
-		(pts
-			(xy 152.4 109.22) (xy 152.4 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c443a818-d322-4763-ad2d-2fd857ea9886")
 	)
 	(bus
 		(pts
@@ -1352,41 +1332,6 @@
 			)
 		)
 	)
-	(netclass_flag ""
-		(length 1.27)
-		(shape diamond)
-		(at 144.78 109.22 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "5b12f059-3b80-4d2c-87a3-8150808a6804")
-		(property "Netclass" "PWR"
-			(at 145.8773 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Component Class" ""
-			(at -26.67 10.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-	)
 	(symbol
 		(lib_id "reekilib_con:8p8c_2led_shield")
 		(at 90.17 68.58 0)
@@ -1396,7 +1341,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "08ccf678-e023-46d3-860a-84622a67faa9")
 		(property "Reference" "J1"
@@ -1643,7 +1588,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "47749c74-a02d-4902-8cee-4a7333cefa5b")
 		(property "Reference" "R36"
 			(at 107.95 81.28 90)
@@ -1679,7 +1624,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RC0805FR-071KL"
 			(at 123.444 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1734,7 +1679,7 @@
 				(justify right)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RC0805FR-071KL"
 			(at 127 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1745,7 +1690,7 @@
 				)
 			)
 		)
-		(property "MFG" ""
+		(property "MFG" "YAGEO"
 			(at 126.746 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -1757,7 +1702,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 127 41.275 0)
 			(hide yes)
 			(show_name no)
@@ -1892,81 +1837,6 @@
 			(project "flou"
 				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/fe981d67-59ba-474a-8564-095cd4074f5b"
 					(reference "J20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "reekilib_pwr:VDD")
-		(at 152.4 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a93797f6-236c-43c7-8b72-9bc700e7f0a5")
-		(property "Reference" "#PWR014"
-			(at 152.4 100.965 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "VDD"
-			(at 152.4 103.124 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 152.4 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b5758e9-d9fc-4c26-a4c7-c3a167b79e43")
-		)
-		(instances
-			(project "flou"
-				(path "/e55f2700-f75a-4062-8a27-fe258faa8966/fe981d67-59ba-474a-8564-095cd4074f5b"
-					(reference "#PWR014")
 					(unit 1)
 				)
 			)

@@ -2047,7 +2047,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "31d5e737-e93a-415d-aae5-cd16419ef139")
 		(property "Reference" "R13"
 			(at 228.6 30.48 90)
@@ -2679,7 +2679,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.passivecomponent.com/wp-content/uploads/datasheet/WTC_MLCC_General_Purpose.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL21B104KACNFNC_Spec.pdf"
 			(at 39.37 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2734,7 +2734,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "0402B104K160CT"
+		(property "MPN" "CL21B104KACNFNC"
 			(at 39.37 69.596 0)
 			(hide yes)
 			(show_name no)
@@ -2745,7 +2745,7 @@
 				)
 			)
 		)
-		(property "MFG" "Walsin Technology Corporation"
+		(property "MFG" "Samsung Electro-Mechanics"
 			(at 51.308 69.596 0)
 			(hide yes)
 			(show_name no)
@@ -2757,7 +2757,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" "https://www.passivecomponent.com/product-search/MLCC/?partnumber=0402B104K160CT"
+		(property "Link" "https://product.samsungsem.com/mlcc/CL21B104KBCNNN.do"
 			(at 87.63 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -2769,7 +2769,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN2" "CL05B104KA5NNNC"
+		(property "MPN2" ""
 			(at 39.37 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2780,7 +2780,7 @@
 				)
 			)
 		)
-		(property "MFG2" "Samsung Electro-Mechanics"
+		(property "MFG2" ""
 			(at 51.308 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2792,7 +2792,7 @@
 				(justify left)
 			)
 		)
-		(property "Link2" "https://product.samsungsem.com/mlcc/CL05B104KA5NNN.do"
+		(property "Link2" ""
 			(at 87.63 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2804,7 +2804,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN3" "EMK105B7104KV-F"
+		(property "MPN3" ""
 			(at 39.37 72.644 0)
 			(hide yes)
 			(show_name no)
@@ -2815,7 +2815,7 @@
 				)
 			)
 		)
-		(property "MFG3" "Taiyo Yuden"
+		(property "MFG3" ""
 			(at 51.308 72.644 0)
 			(hide yes)
 			(show_name no)
@@ -2827,7 +2827,7 @@
 				(justify left)
 			)
 		)
-		(property "Link3" "https://ds.yuden.co.jp/TYCOMPAS/ut/detail?pn=MSASE105SB7104KFNA01"
+		(property "Link3" ""
 			(at 87.63 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -2839,7 +2839,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN4" "CC0402KRX7R7BB104"
+		(property "MPN4" ""
 			(at 39.37 74.168 0)
 			(hide yes)
 			(show_name no)
@@ -2850,7 +2850,7 @@
 				)
 			)
 		)
-		(property "MFG4" "YAGEO"
+		(property "MFG4" ""
 			(at 51.562 74.168 0)
 			(hide yes)
 			(show_name no)
@@ -2862,7 +2862,7 @@
 				(justify left)
 			)
 		)
-		(property "Link4" "https://yageogroup.com/products/Capacitors/part/CC0402KRX7R7BB104"
+		(property "Link4" ""
 			(at 87.63 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3231,7 +3231,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4be5c669-93cd-41d4-869f-e6db390b8d48")
 		(property "Reference" "R7"
 			(at 76.2 30.48 90)
@@ -3589,7 +3589,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5bd3dae1-901d-4e28-a7ca-4baba10f3a5e")
 		(property "Reference" "R12"
 			(at 203.2 30.48 90)
@@ -3947,7 +3947,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "7195f87e-e69d-4480-8bcb-567fc3d8234f")
 		(property "Reference" "R8"
 			(at 101.6 30.48 90)
@@ -4746,7 +4746,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "97db4cfe-fbf9-4cea-9dfb-7e066cd1c53a")
 		(property "Reference" "R6"
 			(at 50.8 30.48 90)
@@ -4900,7 +4900,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a6b3e3e5-2930-4e22-adf5-2f4ea5744862")
 		(property "Reference" "R10"
 			(at 152.4 30.48 90)
@@ -5179,7 +5179,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "cc35e82b-f409-4825-9d6f-df5afffa82f0")
 		(property "Reference" "R11"
 			(at 177.8 30.48 90)
@@ -5449,7 +5449,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.passivecomponent.com/wp-content/uploads/datasheet/WTC_MLCC_General_Purpose.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL21B104KACNFNC_Spec.pdf"
 			(at 217.17 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5504,7 +5504,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "0402B104K160CT"
+		(property "MPN" "CL21B104KACNFNC"
 			(at 217.17 69.596 0)
 			(hide yes)
 			(show_name no)
@@ -5515,7 +5515,7 @@
 				)
 			)
 		)
-		(property "MFG" "Walsin Technology Corporation"
+		(property "MFG" "Samsung Electro-Mechanics"
 			(at 229.108 69.596 0)
 			(hide yes)
 			(show_name no)
@@ -5527,7 +5527,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" "https://www.passivecomponent.com/product-search/MLCC/?partnumber=0402B104K160CT"
+		(property "Link" "https://product.samsungsem.com/mlcc/CL21B104KBCNNN.do"
 			(at 265.43 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -5539,7 +5539,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN2" "CL05B104KA5NNNC"
+		(property "MPN2" ""
 			(at 217.17 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5550,7 +5550,7 @@
 				)
 			)
 		)
-		(property "MFG2" "Samsung Electro-Mechanics"
+		(property "MFG2" ""
 			(at 229.108 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5562,7 +5562,7 @@
 				(justify left)
 			)
 		)
-		(property "Link2" "https://product.samsungsem.com/mlcc/CL05B104KA5NNN.do"
+		(property "Link2" ""
 			(at 265.43 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5574,7 +5574,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN3" "EMK105B7104KV-F"
+		(property "MPN3" ""
 			(at 217.17 72.644 0)
 			(hide yes)
 			(show_name no)
@@ -5585,7 +5585,7 @@
 				)
 			)
 		)
-		(property "MFG3" "Taiyo Yuden"
+		(property "MFG3" ""
 			(at 229.108 72.644 0)
 			(hide yes)
 			(show_name no)
@@ -5597,7 +5597,7 @@
 				(justify left)
 			)
 		)
-		(property "Link3" "https://ds.yuden.co.jp/TYCOMPAS/ut/detail?pn=MSASE105SB7104KFNA01"
+		(property "Link3" ""
 			(at 265.43 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -5609,7 +5609,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN4" "CC0402KRX7R7BB104"
+		(property "MPN4" ""
 			(at 217.17 74.168 0)
 			(hide yes)
 			(show_name no)
@@ -5620,7 +5620,7 @@
 				)
 			)
 		)
-		(property "MFG4" "YAGEO"
+		(property "MFG4" ""
 			(at 229.362 74.168 0)
 			(hide yes)
 			(show_name no)
@@ -5632,7 +5632,7 @@
 				(justify left)
 			)
 		)
-		(property "Link4" "https://yageogroup.com/products/Capacitors/part/CC0402KRX7R7BB104"
+		(property "Link4" ""
 			(at 265.43 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -5909,7 +5909,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "fc69dee0-43c8-4608-bb38-d999ae88f100")
 		(property "Reference" "R9"
 			(at 127 30.48 90)

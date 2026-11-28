@@ -87,7 +87,48 @@
           "width": 0.26
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|63000000|148500000|681c95d2-3fe2-414a-a8b0-633bc00412b0|8e1b775f-bad1-415b-94eb-3bc6a8d9ca58",
+          ""
+        ],
+        [
+          "clearance|63238460|149148118|62a80fc6-04f5-4ef5-b42d-92d217d8f3cc|71976210-3256-443f-acab-f7e13c44666f",
+          ""
+        ],
+        [
+          "clearance|63239626|149149485|71976210-3256-443f-acab-f7e13c44666f|8e1b775f-bad1-415b-94eb-3bc6a8d9ca58",
+          ""
+        ],
+        [
+          "clearance|63765000|142760000|62a80fc6-04f5-4ef5-b42d-92d217d8f3cc|681c95d2-3fe2-414a-a8b0-633bc00412b0",
+          ""
+        ],
+        [
+          "clearance|72000000|148700000|62a80fc6-04f5-4ef5-b42d-92d217d8f3cc|962552dd-b593-4638-8886-a282fb7bbddd",
+          ""
+        ],
+        [
+          "clearance|72000000|148705000|8e1b775f-bad1-415b-94eb-3bc6a8d9ca58|962552dd-b593-4638-8886-a282fb7bbddd",
+          ""
+        ],
+        [
+          "clearance|72235000|142760000|619dd81c-bae6-41cf-9bf2-e7772c0d3a95|62a80fc6-04f5-4ef5-b42d-92d217d8f3cc",
+          ""
+        ],
+        [
+          "clearance|72760373|149149485|8e1b775f-bad1-415b-94eb-3bc6a8d9ca58|a381be22-1bba-4730-bae6-3b1074a293af",
+          ""
+        ],
+        [
+          "clearance|72761539|149148118|62a80fc6-04f5-4ef5-b42d-92d217d8f3cc|a381be22-1bba-4730-bae6-3b1074a293af",
+          ""
+        ],
+        [
+          "clearance|73000000|148500000|619dd81c-bae6-41cf-9bf2-e7772c0d3a95|8e1b775f-bad1-415b-94eb-3bc6a8d9ca58",
+          ""
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
@@ -1457,9 +1498,9 @@
     "address": "1207 st-andre, montreal, Ca",
     "author": "Laurence DV",
     "corp": "RealEE inc",
-    "name": "(template)",
+    "name": "flouflex",
     "reviewer": "",
-    "revision": "A0",
+    "revision": "a0",
     "weburl": "https://gitlab.com/real-ee/lib/reekicad"
   },
   "tuning_profiles": {

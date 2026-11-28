@@ -599,7 +599,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "url-ds"
+		(property "Datasheet" "https://app.adam-tech.com/products/download/data_sheet/201605/ph1-xx-ua-data-sheet.pdf"
 			(at 116.84 77.216 0)
 			(hide yes)
 			(show_name no)
@@ -621,7 +621,7 @@
 				)
 			)
 		)
-		(property "MPN" "MPN"
+		(property "MPN" "PH1-03-UA"
 			(at 116.84 71.374 0)
 			(hide yes)
 			(show_name no)
@@ -632,7 +632,7 @@
 				)
 			)
 		)
-		(property "MFG" "MFG"
+		(property "MFG" "Adam Tech"
 			(at 123.444 71.374 0)
 			(hide yes)
 			(show_name no)
@@ -644,7 +644,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" "url-link"
+		(property "Link" "https://app.adam-tech.com/products/index/category:3162"
 			(at 116.84 75.946 0)
 			(hide yes)
 			(show_name no)

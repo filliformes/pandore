@@ -3321,7 +3321,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.passivecomponent.com/wp-content/uploads/datasheet/WTC_MLCC_General_Purpose.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/658/CL21B104KACNFNC_Spec.pdf"
 			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3376,7 +3376,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN" "0402B104K160CT"
+		(property "MPN" "CL21B104KACNFNC"
 			(at 128.27 111.506 0)
 			(hide yes)
 			(show_name no)
@@ -3387,7 +3387,7 @@
 				)
 			)
 		)
-		(property "MFG" "Walsin Technology Corporation"
+		(property "MFG" "Samsung Electro-Mechanics"
 			(at 140.208 111.506 0)
 			(hide yes)
 			(show_name no)
@@ -3399,7 +3399,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" "https://www.passivecomponent.com/product-search/MLCC/?partnumber=0402B104K160CT"
+		(property "Link" "https://product.samsungsem.com/mlcc/CL21B104KBCNNN.do"
 			(at 176.53 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3411,7 +3411,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN2" "CL05B104KA5NNNC"
+		(property "MPN2" ""
 			(at 128.27 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3422,7 +3422,7 @@
 				)
 			)
 		)
-		(property "MFG2" "Samsung Electro-Mechanics"
+		(property "MFG2" ""
 			(at 140.208 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3434,7 +3434,7 @@
 				(justify left)
 			)
 		)
-		(property "Link2" "https://product.samsungsem.com/mlcc/CL05B104KA5NNN.do"
+		(property "Link2" ""
 			(at 176.53 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3446,7 +3446,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN3" "EMK105B7104KV-F"
+		(property "MPN3" ""
 			(at 128.27 114.554 0)
 			(hide yes)
 			(show_name no)
@@ -3457,7 +3457,7 @@
 				)
 			)
 		)
-		(property "MFG3" "Taiyo Yuden"
+		(property "MFG3" ""
 			(at 140.208 114.554 0)
 			(hide yes)
 			(show_name no)
@@ -3469,7 +3469,7 @@
 				(justify left)
 			)
 		)
-		(property "Link3" "https://ds.yuden.co.jp/TYCOMPAS/ut/detail?pn=MSASE105SB7104KFNA01"
+		(property "Link3" ""
 			(at 176.53 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -3481,7 +3481,7 @@
 				(justify left)
 			)
 		)
-		(property "MPN4" "CC0402KRX7R7BB104"
+		(property "MPN4" ""
 			(at 128.27 116.078 0)
 			(hide yes)
 			(show_name no)
@@ -3492,7 +3492,7 @@
 				)
 			)
 		)
-		(property "MFG4" "YAGEO"
+		(property "MFG4" ""
 			(at 140.462 116.078 0)
 			(hide yes)
 			(show_name no)
@@ -3504,7 +3504,7 @@
 				(justify left)
 			)
 		)
-		(property "Link4" "https://yageogroup.com/products/Capacitors/part/CC0402KRX7R7BB104"
+		(property "Link4" ""
 			(at 176.53 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -3576,7 +3576,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RC0805FR-071KL"
 			(at 146.304 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -3631,7 +3631,7 @@
 				(justify right)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RC0805FR-071KL"
 			(at 149.86 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -3642,7 +3642,7 @@
 				)
 			)
 		)
-		(property "MFG" ""
+		(property "MFG" "YAGEO"
 			(at 149.606 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -3654,7 +3654,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 149.86 109.855 0)
 			(hide yes)
 			(show_name no)
@@ -4102,7 +4102,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RC0805FR-071KL"
 			(at 222.504 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -4157,7 +4157,7 @@
 				(justify right)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RC0805FR-071KL"
 			(at 226.06 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -4168,7 +4168,7 @@
 				)
 			)
 		)
-		(property "MFG" ""
+		(property "MFG" "YAGEO"
 			(at 225.806 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -4180,7 +4180,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 226.06 106.045 0)
 			(hide yes)
 			(show_name no)
@@ -4601,7 +4601,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RC0805FR-071KL"
 			(at 184.404 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4656,7 +4656,7 @@
 				(justify right)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RC0805FR-071KL"
 			(at 187.96 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4667,7 +4667,7 @@
 				)
 			)
 		)
-		(property "MFG" ""
+		(property "MFG" "YAGEO"
 			(at 187.706 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -4679,7 +4679,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 187.96 84.455 0)
 			(hide yes)
 			(show_name no)
@@ -4751,7 +4751,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RC0805FR-071KL"
 			(at 222.504 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4806,7 +4806,7 @@
 				(justify right)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RC0805FR-071KL"
 			(at 226.06 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -4817,7 +4817,7 @@
 				)
 			)
 		)
-		(property "MFG" ""
+		(property "MFG" "YAGEO"
 			(at 225.806 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4829,7 +4829,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 226.06 109.855 0)
 			(hide yes)
 			(show_name no)
@@ -5077,7 +5077,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "531ce280-555c-4dc2-9dec-288257070e62")
 		(property "Reference" "R14"
 			(at 139.7 72.39 90)
@@ -5623,7 +5623,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RC0805FR-071KL"
 			(at 146.304 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5678,7 +5678,7 @@
 				(justify right)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RC0805FR-071KL"
 			(at 149.86 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -5689,7 +5689,7 @@
 				)
 			)
 		)
-		(property "MFG" ""
+		(property "MFG" "YAGEO"
 			(at 149.606 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -5701,7 +5701,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 149.86 106.045 0)
 			(hide yes)
 			(show_name no)
@@ -6118,7 +6118,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://yageogroup.com/component-documentation/download/specsheet/RC0805FR-071KL"
 			(at 184.404 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6173,7 +6173,7 @@
 				(justify right)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "RC0805FR-071KL"
 			(at 187.96 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6184,7 +6184,7 @@
 				)
 			)
 		)
-		(property "MFG" ""
+		(property "MFG" "YAGEO"
 			(at 187.706 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6196,7 +6196,7 @@
 				(justify left)
 			)
 		)
-		(property "Link" ""
+		(property "Link" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 			(at 187.96 80.645 0)
 			(hide yes)
 			(show_name no)
