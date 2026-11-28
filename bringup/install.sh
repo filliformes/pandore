@@ -16,6 +16,7 @@
 #   banc     Spatif (spatif_web) and its audio test bench (banc), built into ~/instruments/spatif/build-pandore/rel/
 #   audio    "Pandore Input 1" (left) and "Pandore Input 2" (right) as mono PipeWire sources
 #   desktop  ~/instruments/bin/pandore-launch, the icons, and launchers on the desktop and in the menu
+#   skill    the Claude Code skill /pandore-audio (skills/pandore-audio) into ~/.claude/skills/
 #
 # Environment overrides: PANDORE_STACK_REF (default ecran-instrument), PANDORE_APPS_REF (default
 # dataflou-9.3), PANDORE_SPATIF_REF (default claude/gifted-hawking-00wka9), PANDORE_STACK_DIR (default
@@ -31,7 +32,7 @@ SPATIF_REF="${PANDORE_SPATIF_REF:-claude/gifted-hawking-00wka9}"   # the bench, 
 STACK_REPO="ssh://git@gitlab.artificiel.org:30001/projets/677_pandore.git"
 STACK_DIR="${PANDORE_STACK_DIR:-$HOME/source_control/677_pandore}"
 GH_OWNER=filliformes
-ALL_STEPS="deps stack apps banc audio desktop"
+ALL_STEPS="deps stack apps banc audio desktop skill"
 
 c_ok='\033[0;32m'; c_step='\033[1;33m'; c_warn='\033[0;31m'; c_off='\033[0m'
 step() { echo -e "\n${c_step}>>> $*${c_off}"; }
@@ -268,6 +269,18 @@ Spatif|Spatif|Spatialization, mixing and mastering of the ensemble (runs beside 
 EOF
     command -v update-desktop-database >/dev/null && update-desktop-database -q "$apps" || true
     ok "6 icons on $desk and in the application menu (Plasma may ask to trust each one on first click)"
+}
+
+# ---------------------------------------------------------------------------------------------
+do_skill() {
+    step "Claude Code skill /pandore-audio"
+    local dst="$HOME/.claude/skills/pandore-audio/SKILL.md"
+    if [ -f "$dst" ] && cmp -s "$HERE/skills/pandore-audio/SKILL.md" "$dst"; then
+        ok "already installed: $dst"
+        return
+    fi
+    install -Dm644 "$HERE/skills/pandore-audio/SKILL.md" "$dst"
+    ok "installed: $dst (the audio work on the Pandore, for Claude Code)"
 }
 
 # ---------------------------------------------------------------------------------------------

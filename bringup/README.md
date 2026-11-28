@@ -20,7 +20,7 @@ git clone https://github.com/filliformes/pandore.git ~/source_control/pandore
 
 Each step skips what is already done, so run it again after a pull. Spatif is cloned at
 `PANDORE_SPATIF_REF` (its working branch until it is merged into `main`). `--help` lists the options:
-`--only deps,stack,apps,banc,audio,desktop`, `--stack` to rebuild the stack, `--rebuild` for the apps.
+`--only deps,stack,apps,banc,audio,desktop,skill`, `--stack` to rebuild the stack, `--rebuild` for the apps.
 
 | Step | What it does |
 |---|---|
@@ -30,6 +30,7 @@ Each step skips what is already done, so run it again after a pull. Spatif is cl
 | `banc` | Spatif (`spatif_web`) and its test bench (`banc`) in `~/instruments/spatif/build-pandore/rel/`, with miniaudio and dataflou 9.3 fetched by Spatif's `vendor/fetch.sh` |
 | `audio` | "Pandore Input 1" (left) and "Pandore Input 2" (right) as mono inputs, from `pipewire/60-pandore-inputs.conf.in` |
 | `desktop` | `~/instruments/bin/pandore-launch`, the icons, launchers on the desktop and in the menu |
+| `skill` | the Claude Code skill `/pandore-audio` (`skills/pandore-audio/SKILL.md`) into `~/.claude/skills/`: the audio work on the Pandore with the instruments and Spatif (rules, where things are, launching, the traps measured, the tools) |
 
 ## The icons
 
