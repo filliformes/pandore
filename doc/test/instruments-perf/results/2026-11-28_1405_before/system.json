@@ -1,0 +1,15 @@
+{
+ "cpu": "Intel(R) N100",
+ "cores": 4,
+ "kernel": "7.3.3-1-cachyos",
+ "mem_total_MB": 7640,
+ "mem_available_MB": 3900,
+ "governor": "powersave",
+ "epp": "performance",
+ "clock": "value:'1024'",
+ "rtprio_limit": "98",
+ "instruments_running_before": [
+  "essaim"
+ ],
+ "other_audio_clients": "spatif (Spatif test session, JACK client)"
+}

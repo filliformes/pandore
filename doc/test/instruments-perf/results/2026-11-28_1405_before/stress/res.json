@@ -1,0 +1,104 @@
+{
+ "name": "res",
+ "pid": 94675,
+ "startup_s": 0.27,
+ "phases": {
+  "busy": {
+   "seconds": 30.2,
+   "system_cpu_pct_of_all_cores": 94.0,
+   "94675": {
+    "comm": "res_web",
+    "cpu_pct_one_core": 22.01,
+    "cpu_p95": 22.9,
+    "cpu_max_1s": 22.9,
+    "threads": {
+     "res_web/94685/TS": 20.39,
+     "res_web/94686/TS": 0.83,
+     "res_web/94675/TS": 0.76
+    },
+    "mem_kB_end": {
+     "Rss": 15320,
+     "Pss": 8764,
+     "USS": 7584,
+     "Swap": 0,
+     "VmHWM": 15320,
+     "Threads": 3
+    },
+    "mem_kB_peak": {
+     "Rss": 15320,
+     "Pss": 8764,
+     "USS": 7592,
+     "Swap": 0
+    },
+    "ctxsw_per_s": {
+     "vol": 33,
+     "invol": 14
+    }
+   },
+   "67921": {
+    "comm": "pipewire",
+    "cpu_pct_one_core": 1.75,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 3.0,
+    "threads": {
+     "data-loop.0/67926/RT88": 1.69,
+     "pipewire/67921/TS": 0.03
+    },
+    "mem_kB_end": {
+     "Rss": 48924,
+     "Pss": 42175,
+     "USS": 40776,
+     "Swap": 1196,
+     "VmHWM": 50456,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 49576,
+     "Pss": 42870,
+     "USS": 41516,
+     "Swap": 1196
+    },
+    "ctxsw_per_s": {
+     "vol": 2,
+     "invol": 2
+    }
+   },
+   "67924": {
+    "comm": "pipewire-pulse",
+    "cpu_pct_one_core": 1.46,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "pipewire-pulse/67924/TS": 0.79,
+     "data-loop.0/67927/RT83": 0.66
+    },
+    "mem_kB_end": {
+     "Rss": 25260,
+     "Pss": 18008,
+     "USS": 16752,
+     "Swap": 588,
+     "VmHWM": 31572,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 25260,
+     "Pss": 18050,
+     "USS": 16840,
+     "Swap": 588
+    },
+    "ctxsw_per_s": {
+     "vol": 596,
+     "invol": 10
+    }
+   },
+   "ws_kB_per_s": 57.0,
+   "ws_msgs_per_s": 21.9,
+   "pw_xruns": 0,
+   "pw_quanta": [
+    256
+   ]
+  }
+ },
+ "dir": "res-linux-ec5ac98",
+ "stress": true
+}

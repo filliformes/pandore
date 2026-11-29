@@ -1,0 +1,327 @@
+{
+ "name": "essaim",
+ "pid": 92143,
+ "startup_s": 0.27,
+ "phases": {
+  "idle": {
+   "seconds": 40.1,
+   "system_cpu_pct_of_all_cores": 18.5,
+   "92143": {
+    "comm": "essaim",
+    "cpu_pct_one_core": 4.31,
+    "cpu_p95": 5.0,
+    "cpu_max_1s": 5.0,
+    "threads": {
+     "essaim": 4.31
+    },
+    "mem_kB_end": {
+     "Rss": 12040,
+     "Pss": 6150,
+     "USS": 5212,
+     "Swap": 0,
+     "VmHWM": 12040,
+     "Threads": 3
+    },
+    "mem_kB_peak": {
+     "Rss": 12040,
+     "Pss": 6150,
+     "USS": 5212,
+     "Swap": 0
+    },
+    "ctxsw_per_s": {
+     "vol": 50,
+     "invol": 2
+    }
+   },
+   "67921": {
+    "comm": "pipewire",
+    "cpu_pct_one_core": 1.57,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 3.0,
+    "threads": {
+     "data-loop.0": 1.5,
+     "pipewire": 0.05
+    },
+    "mem_kB_end": {
+     "Rss": 47668,
+     "Pss": 40887,
+     "USS": 39520,
+     "Swap": 1172,
+     "VmHWM": 50180,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 50228,
+     "Pss": 43480,
+     "USS": 42200,
+     "Swap": 1172
+    },
+    "ctxsw_per_s": {
+     "vol": 3,
+     "invol": 1
+    }
+   },
+   "67924": {
+    "comm": "pipewire-pulse",
+    "cpu_pct_one_core": 0.9,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "data-loop.0": 0.47,
+     "pipewire-pulse": 0.45
+    },
+    "mem_kB_end": {
+     "Rss": 25500,
+     "Pss": 18183,
+     "USS": 17020,
+     "Swap": 592,
+     "VmHWM": 31572,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 25500,
+     "Pss": 18232,
+     "USS": 17136,
+     "Swap": 592
+    },
+    "ctxsw_per_s": {
+     "vol": 326,
+     "invol": 58
+    }
+   },
+   "ws_kB_per_s": 41.4,
+   "ws_msgs_per_s": 22.4,
+   "pw_xruns": 0,
+   "pw_quanta": [
+    300
+   ],
+   "telem": {
+    "in": 0.0295,
+    "out": 0.0,
+    "mod_awake": 0
+   },
+   "pool": {
+    "total": 0,
+    "kick": 0,
+    "snare": 0,
+    "hat": 29,
+    "perc": 0
+   }
+  },
+  "busy": {
+   "seconds": 50.1,
+   "system_cpu_pct_of_all_cores": 18.7,
+   "92143": {
+    "comm": "essaim",
+    "cpu_pct_one_core": 15.14,
+    "cpu_p95": 16.0,
+    "cpu_max_1s": 16.0,
+    "threads": {
+     "essaim/94216/TS": 14.19,
+     "essaim/94217/TS": 0.8,
+     "essaim/92143/TS": 0.27
+    },
+    "mem_kB_end": {
+     "Rss": 13536,
+     "Pss": 7639,
+     "USS": 6708,
+     "Swap": 0,
+     "VmHWM": 13536,
+     "Threads": 3
+    },
+    "mem_kB_peak": {
+     "Rss": 13536,
+     "Pss": 7645,
+     "USS": 6708,
+     "Swap": 0
+    },
+    "ctxsw_per_s": {
+     "vol": 50,
+     "invol": 1
+    }
+   },
+   "67921": {
+    "comm": "pipewire",
+    "cpu_pct_one_core": 1.5,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "data-loop.0": 1.48,
+     "pipewire": 0.04
+    },
+    "mem_kB_end": {
+     "Rss": 47384,
+     "Pss": 40603,
+     "USS": 39236,
+     "Swap": 1172,
+     "VmHWM": 50180,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 47504,
+     "Pss": 40723,
+     "USS": 39356,
+     "Swap": 1172
+    },
+    "ctxsw_per_s": {
+     "vol": 1,
+     "invol": 0
+    }
+   },
+   "67924": {
+    "comm": "pipewire-pulse",
+    "cpu_pct_one_core": 0.9,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "pipewire-pulse": 0.46,
+     "data-loop.0": 0.44
+    },
+    "mem_kB_end": {
+     "Rss": 25500,
+     "Pss": 18184,
+     "USS": 17020,
+     "Swap": 592,
+     "VmHWM": 31572,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 25500,
+     "Pss": 18186,
+     "USS": 17020,
+     "Swap": 592
+    },
+    "ctxsw_per_s": {
+     "vol": 330,
+     "invol": 57
+    }
+   },
+   "ws_kB_per_s": 41.8,
+   "ws_msgs_per_s": 22.4,
+   "pw_xruns": 0,
+   "pw_quanta": [
+    300
+   ],
+   "telem": {
+    "in": 0.0139,
+    "out": 0.1751,
+    "mod_awake": 25
+   },
+   "pool": {
+    "total": 25,
+    "kick": 23,
+    "snare": 49,
+    "hat": 13,
+    "perc": 175
+   },
+   "threads_from_second_pass": true
+  },
+  "max": {
+   "seconds": 40.1,
+   "system_cpu_pct_of_all_cores": 22.2,
+   "92143": {
+    "comm": "essaim",
+    "cpu_pct_one_core": 17.0,
+    "cpu_p95": 18.0,
+    "cpu_max_1s": 18.0,
+    "threads": {
+     "essaim": 17.0
+    },
+    "mem_kB_end": {
+     "Rss": 13536,
+     "Pss": 7697,
+     "USS": 6708,
+     "Swap": 0,
+     "VmHWM": 13536,
+     "Threads": 3
+    },
+    "mem_kB_peak": {
+     "Rss": 13536,
+     "Pss": 7699,
+     "USS": 6708,
+     "Swap": 0
+    },
+    "ctxsw_per_s": {
+     "vol": 50,
+     "invol": 2
+    }
+   },
+   "67921": {
+    "comm": "pipewire",
+    "cpu_pct_one_core": 1.5,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 3.0,
+    "threads": {
+     "data-loop.0": 1.47,
+     "pipewire": 0.02
+    },
+    "mem_kB_end": {
+     "Rss": 47380,
+     "Pss": 40649,
+     "USS": 39232,
+     "Swap": 1172,
+     "VmHWM": 50180,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 47500,
+     "Pss": 40719,
+     "USS": 39352,
+     "Swap": 1172
+    },
+    "ctxsw_per_s": {
+     "vol": 2,
+     "invol": 1
+    }
+   },
+   "67924": {
+    "comm": "pipewire-pulse",
+    "cpu_pct_one_core": 0.92,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "data-loop.0": 0.47,
+     "pipewire-pulse": 0.45
+    },
+    "mem_kB_end": {
+     "Rss": 25500,
+     "Pss": 18289,
+     "USS": 17020,
+     "Swap": 592,
+     "VmHWM": 31572,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 25500,
+     "Pss": 18289,
+     "USS": 17020,
+     "Swap": 592
+    },
+    "ctxsw_per_s": {
+     "vol": 330,
+     "invol": 57
+    }
+   },
+   "ws_kB_per_s": 41.7,
+   "ws_msgs_per_s": 22.4,
+   "pw_xruns": 0,
+   "pw_quanta": [
+    300
+   ],
+   "telem": {
+    "in": 0.0216,
+    "out": 0.305,
+    "mod_awake": 32
+   },
+   "pool": {
+    "total": 32,
+    "kick": 4,
+    "snare": 176,
+    "hat": 21,
+    "perc": 304
+   }
+  }
+ },
+ "dir": "essaim-linux-91cbfd5",
+ "stress": false
+}
