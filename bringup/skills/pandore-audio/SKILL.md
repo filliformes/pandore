@@ -1,29 +1,36 @@
 ---
 name: pandore-audio
-description: The audio work on the Pandore (LattePanda Mu, N100, CachyOS, PipeWire) with Vincent's instruments (Phasma, Essaim, Res) and Spatif, the ensemble's spatialization server. Use it whenever a task touches the Pandore's sound, testing audio on a Pandore, building or launching the instruments or Spatif there, their routing in PipeWire / JACK, the audio test bench (banc), the Pandore bringup installer and desktop icons, the dataflou 9.3 mesh, or measurements (latency, xruns, CPU cost) — even when the request only names one of them ("teste l'audio", "lance Essaim", "Spatif ne prend pas Phasma", "pourquoi rien ne sort").
+description: The audio work on the Pandore (LattePanda Mu, N100, CachyOS, PipeWire) with Vincent's instruments (Phasma, Essaim, Res) and Spatif, the ensemble's spatialization server. Use it whenever a task touches the Pandore's sound, testing audio on a Pandore, building or launching the instruments or Spatif there, their routing in PipeWire / JACK, Spatif's panel and features (binaural monitor / HRTF, trajectories, motions, scenes, transport, MIDI, modes), the audio test bench (banc), the Pandore bringup installer and desktop icons, the dataflou 9.3 mesh, or measurements (latency, xruns, CPU cost) — even when the request only names one of them ("teste l'audio", "lance Essaim", "Spatif ne prend pas Phasma", "Spatif n'ouvre pas", "pourquoi rien ne sort").
 ---
 
 # Audio on the Pandore: the instruments and Spatif
 
-Vincent (GitHub **filliformes**, formerly fillioning; speaks **French**: answer in French) builds a family of
+Vincent (GitHub **filliformes**, formerly fillioning; speaks **French**: answer in French, plainly) builds a family of
 standalone C99 audio programs for the **Pandore**, an instrument-prototyping box: LattePanda Mu (Intel N100, 4
 E-cores), CachyOS, PipeWire, a Teensy USB audio bridge to the board's codec. Report what you **measured**, never what
-should happen; ask before assuming.
+should happen; say what was not checked (especially: "not heard yet").
 
 ## Rules (always)
 
-- **Silence unless Vincent says yes, at that moment.** Speakers may be on. Anything that makes sound (a loop test,
-  ▶, a tone, opening a program on a real output, raising a volume) needs his explicit yes for that action. Silent
-  checks (build, tests, opening a device that writes zeros) are fine.
+- **Silence unless Vincent says yes, at that moment.** Speakers or headphones may be on. Anything that makes sound
+  (a loop test, ▶, a tone, starting an instrument, opening a program on a real output, raising a volume) needs his
+  yes for that action. Silent checks (build, tests, a device writing zeros, a second Spatif on no audio) are fine.
+- **His instruments are his**: do not stop, kill or restart Phasma, Essaim or Res yourself (it cuts his sound; the
+  auto-mode classifier refuses it too). Explain and suggest `! pkill -x phasma`.
+- **Restarting Spatif** gives the programs back (they play straight to the outputs a moment) and resets every source
+  (places, modulations, trajectories are not kept across runs; scenes are). Say so; while he is using it, let him
+  restart it (⏻ then the icon).
 - **No system changes without his yes**: no package install, no PipeWire / governor / group / limit change, no
-  `sudo`. Suggest `! <command>` for him to run (e.g. `! sudo paccache -rk1`).
-- **Commit and push only when he asks; never on `main`.** Spatif works on branch `claude/gifted-hawking-00wka9`.
-  Git identity on this Pandore is set per repo (`git config user.name filliformes`, `user.email
-  vfillion.av@gmail.com`), not globally.
-- Other Claude sessions may run on the same Pandore at the same time (an audit feeding Phasma through a virtual sink
-  `audit_feed`, the bringup scripts). Look before touching what you did not create; never `pkill -f` a pattern that
-  also matches your own shell's command line (it kills the shell).
-- The disk is a 55 GB eMMC and fills up: check `df -h /` before big downloads.
+  `sudo`. Suggest `! <command>` for him to run (e.g. `! sudo paccache -rk1`). Downloads into a repo's `vendor/`
+  (gitignored, checked by sha256 in `vendor/fetch.sh`) are how dependencies and data come in.
+- **Commit and push only when he asks.** Spatif: branch `claude/gifted-hawking-00wka9`, never `main`, identity
+  `filliformes <vfillion.av@gmail.com>` set in the repo. The pandore repo (`bringup/`): commits go to `main` (as he
+  approved), identity `flou` set in that repo. End messages with the Co-Authored-By line.
+- Other Claude sessions may run on this Pandore (an audit feeding Phasma through a virtual sink `audit_feed`, the
+  bringup scripts). Look before touching what you did not create.
+- **Never `pkill -f` / `pgrep -f` a pattern that your own command line contains** (it matches your shell: killing it
+  ends your command). Find a process by `pgrep -x <name>` and check `ps -o args= -p <pid>`.
+- The disk is a 55 GB eMMC and fills up (88 % on 2026-11-29): `df -h /` before big downloads.
 
 ## Where things are
 
@@ -31,119 +38,140 @@ should happen; ask before assuming.
 |---|---|
 | Instruments' sources | `~/instruments/src/{Phasma,essaim,res}` (each has a CLAUDE.md and docs/design-spec.md) |
 | Instruments' builds (newest wins) | `~/instruments/builds/<name>-linux-<commit>/` |
-| Spatif | `~/instruments/spatif` (its CLAUDE.md, `docs/design-spec.md` §13 = the build log with every measurement) |
-| Pandore hardware/software repo | `~/source_control/pandore` (`bringup/`: installer, `pandore-launch`, icons; `doc/test/bringup/`, `doc/errata/`) |
+| Spatif | `~/instruments/spatif` (its CLAUDE.md; `docs/design-spec.md` §13 = the build log with every measurement) |
+| Spatif's settings (gitignored) | `config/audio.toml` (mode, driver, devices, monitor + head, exclusions, outputs), `transport.toml` (tempo, speed, MIDI), `scenes.json`, `dataflou.toml` |
+| Pandore hardware/software repo | `~/source_control/pandore` (`bringup/`: installer, `pandore-launch`, icons, this skill; `doc/test/bringup/`, `doc/errata/`) |
 | dataflou 9.3 | `~/source_control/124_dataflou` (`124_dataflou_cpp`: C/C++ API, `release-9.3.0/`: dataflou-node, dataflou-link) |
 | Launcher + icons | `~/instruments/bin/pandore-launch`, `~/instruments/icons/`, `~/Desktop/*.desktop` |
-| Palinopsia (visual sibling, its look is the family's) | `~/Applications/Palinopsia-*.AppImage`; source on GitHub `filliformes/palinopsia` |
+| Palinopsia (visual sibling: its look and its UI habits are the family's) | `~/Applications/Palinopsia-*.AppImage` (extract with `--appimage-extract`, its UI is in `resources/app.asar`); source on GitHub `filliformes/palinopsia` |
 
 Ports: Phasma **7070**, Essaim **7075**, Res **7777**, Spatif **7790**, banc **7791**, Pandore daemon **8080**.
+This skill is also in `~/source_control/pandore/bringup/skills/pandore-audio/` (installed by `install.sh --only
+skill`): after changing one copy, copy it to the other.
 
 ## Launching
 
 - Desktop icons run `~/instruments/bin/pandore-launch phasma|essaim|res|banc|spatif|daemon`.
   **One instrument at a time** (the daemon sees them as one client: starting one stops the others). **Spatif and the
   banc run beside them** and stop nothing.
-- Spatif's own launcher: `~/instruments/spatif/tools/spatif-launch.sh` (starts `spatif_web` if not running, opens
-  :7790); `... install` puts its icon on the desktop.
-- New Pandore: `~/source_control/pandore/bringup/install.sh` (steps deps, stack, apps, banc, audio, desktop;
+- Spatif's launcher: `~/instruments/spatif/tools/spatif-launch.sh` (starts `spatif_web` if nothing listens on 7790,
+  opens the panel); `... install` puts its icon on the desktop.
+- Spatif can start the instruments itself (INSTRUMENTS row; `tools/spatif-instrument.sh start|stop|list`): one at a
+  time in the Pandore mode (it stops the others), several in the normal mode.
+- **"Spatif n'ouvre pas"**: `ss -ltnp | grep 7790`. If another process holds the port (seen: Phasma, started by an
+  older Spatif that let it inherit its socket — fixed: children get no descriptors, sockets are close-on-exec), the
+  icon believes Spatif runs. That process must stop (his yes) before Spatif can start.
+- New Pandore: `~/source_control/pandore/bringup/install.sh` (steps deps, stack, apps, banc, audio, desktop, skill;
   `--only desktop` etc.). Its `banc` step builds `spatif_web` and `banc` at `PANDORE_SPATIF_REF` (default the Spatif
-  branch above, `main` once merged). 
+  branch above, `main` once merged).
 
 ## The audio chain and its traps (measured)
 
 - The Teensy bridge shows as **"Pandore"** (USB high speed, 2 in / 2 out, **48 kHz**; a 44.1 kHz firmware breaks
-  everything). The Mu exposes it on `USB2_P6` (BIOS-limited).
+  everything), and as a MIDI device "Pandore MIDI 1". The Mu exposes it on `USB2_P6` (BIOS-limited).
 - **PipeWire's default output may be the screen's HDMI**, not the Pandore. Pick devices by name ("Pandore").
 - **PipeWire's sink volume applies to JACK clients too.** At 40 % (−24 dB) a test tone is nearly inaudible and a
   loop click falls under a −30 dBFS detector. Check `pactl get-sink-volume`, raise it only with his yes, restore it.
-- **Under JACK, PipeWire's port order changes between openings** (once HDMI first, later Pandore first): a speaker
-  test once went to the HDMI. Spatif's aio now ties channels to the physical ports in a **fixed order: the Pandore first**
-  (outputs 1-2 = its headphone / line out), other USB, the rest, **HDMI last**, and names each channel after its port
-  ("Pandore Analog Stereo FL"). Always check with `pw-link -l` before making sound.
-- **Switching Spatif's driver (Pulse <-> JACK) renumbers its outputs**: under Pulse it has the one device's 2 outputs,
-  under JACK every physical port plus 16 free ports (`spatif:free_out_N`, "libre N", outputs 5..20, connected to
-  nothing). Check the headphone monitor (AUDIO tab, ÉCOUTE CASQUE) and the speakers' outputs after a switch; a speaker
-  mapped onto the headphone pair is mixed into the binaural. For binaural-only listening: monitor on 1-2, speakers on
-  the free outputs (`[outputs]` in config/audio.toml, or "décaler de 4").
+- **Under JACK, PipeWire's port order changes between openings.** Spatif's aio ties channels to the physical ports
+  in a fixed order: the preferred device first (the Pandore in the Pandore mode: outputs 1-2 = its headphone / line
+  out), USB, the rest, **HDMI last**, each named after its port. Check with `pw-link -l` before making sound.
+- **Switching Spatif's driver (Pulse <-> JACK) renumbers its outputs**: under Pulse the one device's 2 outputs; under
+  JACK every physical port plus 16 free ports (`spatif:free_out_N`, "libre N", connected to nothing). Check the
+  headphone monitor and the speakers' outputs after a switch; a speaker mapped onto the headphone pair is mixed into
+  the binaural. Binaural-only listening: monitor on 1-2, speakers on the free outputs. **Programs are taken only
+  under JACK.**
 - Under JACK, aio opens **one client**: a miniaudio playback device at the server's rate plus input ports of its own
-  (`capture0..`, `app_in_N`) read in each JACK cycle. **Never miniaudio's duplex under JACK**: it calls back in 1024-frame
-  chunks off JACK's cycles; ports read with `jack_port_get_buffer` there come back empty (the program inputs carried no
-  sound until 2026-11-28) and the input lags by its ring.
-- Silent check of a JACK input: a tiny libjack client writing a sine, linked ONLY to the port under test (amplitude 0
-  until it has checked its links), and the receiving program's meters. JACK clients are not autoconnected.
-- **Rev A0 line outputs J12 have tip and sleeve swapped** (draft erratum ERR-005, branch
-  `doc/pandore16-audio-bringup` of the pandore repo): a fully inserted TS plug shorts SIG+ to SIG− (near silence),
-  half inserted it passes. Use the headphone out **J7**, headers **EXP5/EXP6**, or a cross-wired adapter. A J12 loop
-  that does not come back says nothing about the software.
-- The **48 kHz stopgap firmware** runs the Teensy and crystal X5 apart (bitcrushed sound, a steady tone): latency
-  figures taken with it are not the repaired board's.
-- Measured 2026-11-28 (two clocks under JACK, stopgap firmware, out 2 → in 2): round trip 40.5 / 48.9 / 63.1 ms at
-  blocks 64 / 128 / 256 (drivers announce 6.7 / 13.3 / 26.7; the bridge is said to be 5–10 ms). ~30 ms unexplained;
-  taken through miniaudio's duplex ring (since removed): to measure again.
-- A PipeWire JACK client does not choose the graph's quantum (seen: 256 while Spatif asked 128); `PIPEWIRE_LATENCY`
+  (`capture0..`, `app_in_N`) read in each JACK cycle. **Never miniaudio's duplex under JACK**: it calls back in
+  1024-frame chunks off JACK's cycles; our own ports read empty there.
+- A PipeWire JACK client does not choose the graph's quantum (seen 256 while Spatif asked 128); `PIPEWIRE_LATENCY`
   does.
-- N100 cost, 128 sources / speakers (thread CPU time, one core): analysis 61–62 %, binaural 15–16 %, panner every
-  block 33–34 %, matrix 1.7 %; 30 min of JACK at block 128: 0 xrun.
+- **Rev A0 line outputs J12 have tip and sleeve swapped** (draft erratum ERR-005, branch
+  `doc/pandore16-audio-bringup` of the pandore repo): a fully inserted TS plug shorts SIG+ to SIG− (near silence).
+  Use the headphone out **J7**, headers **EXP5/EXP6**, or a cross-wired adapter. A J12 loop that does not come back
+  says nothing about the software.
+- The **48 kHz stopgap firmware** runs the Teensy and crystal X5 apart (bitcrushed sound): latency figures taken
+  with it are not the repaired board's. The round trips of 2026-11-28 (40.5 / 48.9 / 63.1 ms at blocks 64 / 128 /
+  256, ~30 ms unexplained) went through the old duplex ring: **to measure again** (a loop test makes sound).
+- N100 cost (thread CPU time, one core): analysis 61–62 % for 128 sources, panner every block 33–34 %, matrix
+  2 % (128 sources x 8 routes), measured-HRIR monitor 5 % with 8 speakers playing and 26 % with all 128, structural
+  binaural 15–16 %; 30 min of JACK at block 128: 0 xrun.
 
-## Tools
+## Testing without sound
 
-- `cd ~/instruments/spatif && bash tests/pandore/run.sh` — build, 7 test suites, ASan+UBSan, cost, host, devices
-  (silent), report in `build-pandore/report.md`. `LONG=1` adds 30 min of stability. `run.sh ports` (silent) shows
-  which PipeWire port each JACK channel reaches. `LOOP=o,i DRIVER=jack BLOCK=128 bash tests/pandore/run.sh loop`
-  measures the round trip — **sound**, only with his yes; `AIO_PROBE_LOOP_DB=-50` for a weak return.
-- `build-pandore/rel/aio_probe [driver device sr block secs]` — open a device in silence and count; `AIO_PROBE_IN=`
-  for a separate input device.
-- **banc** (`tools/banc`, :7791): the audio test bench GUI — channel map with port names and PipeWire volumes,
-  signal on one output and a tour of the outputs, input meters, live or swept loop latency, stability over a chosen
-  time, Markdown reports in `build-pandore/banc-rapports/`. Opens nothing at start; ■ SILENCE / Esc.
-- Driving a web panel without a browser: Python `websockets` against `ws://127.0.0.1:<port>/ws` (JSON, protocol in
-  each host's header). Headless screenshots: `firefox --headless --no-remote --profile <tmp> --screenshot` — it
-  shoots at `load`, before WebSocket data; to see data, load the panel in an iframe beside an image served 3 s late.
+- `cd ~/instruments/spatif && bash tests/pandore/run.sh` — build, the test suites (8: pan, ana, matrix, drift,
+  binaural, hrir, delivery, utf8), ASan+UBSan, cost, host, devices (silent), report in `build-pandore/report.md`.
+  `LONG=1` adds 30 min of stability. `run.sh ports` shows which PipeWire port each JACK channel reaches.
+  `LOOP=o,i DRIVER=jack BLOCK=128 bash tests/pandore/run.sh loop` measures the round trip — **sound**, his yes only.
+- **A second Spatif to try things** while his runs: `build-pandore/rel/spatif_web --gui gui --port 7795 --config
+  <scratch dir> --no-dataflou` with `driver = "none"` in that dir's `audio.toml` (no device, no programs taken; the
+  null clock still runs the engine, so meters and the binaural monitor can be measured). Not in the Pandore mode if
+  you start instruments (it stops the others); fake instruments with `PANDORE_INSTRUMENTS=<dir>` holding
+  `builds/res-linux-x/res_web` = a script that sleeps. Stop it by its pid, never `pkill -f`.
+- Driving a panel without a browser: Python `websockets` against `ws://127.0.0.1:<port>/ws` (JSON; the protocol is in
+  `src/spatif_web.c`'s header; send `{"t":"hello"}` to get `info`, `tempo`, `midi`, `scenes`).
+- Headless screenshots: `firefox --headless --no-remote --profile <tmp> --screenshot` shoots at `load`, before the
+  WebSocket data: load the panel in an iframe beside an image served 4–6 s late (a tiny Python server), and a copy of
+  `gui/` with a line appended to `app.js` to select a source or click a control.
+- A JACK input checked in silence: a tiny libjack client writing a sine, linked ONLY to the port under test
+  (amplitude 0 until it has checked its links), and the receiving program's meters. JACK clients are not autoconnected.
+- `build-pandore/rel/aio_probe [driver device sr block secs]` opens a device in silence and counts.
+- **banc** (`tools/banc`, :7791): the audio test bench GUI (channel map, a signal on one output, input meters, loop
+  latency, stability, Markdown reports). Opens nothing at start; ■ SILENCE / Esc.
 
-## Spatif (what it does now)
+## Spatif: what it does now
 
-- `src/spatif_web.c` host + `gui/` panel (French, Palinopsia's "studio" theme: orange accent, cyan = modulated).
-  Tabs ESPACE / SALLE / AUDIO / MONITEUR / RÉSEAU; `#salle`, `#audio`, `#moniteur`, `#reseau` open one. ⏻ quits
-  cleanly (or `pkill -INT spatif_web`).
-- **No test sources**: only chosen physical inputs and **programs that play**. Under JACK it opens 16 inputs
-  (`spatif:app_in_N`), and each program **playing to a physical output** (Essaim, Phasma, Res…) becomes a source
-  named after it; Spatif **takes** it (removes its direct links to the outputs) and gives it back (links restored)
-  when the source is removed (× / Suppr), the audio reopens or Spatif quits. Every second it takes a taken program
-  again if it came back on the outputs (Firefox re-creates its stream at each new sound). A crash leaves it unlinked: relink with
-  `pw-link`. Exclusions: AUDIO tab, PROGRAMMES QUI JOUENT (`exclude_programs` in `config/audio.toml`).
-- A removed source: a program comes back with "↺ ramener" (under the cards) or "reprendre" (AUDIO tab), where it
-  was; a physical input by ticking it again.
-- Quantum-inspired randomness in the matrix: sources "sauts quantiques", "effet tunnel", "orbitale"; destinations
-  "superposition" (width until measured by an event, then one place, Born weights; Zeno) and "intrication" (follows
-  another source at an angle); preset "quantique".
-- Bottom bar: freeze, TAP (tap tempo), BPM, speed: the whole spatialization's time = tempo / 120 x speed. MIDI via
-  the ALSA sequencer (client "Spatif", every hardware source incl. "Pandore MIDI 1"), learnt in the bar's MIDI menu;
-  config/transport.toml.
-- Mode (AUDIO tab): "Pandore" (Pandore card first, one instrument at a time) or "normal" (several instruments started
-  from the INSTRUMENTS row, each with its own place and preset). Presets also "quantique" and "rythmique".
-- Trajectories (SpatGRIS's): circle / ellipse / spirals / square / triangle cw-ccw, drawn on the plan, elevation
-  up-down; duration in s or beats. Dice 🎲 / ↺ / ↶ on every parameter and section.
-- Motions (MOUVEMENTS chips, presets): rebonds, ressort, chaos (Lorenz), gravité (Kepler), nuée (boids, give it to
-  several sources).
-- Headphone monitor: measured HRIRs (SOFA via libmysofa, installed on the Pandore with MIT KEMAR; KU100 TH Köln in
-  vendor/hrtf by vendor/fetch.sh), speakers' real distances + a virtual room (DRR) + elevation emphasis; AUDIO tab
-  ÉCOUTE CASQUE (tête, distance, pièce, élévation). Scenes (bottom bar): per source or global, recalled by MIDI note.
-- Moving: drag on the plan (direction, distance), wheel over a source (height), PLACE sliders. Automatic
-  spatialization: "spatialisation auto" (à la MapSPAT: pitch → elevation, loudness → distance, brightness → width,
-  noisiness → rotation speed, onsets → jumps; respiration; errance); M per parameter, drag a descriptor onto a
-  parameter, the GRILLE.
-- **dataflou 9.3**: node "Spatif" through `libdataflou.a` 9.3.0 (Linux x86_64 / macOS; Windows builds without).
-  Catalog: `master`, `sources/1..16/{name,on,az,el,dist,spread_h,spread_v,level,sub,now/*,ana/*}`. What it **shows**
-  is chosen in the RÉSEAU tab (Palinopsia's DataflouPublish logic: `g:<group>` / `p:<path>`), kept in
-  `config/dataflou.toml`. A node on the C++ core sees only **128 entries of a tree, 32 per group** — keep under it.
-  C API: call `df_watch()` on every param whose mesh sets you want; a probe node needs `df_monitor(n, true)` to see
-  others' values. The Pandore already runs dataflou nodes "scene" and "pandore".
-- Build: `bash vendor/fetch.sh` once (miniaudio, ASIO SDK, dataflou-cpp), then
-  `cmake -S . -B build-pandore/rel -G Ninja -DCMAKE_BUILD_TYPE=Release && cmake --build build-pandore/rel`.
-  Spatif's own code must stay warning-free (gcc and MSVC /W3) and build on Windows (no VLAs, no unguarded POSIX).
+**Panel** (`gui/`, French, Palinopsia's "studio" theme: orange accent, cyan = modulated; every control answers
+hover / press / focus, what was applied glows briefly). Tabs ESPACE / SALLE / AUDIO / MONITEUR / RÉSEAU (`#salle`,
+`#audio`... open one). ⏻ quits cleanly (or `pkill -INT -x spatif_web`). The stage resizes against the inspector and
+the plan against the dome (handles; double-click = default). Panel changes need only a reload; engine / host changes
+need a restart.
+
+**Sources.** No test sources: chosen physical inputs and **programs that play**. Under JACK each program playing to
+a physical output becomes a source named after it; Spatif **takes** it (its direct links removed) and gives it back
+when the source is removed (× / Suppr), the audio reopens or Spatif quits; every second it retakes a program that came
+back on the outputs (Firefox re-creates its stream). A crash leaves programs unlinked: relink with `pw-link`.
+Exclusions in AUDIO → PROGRAMMES QUI JOUENT. A removed program comes back with "↺ ramener" (under the cards), where
+it was. **Mode** (AUDIO tab): Pandore (its card first, one instrument at a time, a program arrives in front) or
+normal (several instruments, each arriving at its own place with its own preset).
+
+**Moving them.** Drag on the plan (direction, distance), wheel over a source (height), PLACE sliders, and:
+- **spatialisation auto** (presets): à la MapSPAT, respiration, errance, quantique, rythmique, rebonds, ressort,
+  chaos, gravité, nuée;
+- **the matrix** (M per parameter, drag a descriptor or a free source onto a parameter or a MOUVEMENTS chip, the
+  GRILLE): the sound's descriptors, LFOs, random, walk, onsets, the beat (global tempo), quantum jumps, tunnel,
+  orbital → place, spreads, rotation, sends, jump, scatter, superposition, entanglement, and the motions bounce,
+  spring, Lorenz chaos, Kepler gravity, flock (boids, give it to several sources);
+- **trajectories** as SpatGRIS / ControlGris names them (circle, ellipse, spirals, square, triangle, each cw / ccw;
+  drawn on the plan with ✎; elevation up-down), duration in seconds or beats, there and back, cycles, deviation,
+  dampening;
+- **dice** everywhere (Palinopsia's 🎲 / ↺, ↶ undoes the last draw): each parameter, each section, the M, the
+  modulation bar, the GRILLE, the trajectory, every source at once;
+- **scenes** (bottom bar): a source's spatialization or all of them with the tempo, recalled by a click or a learnt
+  MIDI note, even with no panel open.
+
+**Time and MIDI.** Bottom bar: freeze, TAP (tap tempo), BPM, speed: the whole spatialization's time = tempo / 120 x
+speed. MIDI through the ALSA sequencer (client "Spatif", every hardware source incl. "Pandore MIDI 1"; Linux only):
+tap, freeze, tempo, speed, master learnt in the bar's MIDI menu; scenes learn notes.
+
+**Headphone monitor** (AUDIO → ÉCOUTE CASQUE): measured HRIRs (SOFA through libmysofa, installed on the Pandore with
+MIT KEMAR; the Neumann KU100 of TH Köln, CC BY 3.0, in `vendor/hrtf/` via `vendor/fetch.sh`, is the default), each
+speaker a virtual loudspeaker at its real distance (delay, 1/r, air, near field), a virtual room for the
+direct-to-reverberant ratio, elevation emphasis; or the light structural model (Windows, no libmysofa). Loudness
+matched between the two. +2.7 ms latency.
+
+**dataflou 9.3**: node "Spatif" through `libdataflou.a` 9.3.0 (Linux x86_64 / macOS; Windows builds without).
+Catalog `master`, `sources/1..16/{name,on,az,el,dist,spread_h,spread_v,level,sub,now/*,ana/*}`; what it shows is
+chosen in the RÉSEAU tab (Palinopsia's DataflouPublish logic), kept in `config/dataflou.toml`. A node on the C++ core
+sees only **128 entries of a tree, 32 per group**. C API: `df_watch()` every param whose mesh sets you want; a probe
+node needs `df_monitor(n, true)`. The Pandore already runs dataflou nodes "scene" and "pandore".
+
+**Build**: `bash vendor/fetch.sh` once (miniaudio, ASIO SDK, dataflou-cpp, the KU100), then
+`cmake -S . -B build-pandore/rel -G Ninja -DCMAKE_BUILD_TYPE=Release && cmake --build build-pandore/rel`.
+libmysofa and alsa-lib are used where their headers are found (CMake checks). Spatif's own code must stay
+warning-free (gcc and MSVC /W3) and build on Windows (no VLAs, no unguarded POSIX).
 
 ## Before you finish
 
-Write what you measured in Spatif's `docs/design-spec.md` §13 (or the instrument's own log), show Vincent, and commit
-only when he says so.
+Write what you measured in Spatif's `docs/design-spec.md` §13 (or the instrument's own log), keep its CLAUDE.md
+current, update this skill (both copies) when a trap or a feature changes, show Vincent, and commit only when he
+says so.
