@@ -146,6 +146,8 @@ Because the ports are 3.3V, use the **Qwiic / STEMMA QT** sensor ecosystem (Spar
 
 See **[Audio Performance](AUDIO_PERFORMANCE.md)** for the full signal chain, component specs, system-level estimates, physical I/O, and performance class.
 
+See **[Instrument performance](doc/test/instruments-perf/README.md)** for what the instruments (Essaim, Phasma, Res) actually cost on the Pandore's N100: CPU, memory and xruns measured on the box, the method, and the scripts to rerun it.
+
 **Highlights:** 24-bit / 192 kHz, 114 dB dynamic range, -100 dB THD+N, 5000 VRMS galvanic isolation, 2× Neutrik combo XLR+TRS inputs with 48V phantom power.
 
 ## Repository Structure
