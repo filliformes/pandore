@@ -124,6 +124,8 @@ Ports: Phasma **7070**, Essaim **7075**, Res **7777**, Spatif **7790**, banc **7
   from the INSTRUMENTS row, each with its own place and preset). Presets also "quantique" and "rythmique".
 - Trajectories (SpatGRIS's): circle / ellipse / spirals / square / triangle cw-ccw, drawn on the plan, elevation
   up-down; duration in s or beats. Dice 🎲 / ↺ / ↶ on every parameter and section.
+- Motions (MOUVEMENTS chips, presets): rebonds, ressort, chaos (Lorenz), gravité (Kepler), nuée (boids, give it to
+  several sources).
 - Headphone monitor: measured HRIRs (SOFA via libmysofa, installed on the Pandore with MIT KEMAR; KU100 TH Köln in
   vendor/hrtf by vendor/fetch.sh), speakers' real distances + a virtual room (DRR) + elevation emphasis; AUDIO tab
   ÉCOUTE CASQUE (tête, distance, pièce, élévation). Scenes (bottom bar): per source or global, recalled by MIDI note.
