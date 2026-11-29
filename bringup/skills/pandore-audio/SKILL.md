@@ -1,6 +1,6 @@
 ---
 name: pandore-audio
-description: The audio work on the Pandore (LattePanda Mu, N100, CachyOS, PipeWire) with Vincent's instruments (Phasma, Essaim, Res) and Spatif, the ensemble's spatialization server. Use it whenever a task touches the Pandore's sound, testing audio on a Pandore, building or launching the instruments or Spatif there, their routing in PipeWire / JACK, Spatif's panel and features (binaural monitor / HRTF, trajectories, motions, scenes, transport, MIDI, modes), the audio test bench (banc), the Pandore bringup installer and desktop icons, the dataflou 9.3 mesh, or measurements (latency, xruns, CPU cost) — even when the request only names one of them ("teste l'audio", "lance Essaim", "Spatif ne prend pas Phasma", "Spatif n'ouvre pas", "pourquoi rien ne sort").
+description: The audio work on the Pandore (LattePanda Mu, N100, CachyOS, PipeWire) with Vincent's instruments (Phasma, Essaim, Res) and Spatif, the ensemble's spatialization server. Use it whenever a task touches the Pandore's sound, testing audio on a Pandore, building or launching the instruments or Spatif there, their routing in PipeWire / JACK, Spatif's panel and features (binaural monitor / HRTF, trajectories, motions, scenes, transport, MIDI, modes), the audio test bench (banc), the Pandore bringup installer and desktop icons, the dataflou 9.3 mesh, or measurements (latency, xruns, CPU cost, the instruments' performance test and efficiency) — even when the request only names one of them ("teste l'audio", "lance Essaim", "Spatif ne prend pas Phasma", "Spatif n'ouvre pas", "pourquoi rien ne sort").
 ---
 
 # Audio on the Pandore: the instruments and Spatif
@@ -16,7 +16,9 @@ should happen; say what was not checked (especially: "not heard yet").
   (a loop test, ▶, a tone, starting an instrument, opening a program on a real output, raising a volume) needs his
   yes for that action. Silent checks (build, tests, a device writing zeros, a second Spatif on no audio) are fine.
 - **His instruments are his**: do not stop, kill or restart Phasma, Essaim or Res yourself (it cuts his sound; the
-  auto-mode classifier refuses it too). Explain and suggest `! pkill -x phasma`.
+  auto-mode classifier refuses it too). Explain and suggest `! pkill -x phasma`. The one exception is the
+  performance test (`run_all.sh`, below), which stops the running instrument: run it only after he says the box is
+  free, and restart what was running afterwards.
 - **Restarting Spatif** gives the programs back (they play straight to the outputs a moment) and resets every source
   (places, modulations, trajectories are not kept across runs; scenes are). Say so; while he is using it, let him
   restart it (⏻ then the icon).
@@ -37,7 +39,9 @@ should happen; say what was not checked (especially: "not heard yet").
 | What | Where |
 |---|---|
 | Instruments' sources | `~/instruments/src/{Phasma,essaim,res}` (each has a CLAUDE.md and docs/design-spec.md) |
-| Instruments' builds (newest wins) | `~/instruments/builds/<name>-linux-<commit>/` |
+| Instruments' builds (newest wins) | `~/instruments/builds/<name>-linux-<commit>/`. A new build folder starts with the repo's `config/`: panel settings saved in the old folder are not carried over |
+| What the Pandore runs | branch **`dataflou-9.3`** of each instrument, worktrees `~/instruments/wt/{essaim,Phasma,res}` (what `install.sh --only apps` builds); the clones in `src/` stay on `main` |
+| Instruments' performance test | `~/source_control/pandore/doc/test/instruments-perf/` (`run_all.sh`, method, results before / after the efficiency pass) |
 | Spatif | `~/instruments/spatif` (its CLAUDE.md; `docs/design-spec.md` §13 = the build log with every measurement) |
 | Spatif's settings (gitignored) | `config/audio.toml` (mode, driver, devices, monitor + head, exclusions, outputs), `transport.toml` (tempo, speed, MIDI), `scenes.json`, `dataflou.toml` |
 | Pandore hardware/software repo | `~/source_control/pandore` (`bringup/`: installer, `pandore-launch`, icons, this skill; `doc/test/bringup/`, `doc/errata/`) |
@@ -96,6 +100,36 @@ skill`): after changing one copy, copy it to the other.
   2 % (128 sources x 8 routes), measured-HRIR monitor 5 % with 8 speakers playing and 26 % with all 128, structural
   binaural 15–16 %; 30 min of JACK at block 128: 0 xrun.
 
+## The instruments: what they cost, and rules for their DSP (measured)
+
+- **Cost on the N100** (`run_all.sh`, 2026-11-29, builds essaim 217d2d6, Phasma 6a8cbc9, res 0135c7b; whole process,
+  % of one core, idle / busy / max): **Res 8.7 / 15.3 / 15.4**, Essaim 2.8 / 11.9 / 13.5, Phasma 3.0 / 7.8 / 11.9;
+  0 xruns; memory 9–25 MB (PSS). Before the efficiency pass of 2026-11-28: Res 15.6 / 22.2 / 22.8, Essaim
+  4.3 / 15.1 / 17.0, Phasma 6.3 / 10.4 / 14.0 (and Phasma 47 MB). The audio thread is 84–97 % of it; network thread
+  0.2 %, panel thread under 1 %; one open panel pulls 38–58 kB/s.
+- **Neither CPU nor RAM is the limit.** The 16 GB Pandore has the same N100: moving an instrument there gains nothing.
+  The 8 GB fills with the desktop and the tools on it (Claude Desktop 1.3 GB, Claude Code 1 GB), not the instruments.
+- **The audio threads run realtime**: `ps -L -o cls,rtprio,comm -p <pid>` shows `FF 70` (the test's table: `RT70`).
+  miniaudio context with `ma_thread_priority_realtime` and `MA_PTHREAD_REALTIME_THREAD_PRIORITY 70` (its default 99
+  is above the user's rtprio limit 98 and would be refused). `TS` = refused or an older build; it still plays: with
+  SCHED_OTHER and all four cores saturated, Res held 0 xruns (the Pulse layer buffers deeply).
+- The instruments open a miniaudio duplex through PipeWire's Pulse layer; `PULSE_SINK` / `PULSE_SOURCE` choose the
+  devices (`pandore-launch` sets the Pandore card).
+- **Rules for any change to their DSP** (details in each instrument's CLAUDE.md):
+  - render the engine offline before and after on the same input: **bit-identical, or below −100 dBFS**;
+  - **no `-ffast-math`** (the NaN self-heal guards need it off);
+  - **no FMA contraction**: it moved Essaim's resonant filters by −37 dBFS, Res's always-recording loop by −33 dBFS
+    and Phasma's sequencer decisions. `PANDORE_X86_64_V3` (off by default) adds `-march=x86-64-v3
+    -ffp-contract=off`, and with contraction off it brings nothing measurable;
+  - miniaudio already sets FTZ/DAZ in its callback: don't add it;
+  - **a reverb still fed at mix 0 is not bypassed**: raising the mix brings back its last seconds or a frozen hold.
+    A stage is skipped only when its state is exactly zero, or when its return cannot be heard.
+- The network thread (audionet) sends audio only to peers the coordination bus hears (`[coord] peers alive=N/2` in
+  the log). With none, it waits 10 ms on its socket instead of waking 1000 times a second.
+- Phasma passes its settings to the audio thread through a seqlock mailbox (`setbox.h`): one writer (the Control
+  thread), and the audio thread never waits. Res spreads its pitch detector over the hop (worst block 1.2 ms for a
+  2.67 ms period) and frees nothing on the audio thread.
+
 ## Testing without sound
 
 - `cd ~/instruments/spatif && bash tests/pandore/run.sh` — build, the test suites (8: pan, ana, matrix, drift,
@@ -115,6 +149,17 @@ skill`): after changing one copy, copy it to the other.
 - A JACK input checked in silence: a tiny libjack client writing a sine, linked ONLY to the port under test
   (amplitude 0 until it has checked its links), and the receiving program's meters. JACK clients are not autoconnected.
 - `build-pandore/rel/aio_probe [driver device sr block secs]` opens a device in silence and counts.
+- **The instruments' performance test**: `cd ~/source_control/pandore/doc/test/instruments-perf && ./run_all.sh`
+  (~10 min; `QUICK=1`, `STRESS=1`, or name one instrument). It runs the newest builds from scratch copies, one at a
+  time, on the real Pandore card **muted** (`MUTE=0` makes sound: his yes only), fed the same test signal through a
+  virtual source `audit_feed`. It drives the panel over WebSocket, samples `/proc` and `pw-top`, and puts the audio
+  setup back when it exits. Before running it:
+  - it **stops the running instrument**, and doesn't restart it: you need his yes that the box is free;
+  - **close Spatif** (`kill -INT <pid>`, his yes). Otherwise Spatif takes each instrument and also plays it to the
+    HDMI (`spatif:playback2/3`), which the mute does not cover.
+
+  Compare with `results/2026-11-29_0115_after/`. Before committing results, cut the JSON `dir` field down to the
+  build name. Afterwards, restart what was running (`spatif-launch.sh`, then `pandore-launch <name>`).
 - **banc** (`tools/banc`, :7791): the audio test bench GUI (channel map, a signal on one output, input meters, loop
   latency, stability, Markdown reports). Opens nothing at start; ■ SILENCE / Esc.
 
@@ -172,6 +217,7 @@ warning-free (gcc and MSVC /W3) and build on Windows (no VLAs, no unguarded POSI
 
 ## Before you finish
 
-Write what you measured in Spatif's `docs/design-spec.md` §13 (or the instrument's own log), keep its CLAUDE.md
+Write what you measured in Spatif's `docs/design-spec.md` §13 (or the instrument's own log; after a change to an
+instrument's DSP, rerun `run_all.sh` and add the results to `doc/test/instruments-perf/`), keep its CLAUDE.md
 current, update this skill (both copies) when a trap or a feature changes, show Vincent, and commit only when he
 says so.
