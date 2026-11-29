@@ -7,8 +7,9 @@ kept in [`results/`](results/).
 
 **Short answer (2026-11-28, N100, 8 GB):** the heaviest instrument (Res) used about a quarter of
 one of the four cores, and no instrument used more than 50 MB of RAM. CPU and memory are not
-the limit on either Pandore (8 or 16 GB). An efficiency pass then cut the audio work by 16–24 % in a
-busy scene and 28–71 % at rest (offline, sound unchanged). See [Results](#results).
+the limit on either Pandore (8 or 16 GB). An efficiency pass then cut the CPU by 21–31 % in a busy
+scene and 35–52 % at rest, measured again on the box (2026-11-29), with the sound unchanged; Res now
+uses 15 % of one core. See [Results](#results).
 
 ## The box
 
@@ -108,17 +109,39 @@ CPU in % of one core (the N100 has four). A second busy pass matched within 0.3 
   a thread that sleeps most of each period, and the Pulse layer buffers generously.
 - PipeWire itself: 1.5–1.8 % (`pipewire`) + 0.9–1.4 % (`pipewire-pulse`) of one core.
 
-### After the efficiency pass (offline, 2026-11-28)
+### After the efficiency pass: 2026-11-29 01:15
 
 Builds `essaim-linux-217d2d6`, `phasma-linux-6a8cbc9`, `res-linux-0135c7b` (branch `dataflou-9.3`,
-built by `bringup/install.sh --only apps`). **Not yet measured on the box with `run_all.sh`**: the
-Pandore was in use (Phasma through Spatif) when they were built. Run `./run_all.sh` when it is
-free and add the results here; until then the figures below are the offline ones.
+built by `bringup/install.sh --only apps`). Same `run_all.sh`, signal and scenes as the before run;
+Spatif was closed for the run, so nothing else took the instruments' outputs.
+Raw data: [`results/2026-11-29_0115_after/`](results/2026-11-29_0115_after/).
+
+| Instrument | Idle | Busy | Max | PSS | Xruns |
+|---|---|---|---|---|---|
+| Essaim | 4.3 → **2.8 %** | 15.1 → **11.9 %** | 17.0 → **13.5 %** | 7.8 → 9.3 MB | 0 |
+| Phasma | 6.3 → **3.0 %** | 10.4 → **7.8 %** | 14.0 → **11.9 %** | 19.5 → 25.1 MB | 0 |
+| Res | 15.6 → **8.7 %** | 22.2 → **15.3 %** | 22.8 → **15.4 %** | 10.1 → 10.3 MB | 0 |
+
+Before → after, whole process, in % of one core.
+
+- **Busy scene: −21 % (Essaim), −25 % (Phasma), −31 % (Res).** At rest: −35 %, −52 %, −44 %. Res
+  is still the heaviest, at 15 % of one core instead of 22 %.
+- **The audio threads now run realtime** (`RT70` = SCHED_FIFO 70 in the threads table, all three).
+  Audio thread in the busy scene: Essaim 14.2 → 11.6 %, Phasma 8.5 → 6.5 %, Res 20.2 → 14.6 %.
+- **The network thread went from about 1 % to 0.2 %.** The two ensemble peers were absent in both
+  runs (`peers alive=0/2` in the logs). Before the pass the instruments still streamed audio to them.
+- **Phasma's memory:** 47 MB → 25 MB at the end of the three phases (one buffer per onset, shared by its roles).
+- Essaim's and Res's PSS rose by about 1.5 MB, but their RSS did not change (13.4 and 15.3 MB):
+  fewer other processes shared their library pages during this run. They do not use more memory.
+- Panel traffic (one WebSocket client): Essaim 42 kB/s, Phasma 38 kB/s, Res 58 kB/s, as before.
+
+#### The same changes, offline
 
 Offline means each instrument's own engine rendering a fixed input (noise, clicks, tones) through
 its real process function, with FTZ/DAZ as in the callback, no audio device: the audio thread's work
 alone, in % of one core in real time (best of 3). It is not the same number as the live test
-(which counts the whole process with the panel connected), but the before/after ratio carries over.
+(which counts the whole process with the panel connected and the network thread). This is how each
+change was measured and its sound checked before it went on the box.
 
 | Instrument | Scenario | Before | After |
 |---|---|---|---|
@@ -168,8 +191,7 @@ What changed, in short (details in each instrument's CLAUDE.md and commits):
   roles (pool memory 21.2 → 5.3 MB in a synthetic test).
 
 Checks: all offline ctests pass (Essaim 8, Phasma 19, Res 6; the multicast `mesh_verify` not run
-on the box), zero new warnings. Not yet checked on the box: the realtime class of the audio thread
-(`run_all.sh` shows it in the threads table as `RT70`), and the live CPU and memory figures.
+on the box), zero new warnings.
 
 ## What fills the 8 GB
 
@@ -184,7 +206,9 @@ need the 16 GB Pandore. Moving one there only helps if that box has a faster CPU
 - **Compare the busy column** between runs of the same builds: it is the most stable (±0.5).
 - **Budget:** one N100 core at 100 % is the hard limit for an instrument's audio thread (it is
   single-threaded). Below 50 % there is margin for the worst callback; the instruments are at
-  15–25 %.
+  8–15 % in a busy scene (2026-11-29).
+- **The audio thread should show `RT70`.** `TS` means the realtime request was refused (rtprio
+  limit, or a build without the efficiency pass); it still works, with less protection from other load.
 - **Any xrun is a finding.** Rerun the phase; if it repeats, look at what else ran (`system.json`)
   and at the instrument's log in the results folder.
 - **PSS that keeps climbing in the idle phase** (no input change) is a leak; climbing in busy/max

@@ -1,0 +1,16 @@
+{
+ "cpu": "Intel(R) N100",
+ "cores": 4,
+ "kernel": "7.3.3-1-cachyos",
+ "mem_total_MB": 7640,
+ "mem_available_MB": 2750,
+ "governor": "powersave",
+ "epp": "performance",
+ "pipewire": "Linked with libpipewire 1.6.12",
+ "clock": "value:'1024'",
+ "rtprio_limit": "98",
+ "instruments_running_before": [
+  "essaim"
+ ],
+ "other_audio_clients": "alsa_input.usb-Hephaestus_Labs_Pandore_19240250-02.analog-stereo alsa_output.usb-Hephaestus_Labs_Pandore_19240250-02.analog-stereo audit_feed essaim pw-play"
+}

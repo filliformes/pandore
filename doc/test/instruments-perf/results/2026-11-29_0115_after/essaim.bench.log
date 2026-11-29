@@ -1,0 +1,8 @@
+[audio] duplex @48k: room in -> swarm+gran -> out
+[ws] serving gui on http://0.0.0.0:7075 (ws at /ws)
+[essaim] open http://localhost:7075  (Ctrl-C to stop)
+[osc] listening on udp/7770  (/essaim/...)
+[coord] bus up: self=essaim port=7788 peers=2
+[audionet] streaming on port 7789, 2 peers
+[pandore] screen -> 127.0.0.1:9000, encoder + imu on 9102
+[essaim] shutting down
