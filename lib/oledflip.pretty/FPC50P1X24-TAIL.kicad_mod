@@ -1,0 +1,251 @@
+(footprint "FPC50P1X24-TAIL"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "flatflex tail for 0.3mm thick ZIF, 24pin, 0.5mm pitch, contact side up, mirror of the display tail")
+	(tags "fpc ffc tail")
+	(property "Reference" "P1"
+		(at 0 -6 0)
+		(layer "F.SilkS")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "J25"
+		(at 0 1.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://gct.co/files/drawings/ffc2a32.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "flatflex tail 24pin, mates with gct_FFC2A32-24-T"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "-"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MFG" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Link" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -6.25 -5)
+		(end 6.25 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_rect
+		(start -6.25 -5)
+		(end 6.25 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(fp_poly
+		(pts
+			(xy -6.75 -3) (xy 6.75 -3) (xy 6.75 0.5) (xy -6.75 0.5)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Mask")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -4.1 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 5.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "2" smd rect
+		(at 5.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "3" smd rect
+		(at 4.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "4" smd rect
+		(at 4.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "5" smd rect
+		(at 3.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "6" smd rect
+		(at 3.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "7" smd rect
+		(at 2.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "8" smd rect
+		(at 2.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "9" smd rect
+		(at 1.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "10" smd rect
+		(at 1.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "11" smd rect
+		(at 0.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "12" smd rect
+		(at 0.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "13" smd rect
+		(at -0.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "14" smd rect
+		(at -0.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "15" smd rect
+		(at -1.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "16" smd rect
+		(at -1.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "17" smd rect
+		(at -2.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "18" smd rect
+		(at -2.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "19" smd rect
+		(at -3.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "20" smd rect
+		(at -3.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "21" smd rect
+		(at -4.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "22" smd rect
+		(at -4.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "23" smd rect
+		(at -5.25 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(pad "24" smd rect
+		(at -5.75 -1.55)
+		(size 0.35 2.9)
+		(layers "F.Cu" "F.Mask")
+	)
+	(embedded_fonts no)
+)
