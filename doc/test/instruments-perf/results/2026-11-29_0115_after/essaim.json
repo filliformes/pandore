@@ -1,0 +1,333 @@
+{
+ "name": "essaim",
+ "dir": "essaim-linux-217d2d6",
+ "pid": 167030,
+ "startup_s": 0.28,
+ "stress": false,
+ "phases": {
+  "idle": {
+   "seconds": 40.1,
+   "system_cpu_pct_of_all_cores": 10.0,
+   "167030": {
+    "comm": "essaim",
+    "cpu_pct_one_core": 2.77,
+    "cpu_p95": 4.0,
+    "cpu_max_1s": 4.0,
+    "threads": {
+     "essaim/167040/RT70": 2.39,
+     "essaim/167030/TS": 0.25,
+     "essaim/167041/TS": 0.17
+    },
+    "mem_kB_end": {
+     "Rss": 12136,
+     "Pss": 7998,
+     "USS": 6920,
+     "Swap": 0,
+     "VmHWM": 12136,
+     "Threads": 3
+    },
+    "mem_kB_peak": {
+     "Rss": 12136,
+     "Pss": 8008,
+     "USS": 6940,
+     "Swap": 0
+    },
+    "ctxsw_per_s": {
+     "vol": 50,
+     "invol": 1
+    }
+   },
+   "67921": {
+    "comm": "pipewire",
+    "cpu_pct_one_core": 0.87,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "data-loop.0/67926/RT88": 0.82,
+     "pipewire/67921/TS": 0.05
+    },
+    "mem_kB_end": {
+     "Rss": 22520,
+     "Pss": 18001,
+     "USS": 16936,
+     "Swap": 3132,
+     "VmHWM": 54480,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 24776,
+     "Pss": 20301,
+     "USS": 19292,
+     "Swap": 3224
+    },
+    "ctxsw_per_s": {
+     "vol": 2,
+     "invol": 0
+    }
+   },
+   "67924": {
+    "comm": "pipewire-pulse",
+    "cpu_pct_one_core": 0.8,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "pipewire-pulse/67924/TS": 0.4,
+     "data-loop.0/67927/RT83": 0.37
+    },
+    "mem_kB_end": {
+     "Rss": 22648,
+     "Pss": 18060,
+     "USS": 17148,
+     "Swap": 1896,
+     "VmHWM": 34044,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 22648,
+     "Pss": 18095,
+     "USS": 17244,
+     "Swap": 1896
+    },
+    "ctxsw_per_s": {
+     "vol": 303,
+     "invol": 125
+    }
+   },
+   "pw_xruns": 0,
+   "pw_quanta": [
+    300,
+    0
+   ],
+   "ws_kB_per_s": 41.6,
+   "ws_msgs_per_s": 22.5,
+   "telem": {
+    "in": 0.049,
+    "out": 0.0,
+    "mod_awake": 0
+   },
+   "pool": {
+    "total": 0,
+    "kick": 0,
+    "snare": 0,
+    "hat": 48,
+    "perc": 0
+   }
+  },
+  "busy": {
+   "seconds": 50.1,
+   "system_cpu_pct_of_all_cores": 11.5,
+   "167030": {
+    "comm": "essaim",
+    "cpu_pct_one_core": 11.95,
+    "cpu_p95": 13.0,
+    "cpu_max_1s": 13.0,
+    "threads": {
+     "essaim/167040/RT70": 11.55,
+     "essaim/167030/TS": 0.22,
+     "essaim/167041/TS": 0.16
+    },
+    "mem_kB_end": {
+     "Rss": 13696,
+     "Pss": 9519,
+     "USS": 8412,
+     "Swap": 0,
+     "VmHWM": 13696,
+     "Threads": 3
+    },
+    "mem_kB_peak": {
+     "Rss": 13696,
+     "Pss": 9575,
+     "USS": 8504,
+     "Swap": 0
+    },
+    "ctxsw_per_s": {
+     "vol": 50,
+     "invol": 1
+    }
+   },
+   "67921": {
+    "comm": "pipewire",
+    "cpu_pct_one_core": 0.82,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "data-loop.0/67926/RT88": 0.8,
+     "pipewire/67921/TS": 0.04
+    },
+    "mem_kB_end": {
+     "Rss": 22512,
+     "Pss": 18011,
+     "USS": 16968,
+     "Swap": 3132,
+     "VmHWM": 54480,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 22684,
+     "Pss": 18180,
+     "USS": 17128,
+     "Swap": 3132
+    },
+    "ctxsw_per_s": {
+     "vol": 2,
+     "invol": 0
+    }
+   },
+   "67924": {
+    "comm": "pipewire-pulse",
+    "cpu_pct_one_core": 0.8,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "data-loop.0/67927/RT83": 0.4,
+     "pipewire-pulse/67924/TS": 0.38
+    },
+    "mem_kB_end": {
+     "Rss": 22648,
+     "Pss": 18059,
+     "USS": 17148,
+     "Swap": 1896,
+     "VmHWM": 34044,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 22648,
+     "Pss": 18063,
+     "USS": 17148,
+     "Swap": 1896
+    },
+    "ctxsw_per_s": {
+     "vol": 308,
+     "invol": 121
+    }
+   },
+   "pw_xruns": 0,
+   "pw_quanta": [
+    300,
+    0
+   ],
+   "ws_kB_per_s": 41.9,
+   "ws_msgs_per_s": 22.5,
+   "telem": {
+    "in": 0.0115,
+    "out": 0.1513,
+    "mod_awake": 25
+   },
+   "pool": {
+    "total": 25,
+    "kick": 24,
+    "snare": 46,
+    "hat": 11,
+    "perc": 151
+   }
+  },
+  "max": {
+   "seconds": 40.1,
+   "system_cpu_pct_of_all_cores": 12.1,
+   "167030": {
+    "comm": "essaim",
+    "cpu_pct_one_core": 13.52,
+    "cpu_p95": 14.0,
+    "cpu_max_1s": 14.0,
+    "threads": {
+     "essaim/167040/RT70": 13.14,
+     "essaim/167030/TS": 0.22,
+     "essaim/167041/TS": 0.17
+    },
+    "mem_kB_end": {
+     "Rss": 13696,
+     "Pss": 9570,
+     "USS": 8508,
+     "Swap": 0,
+     "VmHWM": 13696,
+     "Threads": 3
+    },
+    "mem_kB_peak": {
+     "Rss": 13696,
+     "Pss": 9570,
+     "USS": 8508,
+     "Swap": 0
+    },
+    "ctxsw_per_s": {
+     "vol": 50,
+     "invol": 1
+    }
+   },
+   "67921": {
+    "comm": "pipewire",
+    "cpu_pct_one_core": 0.87,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "data-loop.0/67926/RT88": 0.87,
+     "pipewire/67921/TS": 0.05
+    },
+    "mem_kB_end": {
+     "Rss": 22520,
+     "Pss": 18014,
+     "USS": 16960,
+     "Swap": 3124,
+     "VmHWM": 54480,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 22692,
+     "Pss": 18167,
+     "USS": 17096,
+     "Swap": 3124
+    },
+    "ctxsw_per_s": {
+     "vol": 2,
+     "invol": 0
+    }
+   },
+   "67924": {
+    "comm": "pipewire-pulse",
+    "cpu_pct_one_core": 0.8,
+    "cpu_p95": 2.0,
+    "cpu_max_1s": 2.0,
+    "threads": {
+     "pipewire-pulse/67924/TS": 0.42,
+     "data-loop.0/67927/RT83": 0.4
+    },
+    "mem_kB_end": {
+     "Rss": 22656,
+     "Pss": 18069,
+     "USS": 17156,
+     "Swap": 1888,
+     "VmHWM": 34044,
+     "Threads": 2
+    },
+    "mem_kB_peak": {
+     "Rss": 22656,
+     "Pss": 18071,
+     "USS": 17156,
+     "Swap": 1888
+    },
+    "ctxsw_per_s": {
+     "vol": 314,
+     "invol": 122
+    }
+   },
+   "pw_xruns": 0,
+   "pw_quanta": [
+    300,
+    0
+   ],
+   "ws_kB_per_s": 41.9,
+   "ws_msgs_per_s": 22.5,
+   "telem": {
+    "in": 0.0288,
+    "out": 0.3246,
+    "mod_awake": 32
+   },
+   "pool": {
+    "total": 32,
+    "kick": 0,
+    "snare": 290,
+    "hat": 28,
+    "perc": 324
+   }
+  }
+ }
+}

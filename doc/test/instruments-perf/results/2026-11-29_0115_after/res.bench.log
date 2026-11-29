@@ -1,0 +1,6 @@
+[audio] DUPLEX | 2 ch @ 48000 Hz | 6 input(s)
+[ws] serving gui on http://0.0.0.0:7777 (ws at /ws)
+[ws] panel at http://localhost:7777
+[coord] bus up: self=res port=7788 peers=2
+[audionet] streaming on port 7789, 2 peers
+[pandore] screen -> 127.0.0.1:9000, encoder + imu on 9103

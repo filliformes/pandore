@@ -1,0 +1,338 @@
+[audionet] streaming on port 7789, 2 peers
+[audio] duplex started: 48000 Hz, 64-frame period | capture: default | playback: default
+[phasma] running (config); Ctrl-C to stop
+[ws] serving gui on http://0.0.0.0:7070 (ws at /ws)
+[coord] bus up: self=phasma port=7788 peers=2
+[pandore] screen -> 127.0.0.1:9000, encoder + imu on 9101
+[cfg] loaded config/mapping.toml
+[cfg] loaded config/patterns.toml
+[cfg] loaded config/modulators.toml
+[cfg] loaded config/idle.toml
+[cfg] loaded config/ensemble.toml
+[cfg] loaded config/calibration.toml
+[cfg] loaded config/settings.toml
+[coord] reloaded: self=phasma port=7788 peers=2
+[audionet] reloaded: streaming, 2 peers
+[status] blocks=706 in=0.0344 out=0.0000 ctl_total=46 clients=1 pool=1[1/1/1/1]
+[coord] peers alive=0/2
+[status] blocks=1450 in=0.0128 out=0.0000 ctl_total=102 clients=1 pool=3[3/3/3/3]
+[coord] peers alive=0/2
+[status] blocks=2197 in=0.0039 out=0.0000 ctl_total=156 clients=1 pool=6[6/6/6/6]
+[coord] peers alive=0/2
+[status] blocks=2941 in=0.0207 out=0.0000 ctl_total=208 clients=1 pool=8[8/8/7/8]
+[coord] peers alive=0/2
+[status] blocks=3691 in=0.0172 out=0.0000 ctl_total=261 clients=1 pool=9[9/9/8/9]
+[coord] peers alive=0/2
+[status] blocks=4435 in=0.0203 out=0.0000 ctl_total=314 clients=1 pool=10[10/10/9/10]
+[coord] peers alive=0/2
+[status] blocks=5182 in=0.0106 out=0.0000 ctl_total=364 clients=1 pool=11[11/11/10/11]
+[coord] peers alive=0/2
+[status] blocks=5926 in=0.0248 out=0.0000 ctl_total=424 clients=1 pool=11[11/11/10/11]
+[coord] peers alive=0/2
+[status] blocks=6673 in=0.0295 out=0.0000 ctl_total=473 clients=1 pool=11[11/11/10/11]
+[coord] peers alive=0/2
+[status] blocks=7417 in=0.0217 out=0.0000 ctl_total=523 clients=1 pool=11[11/11/10/11]
+[coord] peers alive=0/2
+[status] blocks=8161 in=0.0167 out=0.0000 ctl_total=573 clients=1 pool=12[12/12/11/12]
+[coord] peers alive=0/2
+[status] blocks=8911 in=0.0115 out=0.0000 ctl_total=621 clients=1 pool=14[14/14/12/14]
+[coord] peers alive=0/2
+[status] blocks=9655 in=0.0109 out=0.0000 ctl_total=676 clients=1 pool=15[15/15/12/15]
+[coord] peers alive=0/2
+[status] blocks=10402 in=0.0222 out=0.0000 ctl_total=721 clients=1 pool=15[15/15/12/15]
+[coord] peers alive=0/2
+[status] blocks=11146 in=0.0186 out=0.0000 ctl_total=773 clients=1 pool=16[16/16/13/16]
+[coord] peers alive=0/2
+[status] blocks=11893 in=0.0150 out=0.0000 ctl_total=828 clients=1 pool=18[18/18/14/18]
+[coord] peers alive=0/2
+[status] blocks=12637 in=0.0097 out=0.0000 ctl_total=873 clients=1 pool=19[19/19/14/19]
+[coord] peers alive=0/2
+[status] blocks=13381 in=0.0262 out=0.0000 ctl_total=919 clients=1 pool=21[21/21/16/21]
+[coord] peers alive=0/2
+[status] blocks=14131 in=0.0134 out=0.0000 ctl_total=970 clients=1 pool=23[23/23/18/23]
+[coord] peers alive=0/2
+[status] blocks=14875 in=0.0227 out=0.0000 ctl_total=1025 clients=1 pool=24[24/24/19/24]
+[coord] peers alive=0/2
+[status] blocks=15619 in=0.0320 out=0.0000 ctl_total=1081 clients=1 pool=25[25/25/20/25]
+[coord] peers alive=0/2
+[status] blocks=16366 in=0.0121 out=0.0000 ctl_total=1130 clients=1 pool=26[26/26/21/26]
+[coord] peers alive=0/2
+[status] blocks=17110 in=0.0214 out=0.0000 ctl_total=1181 clients=1 pool=26[26/26/21/26]
+[coord] peers alive=0/2
+[status] blocks=17854 in=0.0176 out=0.0000 ctl_total=1233 clients=1 pool=28[28/28/22/28]
+[coord] peers alive=0/2
+[status] blocks=18601 in=0.0277 out=0.0000 ctl_total=1281 clients=1 pool=30[30/30/24/30]
+[coord] peers alive=0/2
+[status] blocks=19345 in=0.0117 out=0.0000 ctl_total=1338 clients=1 pool=31[31/31/25/31]
+[coord] peers alive=0/2
+[status] blocks=20095 in=0.0131 out=0.0000 ctl_total=1385 clients=1 pool=31[31/31/25/31]
+[coord] peers alive=0/2
+[status] blocks=20839 in=0.0303 out=0.0000 ctl_total=1433 clients=1 pool=32[32/32/26/32]
+[coord] peers alive=0/2
+[status] blocks=21583 in=0.0249 out=0.0000 ctl_total=1490 clients=1 pool=32[32/32/26/32]
+[coord] peers alive=0/2
+[status] blocks=22330 in=0.0300 out=0.0000 ctl_total=1544 clients=1 pool=32[32/32/26/32]
+[coord] peers alive=0/2
+[status] blocks=23074 in=0.0279 out=0.0000 ctl_total=1598 clients=1 pool=32[32/32/26/32]
+[coord] peers alive=0/2
+[status] blocks=23818 in=0.0188 out=0.0000 ctl_total=1648 clients=1 pool=34[34/34/27/34]
+[coord] peers alive=0/2
+[status] blocks=24565 in=0.0434 out=0.0000 ctl_total=1694 clients=1 pool=36[36/36/28/36]
+[coord] peers alive=0/2
+[status] blocks=25309 in=0.0438 out=0.0000 ctl_total=1735 clients=1 pool=36[36/36/28/36]
+[coord] peers alive=0/2
+[status] blocks=26053 in=0.0261 out=0.0000 ctl_total=1786 clients=1 pool=36[36/36/28/36]
+[coord] peers alive=0/2
+[status] blocks=26803 in=0.0276 out=0.0000 ctl_total=1837 clients=1 pool=38[38/38/29/38]
+[coord] peers alive=0/2
+[status] blocks=27547 in=0.0558 out=0.0000 ctl_total=1888 clients=1 pool=40[40/40/30/40]
+[coord] peers alive=0/2
+[status] blocks=28294 in=0.0733 out=0.0000 ctl_total=1938 clients=1 pool=42[42/42/32/42]
+[coord] peers alive=0/2
+[status] blocks=29038 in=0.0673 out=0.0000 ctl_total=1987 clients=1 pool=43[43/43/33/43]
+[coord] peers alive=0/2
+[status] blocks=29782 in=0.0876 out=0.0000 ctl_total=2045 clients=1 pool=45[45/45/35/45]
+[coord] peers alive=0/2
+[status] blocks=30526 in=0.0420 out=0.0000 ctl_total=2098 clients=1 pool=46[46/46/36/46]
+[coord] peers alive=0/2
+[status] blocks=31270 in=0.0199 out=0.0000 ctl_total=2152 clients=1 pool=46[46/46/36/46]
+[coord] peers alive=0/2
+[status] blocks=32017 in=0.0154 out=0.0000 ctl_total=2198 clients=1 pool=47[47/47/37/47]
+[coord] peers alive=0/2
+[status] blocks=32761 in=0.0047 out=0.0000 ctl_total=2250 clients=1 pool=49[49/49/38/49]
+[coord] peers alive=0/2
+[status] blocks=33511 in=0.0300 out=0.0000 ctl_total=2297 clients=1 pool=51[51/51/40/51]
+[coord] peers alive=0/2
+[status] blocks=34255 in=0.0264 out=0.0000 ctl_total=2354 clients=1 pool=52[52/52/41/52]
+[coord] peers alive=0/2
+[status] blocks=34999 in=0.0133 out=0.0000 ctl_total=2410 clients=1 pool=52[52/52/41/52]
+[coord] peers alive=0/2
+[status] blocks=35746 in=0.0234 out=0.0000 ctl_total=2459 clients=1 pool=53[53/53/42/53]
+[coord] peers alive=0/2
+[status] blocks=36295 in=0.0316 out=0.7067 ctl_total=2499 clients=1 pool=53[53/53/42/53]
+[coord] peers alive=0/2
+[status] blocks=37042 in=0.0491 out=0.8399 ctl_total=2554 clients=1 pool=53[53/53/42/53]
+[coord] peers alive=0/2
+[status] blocks=37786 in=0.0277 out=0.4365 ctl_total=2606 clients=1 pool=53[53/53/42/53]
+[coord] peers alive=0/2
+[status] blocks=38530 in=0.0101 out=0.6473 ctl_total=2662 clients=1 pool=54[54/54/43/54]
+[coord] peers alive=0/2
+[status] blocks=39277 in=0.0182 out=0.4989 ctl_total=2715 clients=1 pool=56[56/56/44/56]
+[coord] peers alive=0/2
+[status] blocks=40021 in=0.0444 out=0.6785 ctl_total=2770 clients=1 pool=57[57/57/44/57]
+[coord] peers alive=0/2
+[status] blocks=40771 in=0.0338 out=0.5524 ctl_total=2820 clients=1 pool=57[57/57/44/57]
+[coord] peers alive=0/2
+[status] blocks=41515 in=0.0307 out=0.4276 ctl_total=2871 clients=1 pool=58[58/58/45/58]
+[coord] peers alive=0/2
+[status] blocks=42259 in=0.0275 out=0.6323 ctl_total=2921 clients=1 pool=60[60/60/46/60]
+[coord] peers alive=0/2
+[status] blocks=43006 in=0.0472 out=0.8488 ctl_total=2970 clients=1 pool=62[62/62/47/62]
+[coord] peers alive=0/2
+[status] blocks=43750 in=0.0573 out=0.4032 ctl_total=3019 clients=1 pool=64[64/64/49/64]
+[coord] peers alive=0/2
+[status] blocks=44497 in=0.0093 out=0.4858 ctl_total=3081 clients=1 pool=65[65/65/50/65]
+[coord] peers alive=0/2
+[status] blocks=45229 in=0.0858 out=0.6770 ctl_total=3134 clients=1 pool=66[66/66/51/66]
+[coord] peers alive=0/2
+[status] blocks=45979 in=0.0272 out=0.3954 ctl_total=3189 clients=1 pool=67[67/67/52/67]
+[coord] peers alive=0/2
+[status] blocks=46723 in=0.0669 out=0.6716 ctl_total=3237 clients=1 pool=68[68/68/53/68]
+[coord] peers alive=0/2
+[status] blocks=47467 in=0.0576 out=0.4825 ctl_total=3290 clients=1 pool=69[69/69/54/69]
+[coord] peers alive=0/2
+[status] blocks=48214 in=0.0465 out=0.6539 ctl_total=3335 clients=1 pool=71[71/71/55/71]
+[coord] peers alive=0/2
+[status] blocks=48958 in=0.0629 out=0.6313 ctl_total=3390 clients=1 pool=72[72/72/56/72]
+[coord] peers alive=0/2
+[status] blocks=49703 in=0.0907 out=0.5767 ctl_total=3444 clients=1 pool=73[73/73/57/73]
+[coord] peers alive=0/2
+[status] blocks=50449 in=0.0674 out=0.6065 ctl_total=3498 clients=1 pool=74[74/74/58/74]
+[coord] peers alive=0/2
+[status] blocks=51193 in=0.0337 out=0.6460 ctl_total=3549 clients=1 pool=74[74/74/58/74]
+[coord] peers alive=0/2
+[status] blocks=51940 in=0.0412 out=0.6725 ctl_total=3605 clients=1 pool=74[74/74/58/74]
+[coord] peers alive=0/2
+[status] blocks=52687 in=0.0458 out=0.7118 ctl_total=3654 clients=1 pool=74[74/74/58/74]
+[coord] peers alive=0/2
+[status] blocks=53431 in=0.1393 out=0.5145 ctl_total=3709 clients=1 pool=75[75/75/59/75]
+[coord] peers alive=0/2
+[status] blocks=54178 in=0.0404 out=0.5375 ctl_total=3759 clients=1 pool=77[77/77/60/77]
+[coord] peers alive=0/2
+[status] blocks=54922 in=0.0303 out=0.6321 ctl_total=3805 clients=1 pool=78[78/78/60/78]
+[coord] peers alive=0/2
+[status] blocks=55666 in=0.0339 out=0.7128 ctl_total=3859 clients=1 pool=78[78/78/60/78]
+[coord] peers alive=0/2
+[status] blocks=56413 in=0.0176 out=0.4555 ctl_total=3915 clients=1 pool=79[79/79/61/79]
+[coord] peers alive=0/2
+[status] blocks=57157 in=0.0079 out=0.4650 ctl_total=3973 clients=1 pool=81[81/81/62/81]
+[coord] peers alive=0/2
+[status] blocks=57901 in=0.0515 out=0.6168 ctl_total=4029 clients=1 pool=82[82/82/62/82]
+[coord] peers alive=0/2
+[status] blocks=58651 in=0.0340 out=0.4390 ctl_total=4078 clients=1 pool=85[85/85/65/85]
+[coord] peers alive=0/2
+[status] blocks=59395 in=0.0188 out=0.8135 ctl_total=4132 clients=1 pool=86[86/86/66/86]
+[coord] peers alive=0/2
+[status] blocks=60139 in=0.0266 out=0.4897 ctl_total=4182 clients=1 pool=87[87/87/67/87]
+[coord] peers alive=0/2
+[status] blocks=60885 in=0.0304 out=0.6458 ctl_total=4236 clients=1 pool=88[88/88/68/88]
+[coord] peers alive=0/2
+[status] blocks=61630 in=0.0209 out=0.6064 ctl_total=4293 clients=1 pool=89[89/89/69/89]
+[coord] peers alive=0/2
+[status] blocks=62374 in=0.0145 out=0.7878 ctl_total=4346 clients=1 pool=90[90/90/70/90]
+[coord] peers alive=0/2
+[status] blocks=63121 in=0.0051 out=0.6427 ctl_total=4387 clients=1 pool=92[92/92/71/92]
+[coord] peers alive=0/2
+[status] blocks=63865 in=0.0241 out=0.6944 ctl_total=4444 clients=1 pool=93[93/93/72/93]
+[coord] peers alive=0/2
+[status] blocks=64609 in=0.0119 out=0.5389 ctl_total=4492 clients=1 pool=94[94/94/73/94]
+[coord] peers alive=0/2
+[status] blocks=65355 in=0.0370 out=0.6710 ctl_total=4544 clients=1 pool=95[95/95/74/95]
+[coord] peers alive=0/2
+[status] blocks=66103 in=0.0101 out=0.7155 ctl_total=4591 clients=1 pool=95[95/95/74/95]
+[coord] peers alive=0/2
+[status] blocks=66847 in=0.0210 out=0.7060 ctl_total=4636 clients=1 pool=95[95/95/74/95]
+[coord] peers alive=0/2
+[status] blocks=67594 in=0.0276 out=0.6131 ctl_total=4694 clients=1 pool=95[95/95/74/95]
+[coord] peers alive=0/2
+[status] blocks=68338 in=0.0197 out=0.6805 ctl_total=4752 clients=1 pool=96[96/96/75/96]
+[coord] peers alive=0/2
+[status] blocks=69082 in=0.0174 out=0.6871 ctl_total=4805 clients=1 pool=98[98/98/76/98]
+[coord] peers alive=0/2
+[status] blocks=69829 in=0.0228 out=0.6624 ctl_total=4855 clients=1 pool=99[99/99/76/99]
+[coord] peers alive=0/2
+[status] blocks=70573 in=0.0172 out=0.8285 ctl_total=4906 clients=1 pool=99[99/99/76/99]
+[coord] peers alive=0/2
+[status] blocks=71317 in=0.0213 out=0.5584 ctl_total=4965 clients=1 pool=100[100/100/77/100]
+[coord] peers alive=0/2
+[status] blocks=72067 in=0.0166 out=0.5446 ctl_total=5018 clients=1 pool=102[102/102/78/102]
+[coord] peers alive=0/2
+[status] blocks=72811 in=0.0099 out=0.6218 ctl_total=5073 clients=1 pool=103[103/103/78/103]
+[coord] peers alive=0/2
+[status] blocks=73558 in=0.0403 out=0.6826 ctl_total=5124 clients=1 pool=105[105/105/80/105]
+[coord] peers alive=0/2
+[status] blocks=74302 in=0.0196 out=0.5884 ctl_total=5171 clients=1 pool=107[107/107/82/107]
+[coord] peers alive=0/2
+[status] blocks=75046 in=0.0225 out=0.7158 ctl_total=5226 clients=1 pool=108[108/108/83/108]
+[coord] peers alive=0/2
+[status] blocks=75790 in=0.0352 out=0.7118 ctl_total=5273 clients=1 pool=109[109/109/84/109]
+[coord] peers alive=0/2
+[status] blocks=76537 in=0.0196 out=0.6071 ctl_total=5324 clients=1 pool=110[110/110/85/110]
+[coord] peers alive=0/2
+[status] blocks=77281 in=0.0111 out=0.6621 ctl_total=5379 clients=1 pool=111[111/111/86/111]
+[coord] peers alive=0/2
+[status] blocks=78025 in=0.0098 out=0.8151 ctl_total=5430 clients=1 pool=113[113/113/87/113]
+[coord] peers alive=0/2
+[status] blocks=78775 in=0.0277 out=0.4569 ctl_total=5485 clients=1 pool=114[114/114/88/114]
+[coord] peers alive=0/2
+[status] blocks=79519 in=0.0186 out=0.6759 ctl_total=5542 clients=1 pool=115[115/115/89/115]
+[coord] peers alive=0/2
+[status] blocks=80263 in=0.0143 out=0.6860 ctl_total=5596 clients=1 pool=116[116/116/90/116]
+[coord] peers alive=0/2
+[status] blocks=81010 in=0.0193 out=0.4157 ctl_total=5652 clients=1 pool=116[116/116/90/116]
+[coord] peers alive=0/2
+[status] blocks=81565 in=0.0102 out=0.6132 ctl_total=5703 clients=1 pool=116[116/116/90/116]
+[coord] peers alive=0/2
+[status] blocks=82309 in=0.0361 out=0.5241 ctl_total=5747 clients=1 pool=116[116/116/90/116]
+[coord] peers alive=0/2
+[status] blocks=83059 in=0.0193 out=0.3805 ctl_total=5798 clients=1 pool=116[116/116/90/116]
+[coord] peers alive=0/2
+[status] blocks=83803 in=0.0071 out=0.4825 ctl_total=5847 clients=1 pool=118[118/118/91/118]
+[coord] peers alive=0/2
+[status] blocks=84547 in=0.0308 out=0.6242 ctl_total=5894 clients=1 pool=120[120/120/92/120]
+[coord] peers alive=0/2
+[status] blocks=85294 in=0.0244 out=0.5455 ctl_total=5949 clients=1 pool=120[120/120/92/120]
+[coord] peers alive=0/2
+[status] blocks=86038 in=0.0111 out=0.4070 ctl_total=5999 clients=1 pool=120[120/120/92/120]
+[coord] peers alive=0/2
+[status] blocks=86784 in=0.0162 out=0.5051 ctl_total=6043 clients=1 pool=122[122/122/93/122]
+[coord] peers alive=0/2
+[status] blocks=87529 in=0.0127 out=0.4371 ctl_total=6088 clients=1 pool=123[123/123/94/123]
+[coord] peers alive=0/2
+[status] blocks=88273 in=0.0109 out=0.5621 ctl_total=6144 clients=1 pool=125[125/125/95/125]
+[coord] peers alive=0/2
+[status] blocks=89020 in=0.0242 out=0.3904 ctl_total=6193 clients=1 pool=127[127/127/97/127]
+[coord] peers alive=0/2
+[status] blocks=89767 in=0.0192 out=0.3931 ctl_total=6234 clients=1 pool=129[129/129/99/129]
+[coord] peers alive=0/2
+[status] blocks=90493 in=0.0344 out=0.6672 ctl_total=6287 clients=1 pool=129[129/129/99/129]
+[coord] peers alive=0/2
+[status] blocks=91243 in=0.0444 out=0.5022 ctl_total=6347 clients=1 pool=130[130/130/100/130]
+[coord] peers alive=0/2
+[status] blocks=91987 in=0.0012 out=0.6360 ctl_total=6401 clients=1 pool=131[131/131/101/131]
+[coord] peers alive=0/2
+[status] blocks=92733 in=0.0237 out=0.3060 ctl_total=6451 clients=1 pool=133[133/133/102/133]
+[coord] peers alive=0/2
+[status] blocks=93478 in=0.0196 out=0.3193 ctl_total=6497 clients=1 pool=134[134/134/103/134]
+[coord] peers alive=0/2
+[status] blocks=94222 in=0.0182 out=0.3482 ctl_total=6548 clients=1 pool=136[136/136/105/136]
+[coord] peers alive=0/2
+[status] blocks=94969 in=0.0134 out=0.6068 ctl_total=6602 clients=1 pool=136[136/136/105/136]
+[coord] peers alive=0/2
+[status] blocks=95713 in=0.0112 out=0.3382 ctl_total=6655 clients=1 pool=137[137/137/106/137]
+[coord] peers alive=0/2
+[status] blocks=96457 in=0.0281 out=0.3272 ctl_total=6704 clients=1 pool=137[137/137/106/137]
+[coord] peers alive=0/2
+[status] blocks=97207 in=0.0207 out=0.4282 ctl_total=6752 clients=1 pool=137[137/137/106/137]
+[coord] peers alive=0/2
+[status] blocks=97951 in=0.0218 out=0.5006 ctl_total=6809 clients=1 pool=137[137/137/106/137]
+[coord] peers alive=0/2
+[status] blocks=98695 in=0.0228 out=0.5141 ctl_total=6860 clients=1 pool=139[139/139/107/139]
+[coord] peers alive=0/2
+[status] blocks=99442 in=0.0284 out=0.4527 ctl_total=6918 clients=1 pool=141[141/141/108/141]
+[coord] peers alive=0/2
+[status] blocks=100186 in=0.0246 out=0.3901 ctl_total=6959 clients=1 pool=141[141/141/108/141]
+[coord] peers alive=0/2
+[status] blocks=100930 in=0.0085 out=0.3524 ctl_total=7007 clients=1 pool=141[141/141/108/141]
+[coord] peers alive=0/2
+[status] blocks=101677 in=0.0186 out=0.3454 ctl_total=7058 clients=1 pool=142[142/142/109/142]
+[coord] peers alive=0/2
+[status] blocks=102421 in=0.0202 out=0.5472 ctl_total=7107 clients=1 pool=144[144/144/110/144]
+[coord] peers alive=0/2
+[status] blocks=103165 in=0.0214 out=0.4155 ctl_total=7160 clients=1 pool=146[146/146/111/146]
+[coord] peers alive=0/2
+[status] blocks=103915 in=0.0122 out=0.5198 ctl_total=7201 clients=1 pool=148[148/148/113/148]
+[coord] peers alive=0/2
+[status] blocks=104659 in=0.0267 out=0.4027 ctl_total=7238 clients=1 pool=150[150/150/115/150]
+[coord] peers alive=0/2
+[status] blocks=105403 in=0.0300 out=0.5258 ctl_total=7289 clients=1 pool=150[150/150/115/150]
+[coord] peers alive=0/2
+[status] blocks=106147 in=0.0155 out=0.4089 ctl_total=7338 clients=1 pool=151[151/151/116/151]
+[coord] peers alive=0/2
+[status] blocks=106894 in=0.0281 out=0.6160 ctl_total=7396 clients=1 pool=152[152/152/117/152]
+[coord] peers alive=0/2
+[status] blocks=107638 in=0.0140 out=0.2926 ctl_total=7442 clients=1 pool=153[153/153/118/153]
+[coord] peers alive=0/2
+[status] blocks=108382 in=0.0316 out=0.6791 ctl_total=7474 clients=1 pool=155[155/155/119/155]
+[coord] peers alive=0/2
+[status] blocks=109129 in=0.0300 out=0.4335 ctl_total=7521 clients=1 pool=156[156/156/120/156]
+[coord] peers alive=0/2
+[status] blocks=109873 in=0.0208 out=0.6145 ctl_total=7577 clients=1 pool=157[157/157/121/157]
+[coord] peers alive=0/2
+[status] blocks=110623 in=0.0166 out=0.5257 ctl_total=7632 clients=1 pool=158[158/158/122/158]
+[coord] peers alive=0/2
+[status] blocks=111367 in=0.0212 out=0.6401 ctl_total=7677 clients=1 pool=158[158/158/122/158]
+[coord] peers alive=0/2
+[status] blocks=112111 in=0.0326 out=0.4993 ctl_total=7708 clients=1 pool=158[158/158/122/158]
+[coord] peers alive=0/2
+[status] blocks=112858 in=0.0187 out=0.5609 ctl_total=7755 clients=1 pool=158[158/158/122/158]
+[coord] peers alive=0/2
+[status] blocks=113602 in=0.0244 out=0.6933 ctl_total=7812 clients=1 pool=159[159/159/123/159]
+[coord] peers alive=0/2
+[status] blocks=114346 in=0.0346 out=0.3293 ctl_total=7864 clients=1 pool=161[161/161/124/161]
+[coord] peers alive=0/2
+[status] blocks=115093 in=0.0605 out=0.6339 ctl_total=7905 clients=1 pool=162[162/162/124/162]
+[coord] peers alive=0/2
+[status] blocks=115837 in=0.0462 out=0.4922 ctl_total=7936 clients=1 pool=162[162/162/124/162]
+[coord] peers alive=0/2
+[status] blocks=116581 in=0.0634 out=0.5228 ctl_total=7981 clients=1 pool=163[163/163/125/163]
+[coord] peers alive=0/2
+[status] blocks=117331 in=0.0051 out=0.4834 ctl_total=8037 clients=1 pool=165[165/165/126/165]
+[coord] peers alive=0/2
+[status] blocks=118075 in=0.0422 out=0.3767 ctl_total=8091 clients=1 pool=167[167/167/127/167]
+[coord] peers alive=0/2
+[status] blocks=118822 in=0.0594 out=0.4826 ctl_total=8135 clients=1 pool=169[169/169/129/169]
+[coord] peers alive=0/2
+[phasma] shutting down
+[audio] stopped after 119041 blocks
+[phasma] clean exit
