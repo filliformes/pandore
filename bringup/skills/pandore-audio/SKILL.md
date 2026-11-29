@@ -48,7 +48,7 @@ Ports: Phasma **7070**, Essaim **7075**, Res **7777**, Spatif **7790**, banc **7
   :7790); `... install` puts its icon on the desktop.
 - New Pandore: `~/source_control/pandore/bringup/install.sh` (steps deps, stack, apps, banc, audio, desktop;
   `--only desktop` etc.). Its `banc` step builds `spatif_web` and `banc` at `PANDORE_SPATIF_REF` (default the Spatif
-  branch above, `main` once merged). `bringup/` was not yet committed in the pandore repo (2026-11-28).
+  branch above, `main` once merged). 
 
 ## The audio chain and its traps (measured)
 
@@ -58,10 +58,20 @@ Ports: Phasma **7070**, Essaim **7075**, Res **7777**, Spatif **7790**, banc **7
 - **PipeWire's sink volume applies to JACK clients too.** At 40 % (−24 dB) a test tone is nearly inaudible and a
   loop click falls under a −30 dBFS detector. Check `pactl get-sink-volume`, raise it only with his yes, restore it.
 - **Under JACK, PipeWire's port order changes between openings** (once HDMI first, later Pandore first): a speaker
-  test once went to the HDMI. Spatif's aio now ties channels to the physical ports **sorted by name** and names each
-  channel after its port ("Pandore Analog Stereo FL"). Always check with `pw-link -l` before making sound.
-- Under JACK, input and output are two miniaudio "devices"; aio opens them as **one client** (one clock, no drift
-  ring).
+  test once went to the HDMI. Spatif's aio now ties channels to the physical ports in a **fixed order: the Pandore first**
+  (outputs 1-2 = its headphone / line out), other USB, the rest, **HDMI last**, and names each channel after its port
+  ("Pandore Analog Stereo FL"). Always check with `pw-link -l` before making sound.
+- **Switching Spatif's driver (Pulse <-> JACK) renumbers its outputs**: under Pulse it has the one device's 2 outputs,
+  under JACK every physical port plus 16 free ports (`spatif:free_out_N`, "libre N", outputs 5..20, connected to
+  nothing). Check the headphone monitor (AUDIO tab, ÉCOUTE CASQUE) and the speakers' outputs after a switch; a speaker
+  mapped onto the headphone pair is mixed into the binaural. For binaural-only listening: monitor on 1-2, speakers on
+  the free outputs (`[outputs]` in config/audio.toml, or "décaler de 4").
+- Under JACK, aio opens **one client**: a miniaudio playback device at the server's rate plus input ports of its own
+  (`capture0..`, `app_in_N`) read in each JACK cycle. **Never miniaudio's duplex under JACK**: it calls back in 1024-frame
+  chunks off JACK's cycles; ports read with `jack_port_get_buffer` there come back empty (the program inputs carried no
+  sound until 2026-11-28) and the input lags by its ring.
+- Silent check of a JACK input: a tiny libjack client writing a sine, linked ONLY to the port under test (amplitude 0
+  until it has checked its links), and the receiving program's meters. JACK clients are not autoconnected.
 - **Rev A0 line outputs J12 have tip and sleeve swapped** (draft erratum ERR-005, branch
   `doc/pandore16-audio-bringup` of the pandore repo): a fully inserted TS plug shorts SIG+ to SIG− (near silence),
   half inserted it passes. Use the headphone out **J7**, headers **EXP5/EXP6**, or a cross-wired adapter. A J12 loop
@@ -69,7 +79,10 @@ Ports: Phasma **7070**, Essaim **7075**, Res **7777**, Spatif **7790**, banc **7
 - The **48 kHz stopgap firmware** runs the Teensy and crystal X5 apart (bitcrushed sound, a steady tone): latency
   figures taken with it are not the repaired board's.
 - Measured 2026-11-28 (two clocks under JACK, stopgap firmware, out 2 → in 2): round trip 40.5 / 48.9 / 63.1 ms at
-  blocks 64 / 128 / 256 (drivers announce 6.7 / 13.3 / 26.7; the bridge is said to be 5–10 ms). ~30 ms unexplained.
+  blocks 64 / 128 / 256 (drivers announce 6.7 / 13.3 / 26.7; the bridge is said to be 5–10 ms). ~30 ms unexplained;
+  taken through miniaudio's duplex ring (since removed): to measure again.
+- A PipeWire JACK client does not choose the graph's quantum (seen: 256 while Spatif asked 128); `PIPEWIRE_LATENCY`
+  does.
 - N100 cost, 128 sources / speakers (thread CPU time, one core): analysis 61–62 %, binaural 15–16 %, panner every
   block 33–34 %, matrix 1.7 %; 30 min of JACK at block 128: 0 xrun.
 
@@ -96,8 +109,24 @@ Ports: Phasma **7070**, Essaim **7075**, Res **7777**, Spatif **7790**, banc **7
 - **No test sources**: only chosen physical inputs and **programs that play**. Under JACK it opens 16 inputs
   (`spatif:app_in_N`), and each program **playing to a physical output** (Essaim, Phasma, Res…) becomes a source
   named after it; Spatif **takes** it (removes its direct links to the outputs) and gives it back (links restored)
-  when the source is removed (× / Suppr), the audio reopens or Spatif quits. A crash leaves it unlinked: relink with
+  when the source is removed (× / Suppr), the audio reopens or Spatif quits. Every second it takes a taken program
+  again if it came back on the outputs (Firefox re-creates its stream at each new sound). A crash leaves it unlinked: relink with
   `pw-link`. Exclusions: AUDIO tab, PROGRAMMES QUI JOUENT (`exclude_programs` in `config/audio.toml`).
+- A removed source: a program comes back with "↺ ramener" (under the cards) or "reprendre" (AUDIO tab), where it
+  was; a physical input by ticking it again.
+- Quantum-inspired randomness in the matrix: sources "sauts quantiques", "effet tunnel", "orbitale"; destinations
+  "superposition" (width until measured by an event, then one place, Born weights; Zeno) and "intrication" (follows
+  another source at an angle); preset "quantique".
+- Bottom bar: freeze, TAP (tap tempo), BPM, speed: the whole spatialization's time = tempo / 120 x speed. MIDI via
+  the ALSA sequencer (client "Spatif", every hardware source incl. "Pandore MIDI 1"), learnt in the bar's MIDI menu;
+  config/transport.toml.
+- Mode (AUDIO tab): "Pandore" (Pandore card first, one instrument at a time) or "normal" (several instruments started
+  from the INSTRUMENTS row, each with its own place and preset). Presets also "quantique" and "rythmique".
+- Trajectories (SpatGRIS's): circle / ellipse / spirals / square / triangle cw-ccw, drawn on the plan, elevation
+  up-down; duration in s or beats. Dice 🎲 / ↺ / ↶ on every parameter and section.
+- Headphone monitor: measured HRIRs (SOFA via libmysofa, installed on the Pandore with MIT KEMAR; KU100 TH Köln in
+  vendor/hrtf by vendor/fetch.sh), speakers' real distances + a virtual room (DRR) + elevation emphasis; AUDIO tab
+  ÉCOUTE CASQUE (tête, distance, pièce, élévation). Scenes (bottom bar): per source or global, recalled by MIDI note.
 - Moving: drag on the plan (direction, distance), wheel over a source (height), PLACE sliders. Automatic
   spatialization: "spatialisation auto" (à la MapSPAT: pitch → elevation, loudness → distance, brightness → width,
   noisiness → rotation speed, onsets → jumps; respiration; errance); M per parameter, drag a descriptor onto a
